@@ -1,0 +1,1681 @@
+ID,Description,Sequence,Cancer_Type,Source
+DBAASPS_197,BP100,KKLFKKILKYL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_260,(RW)3,RWRWRW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_447,"Cecropin (1-7)+Melittin (2-9), CAMEL",KWKLFKKIGAVLKVL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_491,"Cathelicidin-4, Indolicidin",ILPWKWPWWPWRR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_626,Gaegurin-5,FLGALFKVASKVLPSVKCAITKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_655,Gaegurin 5 (1-11)[V8W],FLGALFKWASK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_660,"Dermaseptin-B3, Dermaseptin DRS-DI4-like peptide, Dermaseptin-6, DStar 06",ALWKNMLKGIGKLAGQAALGAVKTLVGA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_661,"Dermaseptin-B4, Dermaseptin-2, Dermaseptin BIV",ALWKDILKNVGKAAGKAVLNTVTDMVNQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_806,Melittin,GIGAVLKVLTTGLPALISWIKRKRQQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_887,Buforin-2 (5-13)[17-20]3,RAGLQFPVGRLLRRLLRRLLR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_915,"BP76, Cecropin A (2-8)[W2K] + Melittin (6-9)[V8F]",KKLFKKILKFL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_926,Gaegurin 5 (1-11)[A4W],FLGWLFKVASK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1011,Ranatuerin-2,GLFLDTLKGAAKDVAGKLEGLKCKITGCKLP,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1160,Apidaecin-1B,GNNRPVYIPQPRPPHPRL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1417,"HB71, Shiva 10 (1-18)",FAKKLAKKLKKLAKKLAK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1418,"HB25, FLAKO3 AMD",FALALKALKKLLKKLKKLAKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1419,"HB35, FLAK26 AMD",FAKKLAKLAKKLAKLAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1421,"HB43, FLAK50 AMD",FAKLLAKLAKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1422,"HB55, FLAK50D AMD",FAKLLAKALKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1468,"Brevinin-1DYa, Amurin-2c",FLSLALAALPKFLCLVFKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1469,"Brevinin-1DYb, Amurin-2",FLSLALAALPKLFCLIFKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1471,Brevinin-2DYb,GLFDVVKGVLKGAGKNVAGSLLEQLKCKLSGGC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1477,"Brevinin-1DYe, Brevinin-1CEa",FLIGMTQGLICLITRKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1478,"Brevinin-2DYc, Brevinin-2RNa",GLFDVVKGVLKGVGKNVAGSLLEQLKCKLSGGC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1484,Odorranain-C1,GVLGAVKDLLIGAGKSAAQSVLKTLSCKLSNDC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1805,"Ranatuerin-2Lb, Ranatuerin-2PRd",GILSSIKGVAKGVAKNVAAQLLDTLKCKITGC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2018,"NK-2, NK-lysin (39-65)",KILRGVCKKIMRTFLRRISKDILTGKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2229,Tachyplesin-1,KWCFRVCYRGICYRRCR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2261,Tachyplesin-1,KWCFRVCYRGICYRRCR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2317,"Gaegurin 6 (4-24), GGN6 (4-24)",LLAGLAANFLPTIICKISYKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2318,Gaegurin-6,FLPLLAGLAANFLPTIICKISYKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2319,"Gaegurin 6 (1, 6-24), GGN6 (1, 6-24)",FAGLAANFLPTIICKISYKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2320,"Gaegurin 6 [P3K][A6K][C7K][N11K], GGN6 [P3K][A6K][C7K][N11K]",FLKLLKKLAAKFLPTIICKISYKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2321,PTP5,FLKLLKKLAAKFL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2322,PTP6,FLKLLKKLAAKLF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2323,"Gaegurin-5 (1-13)[V8A,A9L,V12L], PTP7",FLGALFKALSKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2324,PTP8,FLKLLAGLLKNFA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2370,"Piscidin 1, Moronecidin",FFHHIFRGIVHVGKTIHRLVTG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2407,Alyteserin-2a,ILGKLLSTAAGLLSNL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2452,Vitri peptide A,GIPCGESCVWIPCITSAIGCSCKSKVCYRN,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2453,Varv peptide H,GLPVCGETCFGGTCNTPGCSCETWPVCSRN,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2573,Piscidin-3,FIHHIFRGIVHAGRSIGRFLTG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3177,Decoralin-NH2,SLLSLIRKLIT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3178,Crabrolin,FLPLILRKIVTAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3343,Mastoparan-L,INLKALAALAKKIL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3346,"Temporin-CDYb, Temporin-1CEb",ILPILSLIGGLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3348,"Dybowskin-2CDYa, Chensinin-1",SAVGRHGRRFGLRKHRKH,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3475,"Amphiphatic peptide CT1, VmCT1",FLGALWNVAKSVF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3489,Pantinin-2,IFGAIWKGISSLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3490,Pantinin-1,GILGKLWEGFKSIV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3491,Pantinin-3,FLSTIWNGIKSLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3536,Brevinin-1BYa,FLPILASLAAKFGPKLFCLVTKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3561,"Temporin-HN1, Tiannanensin",AILTTLANWARKFL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3731,"Ranatuerin-2R-RA2, Ranatuerin-2Ra, Ranatuerin-2SHb, Andersonin-W2",AVNIPFKVHFRCKAAFC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3785,Hymenochirin-1B,IKLSPETKDNLKKVLKGAIKGAIAVAKMV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3786,Hymenochirin-2B,LKIPGFVKDTLKKVAKGIFSAVAGAMTPS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3787,Hymenochirin-3B,IKIPAVVKDTLKKVAKGVLSAVAGALTQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3788,Hymenochirin-4B,IKIPAFVKDTLKKVAKGVISAVAGALTQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4297,TsAP-1,FLSLIPSLVGGSISAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4298,TsAP2,FLGMIPGLIGGLISAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4299,TsAP-1 [S7K][G10K][G11K][S12I][S14K],FLSLIPKLVKKIIKAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4300,TsAP-2 [G7K][G10K][G11K][S14K],FLGMIPKLIKKLIKAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4328,Cathelicidin-BF-15 -AMD,VKRFKKFFRKLKKSV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4364,Alyteserin-2a [N15K],ILGKLLSTAAGLLSKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4366,Alyteserin-2a [G11K][N15K],ILGKLLSTAAKLLSKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4396,Hymenochirin-1Pa,LKLSPKTKDTLKKVLKGAIKGAIAIASMA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4405,Pseudhymenochirin-1Pb,IKIPSFFRNILKKVGKEAVSLIAGALKQS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4406,Pseudhymenochirin-2Pa,GIFPIFAKLLGKVIKVASSLISKGRTE,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4418,"Brevinin-1BYa [C18S,C24S]",FLPILASLAAKFGPKLFSLVTKKS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4422,Hymenochirin-1B [D9K],IKLSPETKKNLKKVLKGAIKGAIAVAKMV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4537,Temporin-1CEa [G16K],FVDLKKIANIINSIFKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4538,"Temporin-1CEa [V2K,G16K]",FKDLKKIANIINSIFKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4540,"Temporin-1CEa [V2K,D3K,G16K]",FKKLKKIANIINSIFKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4541,"Temporin-1CEa [D3K,G16K]",FVKLKKIANIINSIFKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4542,"Temporin-1CEa [D3K,A8L,G16K]",FVKLKKILNIINSIFKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4543,"Temporin-1CEa [D3K,A8L,N12L,G16K]",FVKLKKILNIILSIFKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4544,Temporin-1CEa,FVDLKKIANIINSIFGK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4584,"Ixosin-B (22-32) [S23W,D24L,V25R,R27V,S30W,R31W,Y32R]",KWLRRVWRWWR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4806,Indolicidin-OH,ILPWKWPWWPWRR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_5721,Temporin-1RNa,ILPIRSLIKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_5722,Temporin-1RNb,FLPLKKLRFGLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_5888,"P28, Pep27, Pep27 protein",MRKEFHNVLSSGQLLADKRPARDYNRK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_5909,Pep27 [2R2W][4E4W][G12W],MWKWFHNVLSSWQLLADKRPARDYNRK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_5910,Pep27 [R2W][4E4W][11S11W][G12W][Q13W],MWKWFHNVLSWWWLLADKRPARDYNRK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_5911,Pep27 [E4W][R19W][R22W][R26W],MRKWFHNVLSSGQLLADKWPAWDYNWK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_5912,Pep27 [R2W][P20W][D23W][K27W],MWKEFHNVLSSGQLLADKRWARWYNRW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_5913,Pep27 [R2W][E4W][R19W][P20W][R22W][D23W][R26W][K27W],MWKWFHNVLSSGQLLADKWWAWWYNWW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_6046,BP16,KKLFKKILKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_6701,Temporin-1CEa,FVDLKKIANIINSIF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_6703,"Brevinin-1ZHb, Amurin-2b",FLPLLLSALPSFLCLVFKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_6842,"BP307, R-BP100",RRLFRRILRYL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_6855,"Pro-apoptotic peptide, PAP",KLAKLAKKLAKLAK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_7386,Citropin 1.1,GLFDVIKKVASVIGGL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_7699,"Cathelicidin-related peptide, Oh-Cath",KFFKKLKNSVKKRAKKFFKKPRVIGVSIPF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_8151,AaeAP1,FLFSLIPSVIAGLVSAIRN,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_8152,AaeAP2,FLFSLIPSAIAGLVSAIRN,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8153,"AaeAP1 [S4,8,15K; A11K, N19K]",FLFKLIPKVIKGLVKAIRK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8154,"AaeAP2 [S4,8,15K; A11K, N19K]",FLFKLIPKAIKGLVKAIRK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8383,Peptide P [L21A],KWKSFLKTFKSAKKTVLHTAAKAISS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8384,Peptide P [L17A],KWKSFLKTFKSAKKTVAHTALKAISS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8385,"Peptide P [L17,21A]",KWKSFLKTFKSAKKTVAHTAAKAISS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8386,"Peptide P [L6,17A]",KWKSFAKTFKSAKKTVAHTALKAISS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8795,"Pa-MAP, Antifreeze peptide analogue",HTASDAAAAAALTAANAAAAAAASMA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_9549,Crotalicidin (15-34),KKRLKKIFKKPMVIGVTIPF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_9755,Trichoplaxin,FFGRLKSVWSAVKHGWKAAKSR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10306,BP100 [Y10A],KKLFKKILKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10307,BP100 [Y10L],KKLFKKILKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10308,BP100 [Y10I],KKLFKKILKIL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10309,BP100 [Y10G],KKLFKKILKGL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10310,BP100 [Y10T],KKLFKKILKTL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10311,BP100 [Y10Q],KKLFKKILKQL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10312,BP100 [Y10E],KKLFKKILKEL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10313,BP100 [Y10D],KKLFKKILKDL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10314,BP100 [Y10R],KKLFKKILKRL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10315,BP100 [Y10H],KKLFKKILKHL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10330,BP308,RRLFRRILRRL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10331,Tumor homing peptide,CREKA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10332,"BP327, CREKA+BP16",CREKAKKLFKKILKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10396,"vCPP 2319, Torque teno douroucouli vírus Capsid (16–35)",WRRRYRRWRRRRRWRRRPRR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10585,Brevinin-1ITa,IVPFLLGMVPKLVCLITKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10586,Temporin-ITa,FLGAIAQALTSLLGKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10682,Decoralin [K8L],SLLSLIRLLIT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10683,Decoralin [I10L],SLLSLIRKLLT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10721,RL1,RLLRLLRRLLRLLR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10723,KL1,KLLKLLKKLLKLLK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10724,KL2,KLLKLLKLKKLLKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10730,SVS-2,KVKVKVKVPPTKVKVKVK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10849,Dermaseptin-PH,ALWKEVLKNAGKAALNEINNLVQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10851,Phylloseptin-PHa,FLSLIPAAISAVSALANHF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11075,Amurin-2a,FLPLLLAGLPSFLCLVFKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11076,Amurin-2a [L4K],FLPKLLAGLPSFLCLVFKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11077,Amurin-2a [S11K],FLPLLLAGLPKFLCLVFKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11468,"Mastoparan-C, MP-C",LNLKALLAVAKKIL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11470,"t Mastoparan-C, tMP-C, Tat (49-57)-Mastoparan-C",RKKRRQRRRLNLKALLAVAKKIL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11539,Decoralin [S4P],SLLPLIRKLIT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11550,Decoralin [S1R],RLLSLIRKLIT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11551,Decoralin [L2F],SFLSLIRKLIT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11552,Decoralin [I6F],SLLSLFRKLIT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11553,"Decoralin [I6F,T11Del]",SLLSLFRKLI,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11554,Decoralin [T11W],SLLSLIRKLIW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11804,Dermaseptin DRS-CA-1,ALWKDLLKNVGKAAGKAVLNKVTDMVNQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11805,Dermaseptin DRS-DU-1,ALWKSLLKNVGKAAGKAALNAVTDMVNQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11806,"Dermaseptin DRS-DU-1 (1-13), DP-1",ALWKSLLKNVGKA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11807,"TAT(48-57)-G-Dermaseptin DRS-DU-1 (1-13), DP-2",GRKKRRQRRRGALWKSLLKNVGKA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12031,"Hemagglutinin (347-367)[E4G,E7A]-CAP7 (1-16); N-E5L-sC18",GLLEALAELLEGLRKRLRKFRNKIKEK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12032,"Hemagglutinin (347-367)[E4G,E7A]-Tat (48–60); N-E5L-Tat (48–60)",GLLEALAELLEGRKKRRQRRRPPQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12184,"Ranatuerin-2PLx, R2PLx",GIMDTVKNAAKNLAGQLLDKLKCKITAC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12185,"Ranatuerin-2PLx (1-22), R2PLx (1-22)",GIMDTVKNAAKNLAGQLLDKLK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12186,"Ranatuerin-2PLx [K24S], R2PLx [K24S]",GIMDTVKNAAKNLAGQLLDKLKCSITAC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12235,"Tachyplesin-3, Tachyplesin-2",KWCFRVCYRGICYRKCR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12255,"Antimicrobial peptide 1, Cn-AMP1",SVAGRAQGM,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12306,"ChMAP-28, MAP28 Protein (102-128)",GRFKRFRKKLKRLWHKVGPFVGPILHY,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12315,"Anti-lipopolysaccharide factor (32-51)[Y2A], L-2",HARIKPTFRRLKWKYKGKFW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12376,Pb-CATH4,TRSRWRRFIRGAGRFARRYGWRIA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12532,Odorranain-G-OT,FVPAILCSILKTC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12626,Phylloseptin-PHa [A7K],FLSLIPKAISAVSALANHF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12627,"Phylloseptin-Pha [A7K, V12I]",FLSLIPKAISAISALANHF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12628,"Phylloseptin-PHa [A7K, V12I, A16I]",FLSLIPKAISAISALINHF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12629,"Phylloseptin-PHa [A7K, A8I, V12I, A16I]",FLSLIPKIISAISALINHF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12630,"Phylloseptin-PHa [A7K, A8I, V12I, A16I, N17K]",FLSLIPKIISAISALIKHF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12674,"HEXIM1 (147-164), BR",QLGKKKHRRRPSKKKRHW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12675,"HEXIM1 (147-164)[K4,5,6,13,14,15R], BR-RRR12",QLGRRRHRRRPSRRRRHW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12680,"LTV-HEXIM1 (147-164, LTV-BR",LTVSPWYGCGQLGKKKHRRRPSKKKRHW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12682,X13,MPFSTGKRIMLGE,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12683,LTV-X13,LTVSPWYGCGMPFSTGKRIMLGE,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12684,"LTV-PAP, LTV-KLA",LTVSPWYGCGKLAKLAKKLAKLAK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12878,Brevinin 2R,KLKNFAKGVAQSLLNKASCKLSGQC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13109,No Description,ALFGILKKAFGKILTIFAGLPGVV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13110,No Description,GLGDFIKAIAKHLGPLIGILPSKLKVAA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13111,No Description,GLKDPLKSVAKHLVK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13112,No Description,GLVMLVKKAGLT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13113,No Description,IIFGVIKALSG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13114,No Description,FLGPTIGKIAKFILKHIVGLGDAALV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13116,No Description,GIVTILKGAVGVILGGL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13117,No Description,GLFKIISGIA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13118,No Description,GLGMIAHGV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13119,No Description,GLWKILKKGA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13157,No Description,GLFAILKKLVNLVG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13158,No Description,GLFKIISKLAKKA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13159,No Description,GLPLFLKKLGSAV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13160,No Description,GLWGVIKALGGHVG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13164,No Description,GLLALLGELAEHLGSKI,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13166,No Description,GTFAIIQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13170,No Description,GDGDIMKGIAGH,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13171,No Description,GLPQIISKVVKT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13343,FLAKO5 AMD,FALAKLAKKAKAKLKKALKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13425,FhHDM-1p2  (14-31),ITEVITILLNRLTDRLEK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13426,"FhHDM-1p2  (14-31) [E3K, I7K, D14K, R15K, E17S]",ITKVITKLLNRLTKILSK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13541,"Apidaecin-1B [R4K, I8R]",GNNKPVYRPQPRPPHPRL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13548,Pyrrhocoricin,VDKGSYLPRPTPPRPIYNRN,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13550,"Pyrrhocoricin [L7R, R14K]",VDKGSYRPRPTPPKPIYNRN,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13626,Ranatuerin-2Pb (1-16),SFLTTVKKLVTNLAAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13647,"AcrAP1, AP1-Z1",FLFSLIPHAISGLISAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13648,"AcrAP1 [S4K,H8K,S11K,S15K]",FLFKLIPKAIKGLIKAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13649,AcrAP2,FLFSLIPNAISGLLSAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13650,"AcrAP2 [S4K,N8K,S11K,S15K]",FLFKLIPKAIKGLLKAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13887,Tachyplesin-1,KWCFRVCYRGICYRRCR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13908,Nigrocin-2-OV,FLPAIAGLAAKFLPKIFCAITKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13909,Brevinin-1-PLr,FLPAIAGVAAKFLPKIFCAITKKC,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13929,"P-rpl39e (9-18)[A15K, A16I]",KKLRLKIAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_14048,"Dermaseptin-PS4, Der-PS4",ALWKTLLKHVGKAAGKAALNAVTDMVNQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14145,Hymenochirin-1Pa [D9K],LKLSPKTKKTLKKVLKGAIKGAIAIASMA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_14233,Dermaseptin-PT9,GLWSKIKDAAKTAGKAALGFVNEMV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14234,"Dermaseptin-PT9 [D8K,E23K]",GLWSKIKKAAKTAGKAALGFVNKMV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14291,No Description,KLWKKIEKLIKKLLTSIR,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14292,No Description,YIWARAERVWLWWGKFLSL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14293,No Description,DLFKQLQRLFLGILYCLYKIW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14294,No Description,AIKKFGPLAKIVAKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14295,No Description,RWNGRIIKGFYNLVKIWKDLKG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14296,No Description,KVWKIKKNIRRLLHGIKRGWKG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14297,No Description,GFWARIGKVFAAVKNL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14298,No Description,AFLYRLTRQIRPWWRWLYKW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14299,No Description,RIWGKHSRYIKIVKRLIQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14300,No Description,QIWHKIRKLWQIIKDGF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14301,FLAK25 AMD,FAKKLAKLAKKLAKLALAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14302,FLAKO4 AMD,FALALKALKKLAKKLKKLAKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14303,FLAKO6 AMD,FALALKALKKLKKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14304,CA(1-7)-Hecate11/23,KWKLFKKALKKLKKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14619,Lavracin,WDPYFAGVKKLTKAILAVRA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14621,"Lavracin [D2G,P3K,Y4F]",WGKFFAGVKKLTKAILAVRA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14622,"Lavracin [A17G,V18E,R19I]",WDPYFAGVKKLTKAILGEIA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14623,"Lavracin [D2G,P3K,Y4F,A17G,V18E,R19I]",WGKFFAGVKKLTKAILGEIA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14700,"Mastoparan-L [I1K,N2I,A5R,L9K,A10I]",KILKRLAAKIKKIL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14701,"Mastoparan-L [A5K,L9R,A10I,I13K,L14I]",INLKKLAARIKKKI,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14716,"P-MerP fragment [F5K,A6L,A9R,V13K,V14I], EcDBS1R5",PMKKLKLALRLAAKIAPVW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14786,BP100-K,KKLFKKILKYLK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14980,"Chensinin-1 [A2K;G4,7,11W;L12H;K14A;H18L]",SKVWRHWRRFWHRAHRKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_14985,Cathelicidin ModoCath5,WYQLIRTFGNLIHQKYRKLLEAYRKLRD,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_14986,Cathelicidin ModoCath6,VRRSKRGIKVPSFVKKVLKDVVSESIS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_15801,"Figainin 2, Figainin-02",FLGAILKIGHALAKTVLPMVTNAFKPKQ,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15913,"Hecate, DP1",FALALKALKKALKKLKKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15914,Hecate AMD,FALALKALKKALKKLKKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15918,Shiva 10,FAKKLAKKLKKLAKKLAKLALAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15919,FLAKO6,FALALKALKKLKKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15920,FLAKO6 R,FAKKLAKKLKKLAKLALAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15921,KAL V,VALALKALKKALKKLKKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15922,FLAK17 AMD,FALALKKALKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15924,FLAK43 AMD,FAKKLAKLAKKLLAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15925,FLAK44 AMD,FAKKLAKLAKKALAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15926,FLAK62 AMD,FALAKKALKKAKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15927,FLAK06 R AMD,FAKKLAKKLKKLAKLALAK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15928,FLAK51 AMD,FAKKLAKLALKLAKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15929,FLAK57 AMD,FAKKLAKKLAKLAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15930,FLAK71 AMD,FAKKLKKLAKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15931,FLAK57 AMD,FAKKALKALKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15942,FLAK50V AMD,VAKLLAKLAKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15943,FLAK50F AMD,FAKLLAKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15944,FLAK26V AMD,VAKKLAKLAKKLAKLAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15945,FLAK50C AMD,FAKLLAKLAKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15946,FLAK50E AMD,FAKLLKLAAKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15947,FLAK80 AMD,FAKLLAKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15948,FLAK81 AMD,FAKKLAKALL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15949,FLAK82 AMD,FAKKLAKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15950,FLAK83M AMD,FAKLAKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15951,FLAK26,FAKKLAKLAKKLAKLAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15952,FLAK17C AMD,FAKALKALLKALKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15953,FLAK50H AMD,FAKLLAKLAKAKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15954,FLAK50G AMD,FAKLLAKLAKLKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15955,Shiva 10 (1-18)-KWKL,FAKKLAKKLKKLAKKLAKKWKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15956,Shiva 10 (1-18)-KWKL,FAKKLAKKLKKLAKKLAKKWKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15957,CA(1-7)-CA(1-7)[W2T]-Shiva 10 (1-9),KWKLFKKKTKLFKKFAKKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15958,FLAK54 AMD,FAKKLAKKLAKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15959,FLAK56 AMD,FAKKLAKKLAKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15960,FLAK58 AMD,FAKKLAKKLAKAAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15961,FLAK72 AMD,FAKKLAKKAKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15962,FLAK75 AMD,FAKKLKKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15963,CA(1-7)[W2T]-Shiva 10 (1-16),KTKLFKKFAKKLAKKLKKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15964,CA(1-7)-CA(1-7)[W2T]-Shiva 10 (1-9),KWKLFKKKTKLFKKFAKKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15965,FLAK50B AMD,FAKALAKLAKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15975,FLAK50I AMD,FAKLLALALKLKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15976,FLAK50K AMD,FAKLLAKLAKAKA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15977,FLAK50L AMD,FAKLLAKLAKAKG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15979,Shiva-11 (1-16)-ME(2-8),FAKKLAKKLKKLAKKLIGAVLKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15980,FLAK50N AMD,FAKLLAKALKLKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15981,FLAK50O AMD,FAKLLAKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15982,FLAK50P AMD,FAKLLAKALKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15983,PYL-ME,KIAKVALAKLGIGAVLKVLTTGL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15984,FLAK26-D1,FAKKLAKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15985,Vishnu3,MPKEKVFLKIEKMGRNIRN,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15986,FLAK26-D2,FAKKLAKLAKKLAKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15987,FLAK26-D3,FAKKLLAKALKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15988,FLAK50 Q1,FAKFLAKFLKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15989,FLAK50 Q2,FAKLLFKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15995,FLAK50 Q3,FAKLLAKFLKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16007,FLAK50 Q4,FAKLLAKAFKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16008,FLAK50 Q5,FAKLFAKAFKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16009,FLAK50 Q6,FAKLLAKALKKFL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16010,FLAK50 Q7,FAKLLAKALKKFAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16011,FLAK50 Q8,FAKLLAKLAKKFAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16012,FLAK50 Q9,FAKLFAKLAKKFAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16013,FLAK50 Q10,FKLAFKLAKKAFL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16014,FLAK50 T1,FAKLLAKLAK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16015,FLAK50 T2,FAKLLAKLAKKVL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16016,FLAK50 T3,FAKLLAKLAKKIL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16017,FLAK50 Z4,FAKLWAKLAFGKGIGKVGKKLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16018,FLAK50 Z5,FAKLWAKLAKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16019,FLAK96,FALALKALKKAL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16162,Figainin 1,FIGTLIPLALGALTKLFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16392,Ocellatin-3N,GIFDVLKNLAKGVITSLAS,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16496,"Citropin 1.1 [G15P]-G, Citropin A",GLFDVIKKVASVIGPLG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16499,"Ves-CP-M [[IL,L13Y], TempY",FLPLIGKLLSGLY,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16500,Kar,TTKKEELEKKKKT,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16507,Cathelicidin-BF-15-L,VKRFKKFFRKLKKSVL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16508,Cathelicidin-BF-15-LL,VKRFKKFFRKLKKSVLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16509,L-Cathelicidin-BF-15-LL,LVKRFKKFFRKLKKSVLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16510,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]",VRRFRRFFRRLRRSV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16511,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]-L",VRRFRRFFRRLRRSVL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16512,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]-LL",VRRFRRFFRRLRRSVLL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16514,"Cathelicidin-BF-15 [R9L,K13Del]",VKRFKKFFLKLKSV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16515,"Cathelicidin-BF-15 [K6L,K13Del]",VKRFKLFFRKLKSV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16516,"Cathelicidin-BF-15 [K2,5,6,10,12,13R;R9L]",VRRFRRFFLRLRRSV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16517,"Cathelicidin-BF-15 [K2,5,10,12,13R;R6L]",VRRFRLFFRRLRRSV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16518,"AcrAP1 [S4,11,15K;P7K], AP1-Z5b",FLFKLIKHAIKGLIKAFK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16594,No Description,KIFKKFKTIIKKVWRIFGRF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16595,No Description,RVFKKFHPIYHRVWRLWGHL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16596,No Description,HIIKKIRTWYRKAWHVLGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16597,No Description,KLYKKFRHILKKVWHYVGKI,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16598,No Description,KYIRHLKTWFKKVFKLIGEV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16599,No Description,KIFKKFKDFLKKIFQYLGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16600,No Description,HIFKKVKTYWKKLFRILGRF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16601,No Description,RLIKRLKTFVRKTWKWVGHF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16602,No Description,RFLKHFKTVYKRYWKVLGRL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16604,No Description,HRIRQLKTTIKKFWEIWPKI,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16605,No Description,QVFKKFRPFYRRPWELFGKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16606,No Description,QIIKKIRTWYRKAWHVLGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16608,No Description,HYIRHLKTWFHKPFKLIGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16609,No Description,KIFKKFKDWFKKAFHVLGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16610,No Description,QIFKKVKTWYKKAFQILGRL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16611,No Description,RLIKRIKTWYRKAWKVVGKF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16612,No Description,RFLKHLHTYYERAWHVIGHL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16613,No Description,HLIHRLHTYWHKPWHYLGKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16614,No Description,QRIRQLHTWIKKAWHIWPKI,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16615,No Description,QVVKKIRTWYHKAWHVLGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16616,No Description,QLIHKIRTWYRKAWHVLGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16617,No Description,HLLKKWRTWLRKAWHIVGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16618,No Description,QVLKKVRTWYRKAFHVIGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16619,No Description,QLLKKVRTWYRKAWHLYGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16620,No Description,QLIKKLRTWYRKAWHVLGKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16621,No Description,QIIKKVRTWIKKAWHLIGKI,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16622,No Description,QYLRRVRTWLRRAWHILGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16623,No Description,QLLKKIRTWYRKAWHVYGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16624,No Description,QIYKKYRTWYRKAWKVLGKV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16625,No Description,FLWIKLGKLAGAVLKLILGLKKVV,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16626,No Description,KWVKKVHNWLRRWIKVFEALFG,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16627,No Description,AWLKRIKKFLKALFWVWVW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16788,VmCT1 [F1K],KLGALWNVAKSVF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16789,VmCT1 [A9K],FLGALWNVKKSVF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16790,"VmCT1 [F1K,V12K]",KLGALWNVAKSKF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16791,"VmCT1 [G3K,N7K]",FLKALWKVAKSVF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16792,"VmCT1 [G3K,S11K]",FLKALWNVAKKVF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16793,"VmCT1 [N7K,S11K]",FLGALWKVAKKVF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16794,"VmCT1 [G3K,N7K,S11K]",FLKALWKVAKKVF,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16801,"Aurein-2.2 (1-14)[V10L, G11K, A12L, G14K]",GLFDIVKKVLKLLK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16928,BP100-KK,KKLFKKILKYLKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16929,BP100-KKL,KKLFKKILKYLKKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16930,L-BP100,LKKLFKKILKYL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16931,L-BP100-K,LKKLFKKILKYLK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16932,L-BP100-KK,LKKLFKKILKYLKK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16933,BP100 (1-10),KKLFKKILKY,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16934,L-BP100 (1-10),LKKLFKKILKY,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16935,KL-BP100 (1-10),KLKKLFKKILKY,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16974,"Phylloseptin-PV1, PPV1",FLSLIPKIAGGIAALVKNL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_17934,No Description,GKLRLIKKLWVKKWKKKGWKA,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_17983,"Aurein-2.2 (1-14)[V10L, G11R, A12L, G14K]",GLFDIVKKVLRLLK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_17984,No Description,GWFDILKHVFRLLK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_17985,No Description,GWYEIIKKIYKWLK,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_17986,No Description,VKAWAKVLKGFGKLLKGFGKL,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_17988,No Description,IRAWAKVLKGVGKILKGVGRW,breast adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_102,Dermaseptin S4 [M4K][N20K],ALWKTLLKKVLKAAAKAALKAVLVGANA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_197,BP100,KKLFKKILKYL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_564,"Drosocin, Drosocin-1",GKPRPYSPRPTSHPRPIRV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_696,"Novispirin G10, Ovispirin [I10G]",KNLRRIIRKGIHIIKKYG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_716,Puroindoline-A (34-46),FPVTWRWWKWWKG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_850,Thanatin,GSKKPVPIIYCNRRTGKCQRM,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_904,"Cecropin A (2-8) + Melittin (6-9), CM5, CM11",WKLFKKILKVL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_1011,Ranatuerin-2,GLFLDTLKGAAKDVAGKLEGLKCKITGCKLP,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_1074,Ovispirin-3 -OH,KNLRRIIRKIIHIIKKYG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_1204,"Bac2a [L2R][A3W][A11R], E6, Sub3, T69L",RRWRIVVIRVRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_1440,V681 [V13L],KWKSFLKTFKSALKTVLHTALKAISS,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_1441,V681 [V13A],KWKSFLKTFKSAAKTVLHTALKAISS,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_1443,V681 [V13S],KWKSFLKTFKSASKTVLHTALKAISS,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_1471,Brevinin-2DYb,GLFDVVKGVLKGAGKNVAGSLLEQLKCKLSGGC,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_1477,"Brevinin-1DYe, Brevinin-1CEa",FLIGMTQGLICLITRKC,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_1478,"Brevinin-2DYc, Brevinin-2RNa",GLFDVVKGVLKGVGKNVAGSLLEQLKCKLSGGC,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_1484,Odorranain-C1,GVLGAVKDLLIGAGKSAAQSVLKTLSCKLSNDC,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_1805,"Ranatuerin-2Lb, Ranatuerin-2PRd",GILSSIKGVAKGVAKNVAAQLLDTLKCKITGC,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_1836,Citropin 1.1 [D4A][G14K],GLFAVIKKVASVIKGL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_2018,"NK-2, NK-lysin (39-65)",KILRGVCKKIMRTFLRRISKDILTGKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_2020,C7S/NK27,KILRGVSKKIMRTFLRRISKDILTGKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_2021,NK23a,KISKKIMRTFLRRISKDILTGKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_2022,NK23b,KILRGVSKKIMRRISKDILTGKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_2023,NK23c,KILRGVSKKIMRTFLRRILTGKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_2024,NK11,KISKRILTGKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_2229,Tachyplesin-1,KWCFRVCYRGICYRRCR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_2261,Tachyplesin-1,KWCFRVCYRGICYRRCR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_2370,"Piscidin 1, Moronecidin",FFHHIFRGIVHVGKTIHRLVTG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_2573,Piscidin-3,FIHHIFRGIVHAGRSIGRFLTG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_3116,Anoplin,GLLKRIKTLL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_3311,"Halictine-2/11, HAL-2/11",GKWLSLLKHILK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_3343,Mastoparan-L,INLKALAALAKKIL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_3346,"Temporin-CDYb, Temporin-1CEb",ILPILSLIGGLL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_3348,"Dybowskin-2CDYa, Chensinin-1",SAVGRHGRRFGLRKHRKH,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_3414,Lasioglossin LL-III,VNWKKILGKIIKVVK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_3483,Temporin-CPa,IPPFIKKVLTTVF,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_3561,"Temporin-HN1, Tiannanensin",AILTTLANWARKFL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_3838,Tachyplesin-2,RWCFRVCYRGICYRKCR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4198,"Tilapia piscidin 3, TP3",FIHHIIGGLFSVGKHIHSLIHGH,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4294,Lycosin-I,RKGWFKAMKSIAKFIAKEKLKEHL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4320,"Antimicrobial peptide OEP3121, Earthworm peptide 5, EP5",ACSAG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4487,Viphi A,GSIPCGESCVFIPCISSVIGCACKSKVCYKN,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4488,Viphi D,GIPCGESCVFIPCISSVIGCSCSSKVCYRN,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4489,Viphi E,GSIPCGESCVFIPCISAVIGCSCSNKVCYKN,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4490,Viphi F,GSIPCGESCVFIPCISAIIGCSCSSKVCYKN,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4544,Temporin-1CEa,FVDLKKIANIINSIFGK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_4593,IK2,GIIKKIIKKI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_4594,IK3,GIIKKIIKKIIKKI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_4595,IK4,GIIKKIIKKIIKKIIKKI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_4726,Leucrocin I,NGVQPKY,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_5245,Bactenecin-7 (1-23),RRIRPRPPRLPRPRPRPLPFPRP,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_5499,"Transportan 10, TP10",AGYLLGKINLKALAALAKKIL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_5721,Temporin-1RNa,ILPIRSLIKKLL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_5722,Temporin-1RNb,FLPLKKLRFGLL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_5724,No Description,FSPQMLQDIIEKKTKIL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_5725,No Description,FSPQMLQDIIEAATAIL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_6070,"LL-37 (15-32)[E1G], GF-17",GFKRIVQRIKDFLRNLV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_6088,"Tachyplesin-3, Tachyplesin-2",KWCFRVCYRGICYRKCR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_6203,Penetratin,RQIKIWFQNRRMKWKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_6701,Temporin-1CEa,FVDLKKIANIINSIF,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_6841,RW-BP100,RRLFRRILRWL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_6842,"BP307, R-BP100",RRLFRRILRYL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_7163,No Description,WLRRIKAWLRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_7164,No Description,WLRRIKAWLRRIKA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_7581,Leucrocin I KT2,NGVQPKYKWWKWWKKWW,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_7582,Leucrocin I RT2,NGVQPKYRWWRWWRRWW,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_7631,"Pro-apoptotic peptide AMD, PAP AMD",KLAKLAKKLAKLAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_7651,"Buforin-2 (5-21), sh-Buforin",RAGLQFPVGRVHRLLRK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_8062,Chensinin-1CEb,LALERRSGWLRLFGLKPRRKH,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_8063,"Chensinin-3CE, Chensinin-2CE",NFAEIFAAVNKLIKQGVVKG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_8064,Temporin-1CEe,ILPIIGKILSTIFGK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_8128,Mastoparan-S,LRLKSIVSYAKKVL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_8199,Stigmurin,FFSLIPSLVGGLISAFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8383,Peptide P [L21A],KWKSFLKTFKSAKKTVLHTAAKAISS,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8384,Peptide P [L17A],KWKSFLKTFKSAKKTVAHTALKAISS,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8385,"Peptide P [L17,21A]",KWKSFLKTFKSAKKTVAHTAAKAISS,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8386,"Peptide P [L6,17A]",KWKSFAKTFKSAKKTVAHTALKAISS,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8797,"Penetratin [M12L], PenLeu",RQIKIWFQNRRLKWKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8798,"Penetratin [K13,15,16R], PenArg",RQIRIWFQNRRMRWRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8799,"Penetratin [R1,10,11K], PenLys",KQIKIWFQNKKMKWKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8800,"Penetratin (4-16), Pen13",KIWFQNRRMKWKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8801,"Penetratin (4-16)[K1,10,12,13R], Pen13Arg",RIWFQNRRMRWRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8802,"Penetratin (4-16)[R7,8K], Pen13Lys",KIWFQNKKMKWKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8803,"Penetratin (7-16), Pen10",FQNRRMKWKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8804,"Penetratin shuffled, PenShuf",RWFKIQMQIRRWKNKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8805,"Penetratin shuffled [M7L], PenShufLeu",RWFKIQLQIRRWKNKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8806,"Penetratin shuffled [R1,10,11K;M7L], PenShufLysLeu",KWFKIQLQIKKWKNKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8807,"Penetratin shuffled [K4,13,15,16R;M7L], PenShufArgLeu",RWFRIQLQIRRWRNRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_8812,W-R8,WRRRRRRRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_9317,No Description,GFRKFHKFWA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10346,"Crotamine (1–9,38–42)",YKQCHKKGGKKGSG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10358,TistH,ADMDFTGIAESIIKKIKETNAKPPA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10519,TAT-RasGAP317–326,GRKKRRQRRRGGWMWVTNLRTD,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10522,Sphistin (12-38),KAKAKAVSRSARAGLQFPVGRIHRHLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10721,RL1,RLLRLLRRLLRLLR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10723,KL1,KLLKLLKKLLKLLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10724,KL2,KLLKLLKLKKLLKL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10749,Temporin-La [F10S],LLRHVVKILSKYL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_10750,RGD-Temporin-La,RGDLLRHVVKILEKYL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_11270,"Stigmurin [S7K,G10K], StigA6",FFSLIPKLVKGLISAFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_11271,"Stigmurin [S3,7K;G10K], StigA16",FFKLIPKLVKGLISAFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_11335,Crotamine (30-39),CRWRWKCCKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_11956,"HDL-GBP (192-202) [P4K,M8K,P10L], HDH-LGBP-A1",WLWKAIWKLLT,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_11957,"HDL-GBP (192-202) [P4K,M8K,P10L,T11K], HDH-LGBP-A2",WLWKAIWKLLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12016,"CAP7 (1-12), sC18*",GLRKRLRKFRNK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12017,"Cathelicidin (135-146), Tylotoin",KCVRQNNKRVCK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12018,"Cathelicidin (135-146)-CAP7 (1-12), Tylotoin-sC18*",KCVRQNNKRVCKGLRKRLRKFRNK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12031,"Hemagglutinin (347-367)[E4G,E7A]-CAP7 (1-16); N-E5L-sC18",GLLEALAELLEGLRKRLRKFRNKIKEK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12032,"Hemagglutinin (347-367)[E4G,E7A]-Tat (48–60); N-E5L-Tat (48–60)",GLLEALAELLEGRKKRRQRRRPPQ,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_12216,"U1-SCRTX-Lg1a, Phospholipase D LgRec1 (162-177)",VGTDFSGNDDISDVQK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_12235,"Tachyplesin-3, Tachyplesin-2",KWCFRVCYRGICYRKCR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12237,Nicomicin-1 (1-17),GFWSSVWDGAKNVGTAI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12238,Nicomicin-1 (18-33),IKNAKVCVYAVCVSHK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12337,Jellein-1 [I4L],PFKLSLHL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12363,No Description,KKLIKVWAKGFKKAKKLFKGIG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12364,No Description,KKLIKVFAKGWKKAKKLFKGIG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12365,No Description,KKLIKVFAKGFKKAKKLWKGIG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12367,No Description,KKAAKAWAKGAKKAKKLAKGAG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_12532,Odorranain-G-OT,FVPAILCSILKTC,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12591,HPRP-A1,FKKLKKLFSKLWNWK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12592,HPRP-A1-TAT(49-57),FKKLKKLFSKLWNWKRKKRRQRRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12632,"Chionodracine [F1W; H4,15,17K; I9K; S11,21K]",WFGKLYRGKTKVVKKVKGLLKG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12678,"FGR (7-22)-X13, FGF-X13",AAVALLPAVLLALLAPMPFSTGKRIMLGE,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12780,SMAP-29 (1-18),RGLRRLGRKIAHGVKKYG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_12781,"SMAP-29 (1-18)[L3,6W][I10W][V14W]",RGWRRWGRKWAHGWKKYG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13184,NN2_0018,YLARAIRRTLARLLL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13189,NN2_0050,SWKKFFKKARSLPKLF,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13330,D2A21,FAKKFAKKFKKFAKKFAKFAFAF,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13331,D4E1,FKLRAKIKVRLRAKIKL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_13347,Temporin-CPb,FLPIVGRLISGIL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_13348,Temporin-1Ga,SILPTIVSFLSKVF,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_13349,Temporin-1OLa,FLPFLKSILGKIL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_13350,Temporin-1SPa,FLSAITSILGKFF,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13351,No Description,KFAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13352,No Description,KFAKKFAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13353,No Description,KFAKKFAKKFAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13354,No Description,KFAKKFAKKFAKKFAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13355,No Description,KFAKKFAKKFAKKFAKKFAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13356,No Description,KFAKKFAKKFAKKFAKKFAKKFAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13357,No Description,KFAKKFAKKFAKKFAKKFAKKFAKKFAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13362,No Description,RFARRFARRFARRFARRFARRFARRFAR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13364,No Description,FAKKFAKKFAKKFAKKFAKKFAKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13365,No Description,AKKFAKKFAKKFAKKFAKKFAKKF,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13366,No Description,KKFAKKFAKKFAKKFAKKFAKKFA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13367,No Description,LKKLLKKLLKKLLKKLLKKL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13368,No Description,LKKLLKKLLKKLLKKLLKKLLKKL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13369,No Description,LKKLLKKLLKKLLKKLLKKLLKKLLKKL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13371,No Description,KFAFKFAFKFAFKFAFKFAFKFAFKFAF,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13372,No Description,KFFKKFFKKFFKKFFKKFFKKFFKKFFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13373,No Description,KAAKKAAKKAAKKAAKKAAKKAAKKAAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13374,No Description,KKAKKKAKKKAKKKAKKKAKKKAKKKAK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13375,No Description,KFKKFKKFKKFKKFKKFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13376,No Description,KFKKFKKFKKFKKFKKFKKFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13377,No Description,KFKKFKKFKKFKKFKKFKKFKKFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13378,No Description,KFKKFKKFKKFKKFKKFKKFKKFKKFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13385,No Description,FKAFKAFKAFKAFKAFKA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13386,No Description,FKAFKAFKAFKAFKAFKAFKA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13387,No Description,FKAFKAFKAFKAFKAFKAFKAFKA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13388,No Description,FKAFKAFKAFKAFKAFKAFKAFKAFKA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13394,No Description,LKLKLKLKLKLKLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13395,No Description,LKLKLKLKLKLKLKLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13396,No Description,LKLKLKLKLKLKLKLKLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13397,No Description,LKLKLKLKLKLKLKLKLKLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13398,No Description,LKLKLKLKLKLKLKLKLKLKLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13399,No Description,LKLKLKLKLKLKLKLKLKLKLKLK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13402,No Description,LRLRLRLRLRLRLR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13403,No Description,LRLRLRLRLRLRLRLRLR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13404,No Description,LALALALALALALALALALALA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13425,FhHDM-1p2  (14-31),ITEVITILLNRLTDRLEK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13426,"FhHDM-1p2  (14-31) [E3K, I7K, D14K, R15K, E17S]",ITKVITKLLNRLTKILSK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_13431,Sarconesin II,VALTGLTVAEYFR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13881,No Description,IIKKIIKKIIKKI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13882,No Description,GIIKKIIKKIIKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13883,No Description,IIKKIIKKIIKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_13887,Tachyplesin-1,KWCFRVCYRGICYRRCR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13973,No Description,GLLKKLLKKLLKKL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_13974,No Description,GVVKKVVKKVVKKV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14055,No Description,AIIKKIIKKIIKKI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14056,No Description,EIIKKIIKKIIKKI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14057,No Description,KIIKKIIKKIIKKI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14058,No Description,VIIKKIIKKIIKKI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14059,No Description,GIIKKIIKKIIKKA,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14060,No Description,GIIKKIIKKIIKKE,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14061,No Description,GIIKKIIKKIIKKK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14062,No Description,GIIKKIIKKIIKKV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14066,"Tritrpticin [P5,9K]",VRRFKWWWKFLRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14252,Magainin-2 (1-17),GIGKFLHSAKKFGKAFV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14253,"Magainin-2 (1-17)[G3,13K; H7K; V17K], 17KKV",GIKKFLKSAKKFVKAFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14390,No Description,RKWWK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_14980,"Chensinin-1 [A2K;G4,7,11W;L12H;K14A;H18L]",SKVWRHWRRFWHRAHRKL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_15109,AMP 21,LRKVRRLLRRL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_15110,AMP 22,LRKVWRWLRRL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_15111,AMP 23,LRKFRRLLRRL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_15112,AMP 24,LRRLRRLLRRL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_15442,GBV-A10 [P16L],CWVRLGRYLLRRLKTLFT,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_15817,ROS modulator 1 (58-78),KTMMQSGGTFGTFMAIGMGIR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16120,Ovalbumin (277-287),RKIKVYLPRMK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16123,"Ovalbumin (277-287)[V5R, P8R, K11I]",RKIKRYLRRMI,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPR_16162,Figainin 1,FIGTLIPLALGALTKLFK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16507,Cathelicidin-BF-15-L,VKRFKKFFRKLKKSVL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16508,Cathelicidin-BF-15-LL,VKRFKKFFRKLKKSVLL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16509,L-Cathelicidin-BF-15-LL,LVKRFKKFFRKLKKSVLL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16510,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]",VRRFRRFFRRLRRSV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16511,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]-L",VRRFRRFFRRLRRSVL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16512,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]-LL",VRRFRRFFRRLRRSVLL,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16514,"Cathelicidin-BF-15 [R9L,K13Del]",VKRFKKFFLKLKSV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16515,"Cathelicidin-BF-15 [K6L,K13Del]",VKRFKLFFRKLKSV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16516,"Cathelicidin-BF-15 [K2,5,6,10,12,13R;R9L]",VRRFRRFFLRLRRSV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16517,"Cathelicidin-BF-15 [K2,5,10,12,13R;R6L]",VRRFRLFFRRLRRSV,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16920,No Description,EKKRLLKWWR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16921,No Description,KWWKLLRKKR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16981,Puroindoline-A (34-46)-K-Puroindoline-A (34-46),FPVTWRWWKWWKGKFPVTWRWWKWWKG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16982,Puroindoline-A (34-46),FPVTWRWWKWWKG,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16983,"Puroindoline-A (34-46)[F1R;P2R;V3R;T4R;K9,12R;G13R]",RRRRWRWWRWWRR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16984,"Puroindoline-A (34-46)[F1R,P2K,V3R,T4W,G13R]",RKRWWRWWKWWKR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16986,Puroindoline-A (39-44),RWWKWW,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16987,Puroindoline-A (39-45),RWWKWWK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16988,Puroindoline-A (38-44),WRWWKWW,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16990,Puroindoline-A (38-45),WRWWKWWK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_16991,Puroindoline-A (37-44)[T1W],WWRWWKWW,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17032,RTH-sh-Buforin,RTHRAGLQFPVGRVHRLLRK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17325,Ixosin [H3A],GLAKVMREVLGYERNSYKKFFLR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17326,Ixosin (4-23),KVMREVLGYERNSYKKFFLR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17327,"Ixosin [E8K,E13L,S16V]",GLHKVMRKVLGYLRNVYK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17328,"Ixosin [H3A,E8K,E13L,S16V]",GLAKVMRKVLGYLRNVYK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17329,"Ixosin (4-18)[E8K,E13L,S16V]",KVMRKVLGYLRNVYK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17330,Ixosin (1-12),GLHKVMREVLGY,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17331,Ixosin (12-23),YERNSYKKFFLR,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17332,Ixosin (1-18),GLHKVMREVLGYERNSYK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17333,Ixosin (4-18),KVMREVLGYERNSYK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_17334,Ixosin (7-18),REVLGYERNSYK,cervical carcinoma,UACD-ACPs_total.csv
+DBAASPS_260,(RW)3,RWRWRW,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_491,"Cathelicidin-4, Indolicidin",ILPWKWPWWPWRR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_626,Gaegurin-5,FLGALFKVASKVLPSVKCAITKKC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_655,Gaegurin 5 (1-11)[V8W],FLGALFKWASK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_887,Buforin-2 (5-13)[17-20]3,RAGLQFPVGRLLRRLLRRLLR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_926,Gaegurin 5 (1-11)[A4W],FLGWLFKVASK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_928,Gaegurin 5 (1-11)[A4W][V8W][S10W],FLGWLFKWAWK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_941,Gaegurin 5 (1-11)[G3W][A4W][V8W][S10W],FLWWLFKWAWK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_942,Gaegurin 5 (1-11)[A4W][V8W][S10K],FLGWLFKWAKK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_943,Gaegurin 5 (1-11)[G3K][A4W][V8W][S10K],FLKWLFKWAKK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1011,Ranatuerin-2,GLFLDTLKGAAKDVAGKLEGLKCKITGCKLP,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1241,"Protonectin, Agelaia-chemotactic peptide, Agelaia-CP",ILGTILGLLKGL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1417,"HB71, Shiva 10 (1-18)",FAKKLAKKLKKLAKKLAK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1418,"HB25, FLAKO3 AMD",FALALKALKKLLKKLKKLAKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1419,"HB35, FLAK26 AMD",FAKKLAKLAKKLAKLAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1421,"HB43, FLAK50 AMD",FAKLLAKLAKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1422,"HB55, FLAK50D AMD",FAKLLAKALKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1471,Brevinin-2DYb,GLFDVVKGVLKGAGKNVAGSLLEQLKCKLSGGC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1484,Odorranain-C1,GVLGAVKDLLIGAGKSAAQSVLKTLSCKLSNDC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1570,"Temporin-ALa, Amolopin-2a",FLPIVGKLLSGLSGLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1759,Longicalycinin A linear analogue 1,GYPFV,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1805,"Ranatuerin-2Lb, Ranatuerin-2PRd",GILSSIKGVAKGVAKNVAAQLLDTLKCKITGC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2018,"NK-2, NK-lysin (39-65)",KILRGVCKKIMRTFLRRISKDILTGKK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2407,Alyteserin-2a,ILGKLLSTAAGLLSNL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3178,Crabrolin,FLPLILRKIVTAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3238,"Anticancerous peptide 1, Cr-ACP1",AWKLFDDGV,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3261,"Halictine-1, HAL-1",GMWSKILGHLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3267,"Halictine-1/6, HAL-1/6",GMWSKILGHLIK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3269,"Halictine-1/9, HAL-1/9",GMWSKILGKLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3271,"Halictine-1/5, HAL-1/5",GMWKKILGHLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3272,"Halictine-1/12, HAL-1/12",GKWSKILGHLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3273,"Halictine-1/17, HAL-1/17",KMWSKILGHLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3274,"Halictine-1/10, HAL-1/10",GMWKKILGKLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3275,"Halictine-1/20, HAL-1/20",GKWSKILGKLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3276,"Halictine-1/19, HAL-1/19",GKWKKILGHLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3277,"Halictine-1/21, HAL-1/21",GKWKKILGKLIR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3286,"Halictine-1/15, HAL-1/15",GMWSKLLGHLLR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3287,"Halictine-2, HAL-2",GKWMSLLKHILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3289,"Halictine-2/4, HAL-2/4",GKWMSLLKKILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3291,"Halictine-2/2, HAL-2/2",GKWMKLLKHILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3292,"Halictine-2/1, HAL-2/1",GKWKSLLKHILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3297,"Halictine-2/18, HAL-2/18",GKWMSLLKHIWK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3298,"Halictine-2/19, HAL-2/19",GKWMSLLKHWLK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3299,"Halictine-2/20, HAL-2/20",GKWMSLWKHILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3303,"Halictine-2/24, HAL-2/24",GKFMSLLKHILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3306,"Halictine-2/6, HAL-2/6",GKWMSFLKHILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3309,"Halictine-2/13, HAL-2/13",GKWMTLLKHILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3311,"Halictine-2/11, HAL-2/11",GKWLSLLKHILK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3343,Mastoparan-L,INLKALAALAKKIL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3414,Lasioglossin LL-III,VNWKKILGKIIKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3415,Lasioglossin LL-III/1,VNWKKILAKIIKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3416,Lasioglossin LL-III/2,NVWKKILGKIIKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3417,Lasioglossin LL-III/3,VNWKKILKKIIKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3418,Lasioglossin LL-III/4,VNWKKILGKIKKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3427,Lasioglossin LL-III/11,VNWKKIILGKIIKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3429,Lasioglossin LL-III/15,VNFKKLLGKLLKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3435,Lasioglossin LL-III/23,VNWKKLLGKLLKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3438,Lasioglossin LL-III/26,VYWKKILGKIIKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3439,Lasioglossin LL-III/27,VNWKKVLGKVVKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3440,Lasioglossin LL-III/34,NKWKKILGKIIKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3441,Lasioglossin LL-III/37,VNWKKVLAKIIKVVK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3442,Macropin 1,GFGMALKLLKKVL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3443,Macropin 2,GTGLPMSERRKIMLMMR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3445,"Macropin 1 [G1A], Macropin 1/2",AFGMALKLLKKVL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3446,"Macropin 1 [G1L], Macropin 1/3",LFGMALKLLKKVL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3449,Macropin 1 [G3K],GFKMALKLLKKVL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3454,"Macropin 1 [7,10,11-R]",GFGMALRLLRRVL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3731,"Ranatuerin-2R-RA2, Ranatuerin-2Ra, Ranatuerin-2SHb, Andersonin-W2",AVNIPFKVHFRCKAAFC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3785,Hymenochirin-1B,IKLSPETKDNLKKVLKGAIKGAIAVAKMV,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3786,Hymenochirin-2B,LKIPGFVKDTLKKVAKGIFSAVAGAMTPS,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3787,Hymenochirin-3B,IKIPAVVKDTLKKVAKGVLSAVAGALTQ,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3788,Hymenochirin-4B,IKIPAFVKDTLKKVAKGVISAVAGALTQ,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4142,"LSEI_2386, m2386",DSIRDVSPTFNKIRRWFDGLFK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4194,Jindongenin-1a,DSMGAVKLAKLLIDKMKCEVTKAC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4195,Palustrin-2AJ1,GFMDTAKNVAKNVAVTLIDKLRCKVTGGC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4294,Lycosin-I,RKGWFKAMKSIAKFIAKEKLKEHL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4313,Palustrin-2ISb (1-29),GLWNSIKIAGKKLFVNVLDKIRCKVAGGC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4364,Alyteserin-2a [N15K],ILGKLLSTAAGLLSKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4366,Alyteserin-2a [G11K][N15K],ILGKLLSTAAKLLSKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4396,Hymenochirin-1Pa,LKLSPKTKDTLKKVLKGAIKGAIAIASMA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4405,Pseudhymenochirin-1Pb,IKIPSFFRNILKKVGKEAVSLIAGALKQS,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4406,Pseudhymenochirin-2Pa,GIFPIFAKLLGKVIKVASSLISKGRTE,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4422,Hymenochirin-1B [D9K],IKLSPETKKNLKKVLKGAIKGAIAVAKMV,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4544,Temporin-1CEa,FVDLKKIANIINSIFGK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4757,"Protegrin 4, PG4",RGGRLCYCRGWICFCVGR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4806,Indolicidin-OH,ILPWKWPWWPWRR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_6825,LL-37 KR-12,KRIVQRIKDFLR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_7581,Leucrocin I KT2,NGVQPKYKWWKWWKKWW,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_7582,Leucrocin I RT2,NGVQPKYRWWRWWRRWW,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_7699,"Cathelicidin-related peptide, Oh-Cath",KFFKKLKNSVKKRAKKFFKKPRVIGVSIPF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_8062,Chensinin-1CEb,LALERRSGWLRLFGLKPRRKH,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_8063,"Chensinin-3CE, Chensinin-2CE",NFAEIFAAVNKLIKQGVVKG,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_8064,Temporin-1CEe,ILPIIGKILSTIFGK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8286,OsDef2 (16-37),KGIRGYKGGYCKGAFKQTCKCY,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8287,"OsDef2 (16-37)[C26,34,36Del]",KGIRGYKGGYKGAFKQTKY,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8383,Peptide P [L21A],KWKSFLKTFKSAKKTVLHTAAKAISS,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8384,Peptide P [L17A],KWKSFLKTFKSAKKTVAHTALKAISS,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8385,"Peptide P [L17,21A]",KWKSFLKTFKSAKKTVAHTAAKAISS,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8386,"Peptide P [L6,17A]",KWKSFAKTFKSAKKTVAHTALKAISS,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8795,"Pa-MAP, Antifreeze peptide analogue",HTASDAAAAAALTAANAAAAAAASMA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8871,Melittin [I17K],GIGAVLKVLTTGLPALKSWIKRKRQQ,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8872,Melittin [G1I],IIGAVLKVLTTGLPALISWIKRKRQQ,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_9549,Crotalicidin (15-34),KKRLKKIFKKPMVIGVTIPF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10585,Brevinin-1ITa,IVPFLLGMVPKLVCLITKKC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10586,Temporin-ITa,FLGAIAQALTSLLGKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10749,Temporin-La [F10S],LLRHVVKILSKYL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10750,RGD-Temporin-La,RGDLLRHVVKILEKYL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10851,Phylloseptin-PHa,FLSLIPAAISAVSALANHF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11273,"Ribosome-inactivating protein PD-L1/PD-L2 (47-69), IKY23",IKYLLVKLQGASQKTITLMLRRN,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11542,(GS)4-Ctn[15–34],GSGSGSGSLKKIFKKPMVIGVTIPF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11938,BMAP-28(1-18),GGLRSLGRKILRAWKKYG,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11956,"HDL-GBP (192-202) [P4K,M8K,P10L], HDH-LGBP-A1",WLWKAIWKLLT,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11957,"HDL-GBP (192-202) [P4K,M8K,P10L,T11K], HDH-LGBP-A2",WLWKAIWKLLK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12031,"Hemagglutinin (347-367)[E4G,E7A]-CAP7 (1-16); N-E5L-sC18",GLLEALAELLEGLRKRLRKFRNKIKEK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12032,"Hemagglutinin (347-367)[E4G,E7A]-Tat (48–60); N-E5L-Tat (48–60)",GLLEALAELLEGRKKRRQRRRPPQ,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12180,KK14,KKFFRAWWAPRFLK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12183,KK14(R),KKFFRAWWARRFLK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12255,"Antimicrobial peptide 1, Cn-AMP1",SVAGRAQGM,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12315,"Anti-lipopolysaccharide factor (32-51)[Y2A], L-2",HARIKPTFRRLKWKYKGKFW,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12626,Phylloseptin-PHa [A7K],FLSLIPKAISAVSALANHF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12627,"Phylloseptin-Pha [A7K, V12I]",FLSLIPKAISAISALANHF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12628,"Phylloseptin-PHa [A7K, V12I, A16I]",FLSLIPKAISAISALINHF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12629,"Phylloseptin-PHa [A7K, A8I, V12I, A16I]",FLSLIPKIISAISALINHF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12630,"Phylloseptin-PHa [A7K, A8I, V12I, A16I, N17K]",FLSLIPKIISAISALIKHF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12678,"FGR (7-22)-X13, FGF-X13",AAVALLPAVLLALLAPMPFSTGKRIMLGE,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13343,FLAKO5 AMD,FALAKLAKKAKAKLKKALKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13627,Bowman-Birk proteinase inhibitor peptide PE-BBI,GALKGCWTKSIPPKPCK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13831,PPF-BBI,ALRGCWTKSIPPKPCP,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13832,PPF-BBI [K8F],ALRGCWTFSIPPKPCP,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13833,PPF-BBI [P16K],ALRGCWTKSIPPKPCK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13836,Tat (48-56) + PPF-BBI [5-15],RKKRRQRRRCWTKSIPPKPC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13929,"P-rpl39e (9-18)[A15K, A16I]",KKLRLKIAFK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14145,Hymenochirin-1Pa [D9K],LKLSPKTKKTLKKVLKGAIKGAIAIASMA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14301,FLAK25 AMD,FAKKLAKLAKKLAKLALAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14302,FLAKO4 AMD,FALALKALKKLAKKLKKLAKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14303,FLAKO6 AMD,FALALKALKKLKKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14304,CA(1-7)-Hecate11/23,KWKLFKKALKKLKKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14700,"Mastoparan-L [I1K,N2I,A5R,L9K,A10I]",KILKRLAAKIKKIL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14701,"Mastoparan-L [A5K,L9R,A10I,I13K,L14I]",INLKKLAARIKKKI,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14716,"P-MerP fragment [F5K,A6L,A9R,V13K,V14I], EcDBS1R5",PMKKLKLALRLAAKIAPVW,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15133,Z1,KAAKKWAKAAKKWAKAWKKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15134,Z2,KAAKKWAKAWKKAAKAWKKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15135,Z3,KAAKKAWKAWKKAAKAWKKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15136,Z4,KAAKKAWKAAKKAAKWWKKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15137,Z5,KAAKKAWKWAKKAAKWAKKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15138,Z6,KWWKKAAKAAKKAAKAAKKWA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15139,Z7,KAAKKAWKAAKKAWKAWKKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15140,Z8,KWAKKAAKWAKKAAKWAKKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15141,Z9,KAWKKAWKAAKKAWKAAKKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15142,Z10,AAKKWAKAKKWAKAKKWAKAA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15913,"Hecate, DP1",FALALKALKKALKKLKKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15914,Hecate AMD,FALALKALKKALKKLKKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15919,FLAKO6,FALALKALKKLKKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15920,FLAKO6 R,FAKKLAKKLKKLAKLALAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15921,KAL V,VALALKALKKALKKLKKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15922,FLAK17 AMD,FALALKKALKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15924,FLAK43 AMD,FAKKLAKLAKKLLAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15925,FLAK44 AMD,FAKKLAKLAKKALAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15926,FLAK62 AMD,FALAKKALKKAKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15927,FLAK06 R AMD,FAKKLAKKLKKLAKLALAK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15928,FLAK51 AMD,FAKKLAKLALKLAKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15929,FLAK57 AMD,FAKKLAKKLAKLAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15930,FLAK71 AMD,FAKKLKKLAKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15931,FLAK57 AMD,FAKKALKALKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15942,FLAK50V AMD,VAKLLAKLAKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15943,FLAK50F AMD,FAKLLAKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15944,FLAK26V AMD,VAKKLAKLAKKLAKLAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15946,FLAK50E AMD,FAKLLKLAAKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15947,FLAK80 AMD,FAKLLAKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15948,FLAK81 AMD,FAKKLAKALL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15949,FLAK82 AMD,FAKKLAKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15950,FLAK83M AMD,FAKLAKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15951,FLAK26,FAKKLAKLAKKLAKLAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15953,FLAK50H AMD,FAKLLAKLAKAKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15954,FLAK50G AMD,FAKLLAKLAKLKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15955,Shiva 10 (1-18)-KWKL,FAKKLAKKLKKLAKKLAKKWKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15956,Shiva 10 (1-18)-KWKL,FAKKLAKKLKKLAKKLAKKWKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15957,CA(1-7)-CA(1-7)[W2T]-Shiva 10 (1-9),KWKLFKKKTKLFKKFAKKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15958,FLAK54 AMD,FAKKLAKKLAKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15959,FLAK56 AMD,FAKKLAKKLAKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15960,FLAK58 AMD,FAKKLAKKLAKAAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15961,FLAK72 AMD,FAKKLAKKAKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15962,FLAK75 AMD,FAKKLKKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15963,CA(1-7)[W2T]-Shiva 10 (1-16),KTKLFKKFAKKLAKKLKKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15964,CA(1-7)-CA(1-7)[W2T]-Shiva 10 (1-9),KWKLFKKKTKLFKKFAKKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15965,FLAK50B AMD,FAKALAKLAKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15976,FLAK50K AMD,FAKLLAKLAKAKA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15977,FLAK50L AMD,FAKLLAKLAKAKG,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15979,Shiva-11 (1-16)-ME(2-8),FAKKLAKKLKKLAKKLIGAVLKV,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15980,FLAK50N AMD,FAKLLAKALKLKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15981,FLAK50O AMD,FAKLLAKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15982,FLAK50P AMD,FAKLLAKALKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15983,PYL-ME,KIAKVALAKLGIGAVLKVLTTGL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15984,FLAK26-D1,FAKKLAKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15985,Vishnu3,MPKEKVFLKIEKMGRNIRN,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15986,FLAK26-D2,FAKKLAKLAKKLAKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15987,FLAK26-D3,FAKKLLAKALKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15988,FLAK50 Q1,FAKFLAKFLKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15989,FLAK50 Q2,FAKLLFKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15995,FLAK50 Q3,FAKLLAKFLKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16007,FLAK50 Q4,FAKLLAKAFKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16008,FLAK50 Q5,FAKLFAKAFKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16009,FLAK50 Q6,FAKLLAKALKKFL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16010,FLAK50 Q7,FAKLLAKALKKFAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16011,FLAK50 Q8,FAKLLAKLAKKFAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16012,FLAK50 Q9,FAKLFAKLAKKFAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16013,FLAK50 Q10,FKLAFKLAKKAFL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16014,FLAK50 T1,FAKLLAKLAK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16015,FLAK50 T2,FAKLLAKLAKKVL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16016,FLAK50 T3,FAKLLAKLAKKIL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16017,FLAK50 Z4,FAKLWAKLAFGKGIGKVGKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16018,FLAK50 Z5,FAKLWAKLAKKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16019,FLAK96,FALALKALKKAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16101,Brevinin-1H,FALGAVTKVLPKLFCLITRKC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16102,"Brevinin-1H with transferred Rana-box, Brevinin-1Ha",FALGAVTCLIRTKCKVLPKLF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16103,Brevinin-1H [P11Y],FALGAVTKVLYKLFCLITRKC,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16392,Ocellatin-3N,GIFDVLKNLAKGVITSLAS,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16908,"Peroxin-13 (170-183)[G10K,K12G]",LARFVLRILKYGFK,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16913,"3-oxoacyl-[acyl-carrier-protein] reductase (117-131)[V1F,Y2K,T5W,L12A,R13L,A15L]",FKLVWKLLKKLALKL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16916,"Hydrogenase 4, subunit 3 (20-34)[I6W,G8L,I12L,Q14K]",LFSIIWKLNRKLIKA,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16936,Peptide BmKn2,FIGAIARLLSKIF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16937,IsCT [EK7],ILGKIWKGIKSLF,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16938,Mastoparan-like peptide 12d,INLKAIAAMAKKLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16939,"Temporin-AL-d, Amolopin-2e",FLPIAGKLLSGLSGLL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16955,"LSEI_2135 (53-68), LHH1",AFALIAGALYRIFHRR,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_17045,"Agelaia-MP [N2F,K5F,L6R,I10D,I11del,D12V]",IFWLFRGKADVAL,colon adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_17046,"Protonectin [L2,8F]",IFGTILGFLKGL,colon adenocarcinoma,UACD-ACPs_total.csv
+O00182,LEG9_HUMAN,MAFSGSQAPYLSPAVPFSGTIQGGLQDGLQ,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O00238,BMR1B_HUMAN,MLLRSAGKNVGTKKEDGESTAPTPRPKVL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O14965,AURKA_HUMAN,MDRSKENCISGPVKATAPVGGPKRVLVTQQ,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O14979,HNRDL_HUMAN,MEVPPRLSHVPPPLFPSAPATLASRSLSHW,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O15075,DCLK1_HUMAN,MSFGRDMELEHFDERDKAQRYSRGSRVNGL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O15392,BIRC5_HUMAN,MGAPTLPPAWQPFLKDHRISTFKNWPFLEG,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O60828,PQBP1_HUMAN,MPLPVALQTRLAKRGILKHLEPEPEEEIIA,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O75410,TACC1_HUMAN,MAFSPWQILSPVQWAKWTWSAVRGGAAGED,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O75460,ERN1_HUMAN,MPARRLLLLLTLLLPGLGIFGSTSTVTLPE,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+O95415,BRI3_HUMAN,MDHKPLLQERPPAYNLEAGQGDYACGPHGY,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P00533,EGFR_HUMAN,MRPSGTAGAALLALLAALCPASRALEEKKV,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P01116,RASK_HUMAN,MTEYKLVVVGAGGVGKSALTIQLIQNHFVD,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P04155,TFF1_HUMAN,MATMENKVICALVLVSMLALGTLAEAQTET,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P04626,ERBB2_HUMAN,MELAALCRWGLLLALLPPGAASTQVCTGTD,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P04637,P53_HUMAN,MEEPQSDPSVEPPLSQETFSDLWKLLPENN,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P06213,INSR_HUMAN,MATGGRRGAAAAPLLVAVAALLLGAAGHLY,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P07477,TRY1_HUMAN,MNPLLILFVAAALAAPFDDDDKIVGGYNC,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P07858,CATB_HUMAN,MWQLWASLCCLLVLANARSRPSFHPLSDEL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P08922,ROS1_HUMAN,MKNIYCLIPKLVNFATLGCLWISVVQCTVL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P09429,HMGB1_HUMAN,MGKGDPKKPRGKMSSYAFFVQTCREEHKKK,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P09619,PGFRB_HUMAN,MRLPGAMPALALKGELLLLSLLLLLEPQIS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P0C1S8,WEE2_HUMAN,MDDKDIDKELRQKLNFSYCEETEIEGQKKV,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P10914,IRF1_HUMAN,MPITRMRMRPWLEMQINSNQIPGLIWINKE,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P14091,CATE_HUMAN,MKTLLLLLLVLLELGEAQGSLHRVPLRRHP,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P17931,LEG3_HUMAN,MADNFSLHDALSGSGNPNPQGWPGAWGNQP,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P22455,FGFR4_HUMAN,MRLLLALLGVLLSVPGPPVLSLEASEEVEL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P22607,FGFR3_HUMAN,MGAPACALALCVAVAIVAGASSESLGTEQR,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P25054,APC_HUMAN,MAAASYDQLLKQVEALKMENSNLRQELEDN,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P25440BRD2_HUMAN,No Description,MLQNVTPHKLPGEGNAGLLGLGPEAAAPG,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P27037,AVR2A_HUMAN,MGAAAKLAFAVFLISCSSGAILGRSETQEC,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P29317,EPHA2_HUMAN,MELQAARACFALLWGCALAAAAAAQGKEVV,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P29322,EPHA8_HUMAN,MAPARGRLPALWVVTAAAAAATCVSAARG,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P30530,UFO_HUMAN,MAWRCPRMGRVPLAWCLALCGWACMAPRGT,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P35222,CTNB1_HUMAN,MATQADLMELDMAMEPDRKAAVSHWQQQSY,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P36894,BMR1A_HUMAN,MPQLYIYIRLLGAYLFIISRVQGQNLDSML,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P37173,TGFR2_HUMAN,MGRGLLRGLWPLHIVLWTRIASTIPPHVQK,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P40692,MLH1_HUMAN,MSFVAGVIRRLDETVVNRIAAGEVIQRPAN,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P42336,PK3CA_HUMAN,MPPRPSSGELWGIHLMPPRILVECLLPNGM,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P43246,MSH2_HUMAN,MAVQPKETLQLESAAEVGFVRFFQGMPEKP,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P43250,GRK6_HUMAN,MELENIVANTVLLKAREGGGGNRKGKSKKW,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P48960,AGRE5_HUMAN,MGGRVFLAFCVWLTLPGAETQDSRGCARWC,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P51161,FABP6_HUMAN,MAFTGKFEMESEKNYDEFMKLLGISSDVIE,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P51164,ATP4B_HUMAN,MAALQEKKTCGQRMEEFQRYCWNPDTGQML,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P51812,KS6A3_HUMAN,MPLAQLADPWQKMAVESPSDSAENGQQIMD,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P52333,JAK3_HUMAN,MAPPSEETPLIPQRSCSLLSTEAGALHVLL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P54646,AAPK2_HUMAN,MAEKQKHDRVKIGHYVLGDTLGVGTFGKV,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P54760,EPHB4_HUMAN,MELRVLLCWASLAAALEETLLNTKLETADL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P54762,EPHB1_HUMAN,MALDYLLLLLLASAVAAMEETLMDTRTATA,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P56470,LEG4_HUMAN,MAYVPAPGYQPTYNPTLPYYQPIPGGLNVG,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P80192,M3K9_HUMAN,MEPSRALLGCLASAAAAAPPGEDGAGAGAE,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P84022,SMAD3_HUMAN,MSSILPFTPPIVKRLLGWKKGEQNGQEEKW,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+P97298,PEDF_MOUSE,MQALVLLLWTGALLGHGSSQNVPSSSEGSP,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q04900,MUC24_HUMAN,MSRLSRSLLWAATCLGVLCVLSADKNTTQH,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q07912,ACK1_HUMAN,MQPEEGTGWLLELLSEVQLQQYFLRLRDDL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q08881,ITK_HUMAN,MNNFILLEEQLIKKSQQKRRTSPSNFKVRF,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q13315,ATM_HUMAN,MSLVLNDLLICCRQLEHDRATERKKEVEKF,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q15051,IQCB1_HUMAN,MKPTGTDPRILSIAAEVAKSPEQNVPVILL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q15059,BRD3_HUMAN,MSTATTVAPAGIPATPGPVNPPPPEVSNPS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q15772,SPEG_HUMAN,MQKARGTRGEDAGTRAPPSPGVPPKRAKVG,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q15796,SMAD2_HUMAN,MSSILPFTPPVVKRLLGWKKSAGGSGGAGG,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q15831,STK11_HUMAN,MEVVDPQQLGMFTEGELMSVGMDTFIHRID,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q16288,NTRK3_HUMAN,MDVSLCPAKCSFWRIFLLGSVWLDYVGSVL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q16539,MK14_HUMAN,MSQERPTFYRQELNKTIWEVPERYQNLSPV,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q58F21,BRDT_HUMAN,MSLPSRQTAIIVNPPPPEYINTKKNGRLTN,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q5JZY3,EPHAA_HUMAN,METCAGPHPLRLFLCRMQLCLALLLGPWRP,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q6GMV2,SMYD5_HUMAN,MAASMCDVFSFCVGVAGRARVSVEVRFVSS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q86SJ2,AMGO2_HUMAN,MSLRVHTLPTLLGAVVRPGCRELLCLLMIT,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q86UE8,TLK2_HUMAN,MMEELHSLDPRRQELLEARFTGVGVSKGPL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q86V86,PIM3_HUMAN,MLLSKFGSLAHLCGPGGVDHLPVKILQPAK,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q8IWB6,TEX14_HUMAN,MSRAVRLPVPCPVQLGTLRNDSLEAQLHEY,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q8N4C8,MINK1_HUMAN,MGDPAPARSLDDIDLSALRDPAGIFELVEV,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q8N511,TM199_HUMAN,MASSLLAGERLVRALGPGGELEPERLPRKL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q8NB16,MLKL_HUMAN,MENLKHIITLGQVIHKRCEEMKYCKKQCRR,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q8NEY8,PPHLN_HUMAN,MWSEGRYEYERIPRERAPPRSHPSDGYNRL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q8TCY9,URGCP_HUMAN,MASPGIEVELLGKGHSDLGEVAPEIKASER,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q8TDC3,BRSK1_HUMAN,MSSGAKEGGGSPAYHLPHPHPHPPQHAQY,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q8WZ42,TITIN_HUMAN,MTTQAPTFTQPLQSVVVLEGSTATFEAHIS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q92851,CASPA_HUMAN,MKSQGQHWYSSSDKNCKVSFREKLLIIDSN,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q92908,GATA6_HUMAN,MALTDGGWCLPKRFGAAGADASDSRAFPAR,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q969T4,UB2E3_HUMAN,MSSDRQRSDDESPSTSSGSSDADQRDPAAP,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q96QT4,TRPM7_HUMAN,MSQKSWIESTLTKRECVYIIPSSKDPHRCL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q99612,KLF6_HUMAN,MDVLPMCSIFQELQIVHETGYFSALPSLEE,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q99969,RARR2_HUMAN,MRRLLIPLALWLGAVGVGVAELTEAQRRGL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q99999,G3ST1_HUMAN,MLPPQKKPWESMAKGLVLGALFTSFLLLVY,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9BXJ9,NAA15_HUMAN,MPAVSLPPKENALFKRILRCYEHKQYRNGL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9BZL6,KPCD2_HUMAN,MATAPSYPAGLPGSPGPGSPPPPGGLELQS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9BZY9,TRI31_HUMAN,MASGQFVNKLQEEVICPICLDILQKPVTID,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9NYV4,CDK12_HUMAN,MPNSERHGGKKDGSGGASGTLQPSSGGGSS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9NZC7,WWOX_HUMAN,MAALRYAGLDDTDSEDELPPGWEERTTKDG,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9NZQ7,PD1L1_HUMAN,MRIFAVFIFMTYWHLLNAFTVTVPKDLYVV,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9P0L2,MARK1_HUMAN,MSARTPLPTVNERDTENHTSVDGYTEPHIQ,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9P289,STK26_HUMAN,MAHSPVAVQVPGMQNNIADPEELFTKLERI,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9UIF7,MUTYH_HUMAN,MTPLVSRLSRLWAIMRKPRAAVGSGHRKQA,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9UL19,PLAT4_HUMAN,MASPHQEPKPGDLIEIFRLGYEHWALYIGD,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9ULC0,MUCEN_HUMAN,MELLQVTILFLLPSICSSNSTGVLEAANNS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9UM00,TMCO1_HUMAN,MPRKRKCDLRAVRVGLLLGGGGVYGSRFRF,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9UPV9,TRAK1_HUMAN,MALVFQFGQPVRAQPLPGLCHGKLIRTNAC,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9Y2B0,CNPY2_HUMAN,MKGWGWLALLLGALLGTAWARRSQDLHCGA,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9Y3A4,RRP7A_HUMAN,MVARRRKCAARDPEDRIPSPLGYAAIPIKF,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q9Y4A5,TRRAP_HUMAN,MAFVATQGATVVDQTTLMKKYLQFVAALTD,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+Q14BT6|A4GCT_MOUSE,No Description,MLKEIYLSLSLVLVFACGLLYQLTMRSQCF,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_360,Magainin-2,GIGKFLHSAKKFGKAFVGEIMNS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1003,Pleurocidin,GWGSFFKKAAHVGKHVGKAALTHYL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1004,"Pleurocidin -AMD, NRC-04",GWGSFFKKAAHVGKHVGKAALTHYL,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2356,GW-A4,GAKALTKAATAFTKFYKTIW,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2358,GW-H1,GYNYAKKLANLAKKFANALW,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2360,GW-M1,GANAAKKLATFAKKIFTAYW,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_5368,Magainin-2 -AMD,GIGKFLHSAKKFGKAFVGEIMNS,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_7699,"Cathelicidin-related peptide, Oh-Cath",KFFKKLKNSVKKRAKKFFKKPRVIGVSIPF,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8108,GW-H1-scr,KYLNFAKWLKGANLAKYANA,Gastric Adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_197,BP100,KKLFKKILKYL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_260,(RW)3,RWRWRW,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_360,Magainin-2,GIGKFLHSAKKFGKAFVGEIMNS,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_535,"M-zodatoxin-Lt1a, Latarcin-1, Ltc-1",SMWSGMWRRKLKKLRNALKKKLKGE,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_564,"Drosocin, Drosocin-1",GKPRPYSPRPTSHPRPIRV,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1003,Pleurocidin,GWGSFFKKAAHVGKHVGKAALTHYL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1004,"Pleurocidin -AMD, NRC-04",GWGSFFKKAAHVGKHVGKAALTHYL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1569,"Brevinin-ALb, Amolopin-1b",FLPLAVSLAANFLPKLFCKITKKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1584,"Mastoparan-1, Mastoparan I, MPI, MP-1",IDWKKLLDAAKQIL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1650,Gymnin,KTCENLADDY,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1655,Antimicrobial ribonuclease,DNGEAGRAAR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1666,Agrocybin,ANDPQCLYGNVAAKF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1681,Alliumin,DDFLCAGGCL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1737,Cathelicidin-BF,KFFRKLKKSVKKRAKEFFKKPRVIGVSIPF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_1759,Longicalycinin A linear analogue 1,GYPFV,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_1924,Defensin AFP1 / Hs-AFP1,DGVKLCDVPSGTWSGHCGSSSKCSQQCKDREHFAYGGACHYQFPSVKCFCKRQC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_2204,"Temporin-SHa, Temporin-1Sa",FLSGIVGMLGKLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2317,"Gaegurin 6 (4-24), GGN6 (4-24)",LLAGLAANFLPTIICKISYKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_2318,Gaegurin-6,FLPLLAGLAANFLPTIICKISYKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2319,"Gaegurin 6 (1, 6-24), GGN6 (1, 6-24)",FAGLAANFLPTIICKISYKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2320,"Gaegurin 6 [P3K][A6K][C7K][N11K], GGN6 [P3K][A6K][C7K][N11K]",FLKLLKKLAAKFLPTIICKISYKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2322,PTP6,FLKLLKKLAAKLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2323,"Gaegurin-5 (1-13)[V8A,A9L,V12L], PTP7",FLGALFKALSKLL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2324,PTP8,FLKLLAGLLKNFA,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_2335,Temporin-1DRa,HFLGTLVNLAKKIL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2350,GW-Q3,GANLAKKFYTYINKFINYAW,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2351,GW-Q4,GANAAKKFATIAKKFINYLW,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2353,GW-Q6,GIKIAKKAITIAKKIAKIYW,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2357,GW-A5,GATYAKKIIKTITKIATTAW,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2358,GW-H1,GYNYAKKLANLAKKFANALW,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_2407,Alyteserin-2a,ILGKLLSTAAGLLSNL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_2820,K6L2W3,KLWKKWKKWLK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_3277,"Halictine-1/21, HAL-1/21",GKWKKILGKLIR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_3353,"Peptide Hp1090, Um5",IFKAIWSGIKSLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_3414,Lasioglossin LL-III,VNWKKILGKIIKVVK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_3536,Brevinin-1BYa,FLPILASLAAKFGPKLFCLVTKKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_3753,"Mucroporin-M1, Mucroporin [G3,11R,P6K,G10K]",LFRLIKSLIKRLVSAFK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_3785,Hymenochirin-1B,IKLSPETKDNLKKVLKGAIKGAIAVAKMV,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_3786,Hymenochirin-2B,LKIPGFVKDTLKKVAKGIFSAVAGAMTPS,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_3787,Hymenochirin-3B,IKIPAVVKDTLKKVAKGVLSAVAGALTQ,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_3788,Hymenochirin-4B,IKIPAFVKDTLKKVAKGVISAVAGALTQ,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_3893,"Phyllin-AC, Phylloseptin-L1, Medusin-AC",LLGMIPLAISAISALSKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_4294,Lycosin-I,RKGWFKAMKSIAKFIAKEKLKEHL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_4298,TsAP2,FLGMIPGLIGGLISAFK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_4364,Alyteserin-2a [N15K],ILGKLLSTAAGLLSKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_4366,Alyteserin-2a [G11K][N15K],ILGKLLSTAAKLLSKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_4418,"Brevinin-1BYa [C18S,C24S]",FLPILASLAAKFGPKLFSLVTKKS,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_4422,Hymenochirin-1B [D9K],IKLSPETKKNLKKVLKGAIKGAIAVAKMV,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_4594,IK3,GIIKKIIKKIIKKI,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_4631,NS5A-derived peptide C5A,SWLRDIWDWICEVLSDFK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_5368,Magainin-2 -AMD,GIGKFLHSAKKFGKAFVGEIMNS,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_5443,Peptide Ctry2459,FLGFLKNLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_5444,Peptide Ctry2459 [K6H][N7H],FLGFLHHLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_5445,Peptide Ctry2459 [G3H][K6H][N7H],FLHFLHHLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_6166,Ranatuerin-2VLb,GIMDTIKGAAKDLAGQLLDKLKCKITKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_6167,Brevinin-1VLa,FLGAIAGVAAKFLPKVFCFITKKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_6169,Brevinin-1VLc,FLPVIASVAAKVLPKVFCFITKKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_6170,Brevinin-1VLe,FLPLIAGVAASILPKIFCFITKKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_6333,"Om-hep1 (65-90), Hepcidin (65-90)",QSHLSMCSVCCNCCKNYKGCGFCCRF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_8070,Coprisin (22-30)[H23L],LLCIALRKK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_8199,Stigmurin,FFSLIPSLVGGLISAFK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_8203,Temporin-1Sa [S3K],FLKGIVGMLGKLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_9469,Temporin-SHd,FLPAALAGIGGILGKLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_9847,Cathelicidin-RC1,KKCKFFCKVKKKIKSIGFQIPIVSIPFK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_10354,"Temporin-1Sa [L2,9A;V6A]",FASGIAGMAGKLF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_10358,TistH,ADMDFTGIAESIIKKIKETNAKPPA,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_10436,"Bombinin-like peptide 7, BPL-7",GIGGALLSAGKSALKGLAKGLAEHFAN,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_10437,Bombinin H-BO,IIGPVLGLIGKALGGLL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_10749,Temporin-La [F10S],LLRHVVKILSKYL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_10750,RGD-Temporin-La,RGDLLRHVVKILEKYL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_10836,Bombinin-BO1,GIGSAILSAGKSIIKGLAKGLAEHF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_10837,Bombinin H-BO1,IIGPVLGLVGKALGGLL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_10878,Lynronne-1,LPRRNRWSKIWKKVVTVFS,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_10879,Lynronne-2,HLRRINKLLTRIGLYRHAFG,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_10880,Lynronne-3,NRFTARFRRTPWRLCLQFRQ,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_11171,"LL37 (14-21)+Cecropin-P1 (2-9), LC",GKEFKRIVWLSKTAKKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_11172,"LL37 (14-21)+Indolicidin (5-13), LI",GKEFKRIVKWPWWPWRR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_11173,"LL37 (14-21)+NP-1 (23-31), LN",GKEFKRIVGRIYRLCCR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12498,CRAMP (20-35),KKIGQKIKNFFQKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12499,CRAMP (20-35)[G4W],KKIWQKIKNFFQKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12500,CRAMP (20-35)[K2R][G4W],KRIWQKIKNFFQKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12501,CRAMP (20-35)[G4W][K6R],KKIWQRIKNFFQKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12502,CRAMP (20-35)[G4W][K8R],KKIWQKIRNFFQKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12503,CRAMP (20-35)[G4W][N9R],KKIWQKIKRFFQKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12504,CRAMP (20-35)[G4W][Q12R],KKIWQKIKNFFRKL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12591,HPRP-A1,FKKLKKLFSKLWNWK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12592,HPRP-A1-TAT(49-57),FKKLKKLFSKLWNWKRKKRRQRRR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_12632,"Chionodracine [F1W; H4,15,17K; I9K; S11,21K]",WFGKLYRGKTKVVKKVKGLLKG,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_14055,No Description,AIIKKIIKKIIKKI,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_14104,"Lactoferricin-H (19-30)[Q23K,N25A]",CFQWKRAMRKVR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_15442,GBV-A10 [P16L],CWVRLGRYLLRRLKTLFT,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_15450,"HCV gp (548–562), E2-42",QGSWFGCTWMNSTGF,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_15451,"HCV gp (552–566), E2-43",FGCTWMNSTGFTKTC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_15452,"HCV gp (692–706), E2-78",GLLHLHQNIVDVQYM,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_15453,"HCV gp (696–710), E2-79",LHQNIVDVQYMYGLS,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_15777,Claudin-1 (1-18),MANAGLQLLGFILAFLGW,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_15801,"Figainin 2, Figainin-02",FLGAILKIGHALAKTVLPMVTNAFKPKQ,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_16047,Ranatuerin-2SSa,GLISTIWNTASNVAGTLTDSVKCKFKKC,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_16048,Granuliberin-SSa,FIFLPIFRRPVS,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_16784,"Myotoxin II (105-117)[Y3,6W][Y5K,P9W,C11A], PEM-2 [W5K,A9W]",KKWRKWLKWLAKK,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPR_16940,"Temporin-ALa, Amolopin-2a",FLPIVGKLLSGLSGLL,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_17513,"Cecropin A-like 4 (3-18)[K2W,G5W,E9W,Q13W,H14N,T15W]",LWKIWKKIWRVGWNWR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_17516,"Cecropin A-like 4 (3-18)[K2W;G5,12W;E9W;Q13K;H14N;T15W]",LWKIWKKIWRVWKNWR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_17519,"Cecropin A-like 4 (3-18)[K2W,E9W,G12L,Q13W,H14N,T15W]",LWKIGKKIWRVLWNWR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_17523,"Cecropin A-like 4 (3-18)[K2W;G5,12W;K6W;E9W;Q13K;H14N;T15W]",LWKIWWKIWRVWKNWR,hepatocellular carcinoma,UACD-ACPs_total.csv
+DBAASPS_146,LL-37 fragment KR-12,KRIVQRIKDFLR,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_806,Melittin,GIGAVLKVLTTGLPALISWIKRKRQQ,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_1026,"Temporin-1Tl, Temporin-L",FVQWFSKFLGRIL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_1105,"Pore-forming peptide ameobapore A, EH-APP(40-64)",GFIATLCTKVLDFGIDKLIQLIEDK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_1106,"Pore-forming peptide ameobapore A-Mel, EH-APP(1-22)-Melittin (21-26)",GEILCNLCTGLINTLENLLTTKRKRQQ,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_1967,Ligatoxin-B,KSCCPSTTARNIYNTCRLTGASRSVCASLSGCKIISGSTCDSGWNH,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_2018,"NK-2, NK-lysin (39-65)",KILRGVCKKIMRTFLRRISKDILTGKK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_2452,Vitri peptide A,GIPCGESCVWIPCITSAIGCSCKSKVCYRN,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_4303,Psyle E,GVIPCGESCVFIPCISSVLGCSCKNKVCYRD,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_4304,Psyle C,KLCGETCFKFKCYTPGCSCSYPFCK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_4306,"Cathelicidin-3.4, ChBac3.4",RFRLPFRRPPIRIHPPPFYPPFRRFL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8931,M1,KRKILILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8932,M2,KRKILILILIL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8933,M3,ILILILILKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8935,M5,GSGILILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8936,M6,KRKSGSGSKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8966,N1,KRKRKILILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8968,N3,RKILILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8969,N4,KILILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8970,N5,ILILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8971,N6,LILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8972,N7,ILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_8973,N8,LIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9138,H4,KRKLIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9139,H5,KRKIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9140,H6,KRKKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9141,H7,KRKGKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9142,H8,KRKGSGKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9161,A1,RKRKLILILIKRKR,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9162,A2,KRKLILKRILIKRK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9163,A3,RKLILKRKRILIKR,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9165,A5,LILKRKRKRKRILI,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9167,S2,KKKIIIIIKKK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9168,S3,RRRLLLLLRRR,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9169,S4,KKKLLLLLKKK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9171,S6,KKKVVVVVKKK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9172,S7,RRRFFFFFRRR,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9173,S8,KKKFFFFFKKK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9174,O1,KKKIIIIIIKKK,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9535,Crotalicidin (1-14),KRFKKFFKKVKKSV,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_9549,Crotalicidin (15-34),KKRLKKIFKKPMVIGVTIPF,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_12671,"Acipensin 6, Ac6",ILELAGNAARDNKKTRIIPRHLQL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_15067,"LL-37 KR-12 [Q5A,D9A]",KRIVARIKAFLR,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_15068,"LL-37 KR-12 [Q5K,D9K]",KRIVKRIKKFLR,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPR_16644,"Cathelicidin-3.4, ChBac3.4",RFRLPFRRPPIRIHPPPFYPPFRRFL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_16645,ChBac3.4-1-NH2,RFRLPFRRIHPPPFVRIHPPPFYRRFL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_16646,ChBac3.4-1-COOH,RFRLPFRRIHPPPFVRIHPPPFYRRFL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_16648,ChBac3.4-2-COOH,RFRLPFRRPWPIRIHPPPFYPWPFRRFL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_16649,"ChBac3.4 (1-13, 15-26)",RFRLPFRRPPIRIPPPFYPPFRRFL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_16650,ChBac3.4 (12-26),RIHPPPFYPPFRRFL,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_16651,ChBac3.4 (1-19),RFRLPFRRPPIRIHPPPFY,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_16652,ChBac3.4 (1-14),RFRLPFRRPPIRIH,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_16653,RFR-ChBac3.4 (1-14),RFRRFRLPFRRPPIRIH,histiocytic lymphoma,UACD-ACPs_total.csv
+DBAASPS_197,BP100,KKLFKKILKYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_230,P18,KWKLFKKIPKFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPR_536,"M-zodatoxin-Lt2a, Latarcin-2a, Ltc-2a",GLFGKLIKKFGRKAISYAVKKARGKH,leukemia,UACD-ACPs_total.csv
+DBAASPR_779,Aurein-1.2,GLFDIIKKIAESF,leukemia,UACD-ACPs_total.csv
+DBAASPR_832,Maximin-1,GIGTKILGGVKTALKGALKELASTYAN,leukemia,UACD-ACPs_total.csv
+DBAASPR_835,Maximin 3,GIGGKILSGLKTALKGAAKELASTYLH,leukemia,UACD-ACPs_total.csv
+DBAASPR_841,Maximin 4,GIGGVLLSAGKAALKGLAKVLAEKYAN,leukemia,UACD-ACPs_total.csv
+DBAASPR_843,Maximin 5,SIGAKILGGVKTFFKGALKELASTYLQ,leukemia,UACD-ACPs_total.csv
+DBAASPS_887,Buforin-2 (5-13)[17-20]3,RAGLQFPVGRLLRRLLRRLLR,leukemia,UACD-ACPs_total.csv
+DBAASPS_968,"M-zodatoxin-Lt2a [I7Q], Latarcin-2a [I7Q], Ltc-2a [I7Q]",GLFGKLQKKFGRKAISYAVKKARGKH,leukemia,UACD-ACPs_total.csv
+DBAASPS_969,"M-zodatoxin-Lt2a [F10K], Latarcin-2a [F10K], Ltc-2a [F10K]",GLFGKLIKKKGRKAISYAVKKARGKH,leukemia,UACD-ACPs_total.csv
+DBAASPS_970,"M-zodatoxin-Lt2a [G11L], Latarcin-2a [G11L], Ltc-2a [G11L]",GLFGKLIKKFLRKAISYAVKKARGKH,leukemia,UACD-ACPs_total.csv
+DBAASPS_971,"M-zodatoxin-Lt2a (4-26), Latarcin-2a (4-26), Ltc-2a (4-26)",GKLIKKFGRKAISYAVKKARGKH,leukemia,UACD-ACPs_total.csv
+DBAASPS_972,"M-zodatoxin-Lt5a [M6R], Latarcin-5 [M6R], Ltc-5 [M6R]",GFFGKRKEYFKKFGASFKRRFANLKKRL,leukemia,UACD-ACPs_total.csv
+DBAASPS_973,"M-zodatoxin-Lt5a (4-28), Latarcin-5 (4-28), Ltc-5 (4-28)",GKMKEYFKKFGASFKRRFANLKKRL,leukemia,UACD-ACPs_total.csv
+DBAASPS_995,"Pleurocidin-like peptide AP1 (23-47), NRC-11",GWKSVFRKAKKVGKTVGGLALDHYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_996,"Pleurocidin-like peptide AP2 (23-47), NRC-12",GWKKWFNRAKKVGKTVGGLAVDHYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_997,"Pleurocidin-like peptide YT2 (23-47), NRC-07",RWGKWFKKATHVGKHVGKAALTAYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_998,"Pleurocidin-like peptide GcSc4C5 (22-47), NRC-14",AGWGSIFKHIFKAGKFIHGAIQAHND,leukemia,UACD-ACPs_total.csv
+DBAASPS_999,"Pleurocidin-like peptide GcSc4B7, NRC-15",GFWGKLFKLGLHGIGLLHLHL,leukemia,UACD-ACPs_total.csv
+DBAASPS_1000,"Pleurocidin-like peptide GC3.2 (23-40), NRC-18",GWKKWFTKGERLSQRHFA,leukemia,UACD-ACPs_total.csv
+DBAASPS_1001,"Pleurocidin-like peptide Hb26 (23-46), NRC-19",FLGLLFHGVHHVGKWIHGLIHGHH,leukemia,UACD-ACPs_total.csv
+DBAASPR_1004,"Pleurocidin -AMD, NRC-04",GWGSFFKKAAHVGKHVGKAALTHYL,leukemia,UACD-ACPs_total.csv
+DBAASPR_1026,"Temporin-1Tl, Temporin-L",FVQWFSKFLGRIL,leukemia,UACD-ACPs_total.csv
+DBAASPS_1052,"P-Lactoferricin (20-30)[Q21,23;N25Del; K28I,V29R], LF11-322",PFWRIRIRR,leukemia,UACD-ACPs_total.csv
+DBAASPR_1253,Aurein-2.5,GLFDIVKKVVGAFGSL,leukemia,UACD-ACPs_total.csv
+DBAASPR_1257,Aurein-3.1,GLFDIVKKIAGHIAGSI,leukemia,UACD-ACPs_total.csv
+DBAASPR_1261,Aurein-3.2,GLFDIVKKIAGHIASSI,leukemia,UACD-ACPs_total.csv
+DBAASPS_1404,"Pleurocidin-like peptide WFX (23-43), NRC-08",RSTEDIIKSISGGGFLNAMNA,leukemia,UACD-ACPs_total.csv
+DBAASPS_1410,"Pleurocidin-like prepropolypeptide (41-63), NRC-1",GKGRWLERIGKAGGIIIGGALDHL,leukemia,UACD-ACPs_total.csv
+DBAASPR_1413,"Pleurocidin-like peptide WF3, NRC-05",FLGALIKGAIHGGRFIHGMIQNHH,leukemia,UACD-ACPs_total.csv
+DBAASPR_1420,"Pleurocidin-like peptide WF4, NRC-06",GWGSIFKHGRHAAKHIGHAAVNHYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_1428,"Winter flounder Y, NRC-09",FFRLLFHGVHHGGGYLNAA,leukemia,UACD-ACPs_total.csv
+DBAASPS_1429,"Winter flounder Z, NRC-10",FFRLLFHGVHHVGKIKPRA,leukemia,UACD-ACPs_total.csv
+DBAASPS_1434,"Pleurocidin-like peptide GC3.8 (23-41), NRC-16",GWKKWLRKGAKHLGQAAIK,leukemia,UACD-ACPs_total.csv
+DBAASPS_1435,"Pleurocidin-like peptide GC3.8 (23-45), NRC-17",GWKKWLRKGAKHLGQAAIKGLAS,leukemia,UACD-ACPs_total.csv
+DBAASPR_1584,"Mastoparan-1, Mastoparan I, MPI, MP-1",IDWKKLLDAAKQIL,leukemia,UACD-ACPs_total.csv
+DBAASPR_1665,"Defensin-like protein, Coccinin",KQTENLADTY,leukemia,UACD-ACPs_total.csv
+DBAASPS_2018,"NK-2, NK-lysin (39-65)",KILRGVCKKIMRTFLRRISKDILTGKK,leukemia,UACD-ACPs_total.csv
+DBAASPR_2042,TA1686 Hepcidin-25 / LEAP,DTHFPICIFCCGCCHRSKCGMCCKT,leukemia,UACD-ACPs_total.csv
+DBAASPR_2204,"Temporin-SHa, Temporin-1Sa",FLSGIVGMLGKLF,leukemia,UACD-ACPs_total.csv
+DBAASPR_2229,Tachyplesin-1,KWCFRVCYRGICYRRCR,leukemia,UACD-ACPs_total.csv
+DBAASPR_2261,Tachyplesin-1,KWCFRVCYRGICYRRCR,leukemia,UACD-ACPs_total.csv
+DBAASPS_3073,CRAMP-18,GEKLKKIGQKIKNFFQKL,leukemia,UACD-ACPs_total.csv
+DBAASPS_3074,CRAMP-18[E2K],GKKLKKIGQKIKNFFQKL,leukemia,UACD-ACPs_total.csv
+DBAASPS_3075,CRAMP-18[Q9K],GEKLKKIGKKIKNFFQKL,leukemia,UACD-ACPs_total.csv
+DBAASPS_3076,CRAMP-18[N13K],GEKLKKIGQKIKKFFQKL,leukemia,UACD-ACPs_total.csv
+DBAASPS_3077,CRAMP-18[Q16K],GEKLKKIGQKIKNFFKKL,leukemia,UACD-ACPs_total.csv
+DBAASPS_3203,HHC-8,KIWWWWRKR,leukemia,UACD-ACPs_total.csv
+DBAASPR_3232,Temporin-SHf,FFFLSRIF,leukemia,UACD-ACPs_total.csv
+DBAASPR_3261,"Halictine-1, HAL-1",GMWSKILGHLIR,leukemia,UACD-ACPs_total.csv
+DBAASPS_3269,"Halictine-1/9, HAL-1/9",GMWSKILGKLIR,leukemia,UACD-ACPs_total.csv
+DBAASPS_3271,"Halictine-1/5, HAL-1/5",GMWKKILGHLIR,leukemia,UACD-ACPs_total.csv
+DBAASPS_3272,"Halictine-1/12, HAL-1/12",GKWSKILGHLIR,leukemia,UACD-ACPs_total.csv
+DBAASPS_3275,"Halictine-1/20, HAL-1/20",GKWSKILGKLIR,leukemia,UACD-ACPs_total.csv
+DBAASPS_3286,"Halictine-1/15, HAL-1/15",GMWSKLLGHLLR,leukemia,UACD-ACPs_total.csv
+DBAASPR_3287,"Halictine-2, HAL-2",GKWMSLLKHILK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3291,"Halictine-2/2, HAL-2/2",GKWMKLLKHILK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3292,"Halictine-2/1, HAL-2/1",GKWKSLLKHILK,leukemia,UACD-ACPs_total.csv
+DBAASPR_3414,Lasioglossin LL-III,VNWKKILGKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3415,Lasioglossin LL-III/1,VNWKKILAKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3416,Lasioglossin LL-III/2,NVWKKILGKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3418,Lasioglossin LL-III/4,VNWKKILGKIKKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPR_3420,Lasioglossin LL-III-OH,VNWKKILGKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3426,Lasioglossin LL-III/10,KNWKKILGKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3427,Lasioglossin LL-III/11,VNWKKIILGKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3429,Lasioglossin LL-III/15,VNFKKLLGKLLKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3435,Lasioglossin LL-III/23,VNWKKLLGKLLKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3438,Lasioglossin LL-III/26,VYWKKILGKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3439,Lasioglossin LL-III/27,VNWKKVLGKVVKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3440,Lasioglossin LL-III/34,NKWKKILGKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPS_3441,Lasioglossin LL-III/37,VNWKKVLAKIIKVVK,leukemia,UACD-ACPs_total.csv
+DBAASPR_3442,Macropin 1,GFGMALKLLKKVL,leukemia,UACD-ACPs_total.csv
+DBAASPR_3443,Macropin 2,GTGLPMSERRKIMLMMR,leukemia,UACD-ACPs_total.csv
+DBAASPS_3445,"Macropin 1 [G1A], Macropin 1/2",AFGMALKLLKKVL,leukemia,UACD-ACPs_total.csv
+DBAASPS_3446,"Macropin 1 [G1L], Macropin 1/3",LFGMALKLLKKVL,leukemia,UACD-ACPs_total.csv
+DBAASPS_3449,Macropin 1 [G3K],GFKMALKLLKKVL,leukemia,UACD-ACPs_total.csv
+DBAASPS_3454,"Macropin 1 [7,10,11-R]",GFGMALRLLRRVL,leukemia,UACD-ACPs_total.csv
+DBAASPR_3889,"Phylloseptin-1, PSN-1, PLS-S1",FLSLIPHIVSGVASIAKHF,leukemia,UACD-ACPs_total.csv
+DBAASPR_4146,Warnericin RK,MQFITDLIKKAVDFFKGLFGNK,leukemia,UACD-ACPs_total.csv
+DBAASPR_4194,Jindongenin-1a,DSMGAVKLAKLLIDKMKCEVTKAC,leukemia,UACD-ACPs_total.csv
+DBAASPR_4195,Palustrin-2AJ1,GFMDTAKNVAKNVAVTLIDKLRCKVTGGC,leukemia,UACD-ACPs_total.csv
+DBAASPR_4306,"Cathelicidin-3.4, ChBac3.4",RFRLPFRRPPIRIHPPPFYPPFRRFL,leukemia,UACD-ACPs_total.csv
+DBAASPS_4328,Cathelicidin-BF-15 -AMD,VKRFKKFFRKLKKSV,leukemia,UACD-ACPs_total.csv
+DBAASPS_4545,"SolyC, Defensin protein (60-76)",FSGGNCRGFRRRCFCTK,leukemia,UACD-ACPs_total.csv
+DBAASPS_4593,IK2,GIIKKIIKKI,leukemia,UACD-ACPs_total.csv
+DBAASPS_4594,IK3,GIIKKIIKKIIKKI,leukemia,UACD-ACPs_total.csv
+DBAASPS_4595,IK4,GIIKKIIKKIIKKIIKKI,leukemia,UACD-ACPs_total.csv
+DBAASPS_5151,Cecropin A (1-8) + P + Magainin 2 (4-12),KWKLFKKIPKFLHSAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5204,P18 [K9L],KWKLFKKILKFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5205,P18 (2-18),WKLFKKIPKFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5206,P18 (3-18) [L4W],KWFKKIPKFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5207,P18 (4-18) [L4W],WFKKIPKFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5209,P18 (5-18) [F5W],WKKIPKFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5211,P18 (1-17),KWKLFKKIPKFLHLAKK,leukemia,UACD-ACPs_total.csv
+DBAASPS_5213,P18 (1-16),KWKLFKKIPKFLHLAK,leukemia,UACD-ACPs_total.csv
+DBAASPS_5215,P18 (1-15),KWKLFKKIPKFLHLA,leukemia,UACD-ACPs_total.csv
+DBAASPS_5216,P18 (1-14),KWKLFKKIPKFLHL,leukemia,UACD-ACPs_total.csv
+DBAASPS_5218,P18 (1-13),KWKLFKKIPKFLH,leukemia,UACD-ACPs_total.csv
+DBAASPS_5225,P18 [K9S],KWKLFKKISKFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5248,Bactenecin-7 (1-16),RRIRPRPPRLPRPRPR,leukemia,UACD-ACPs_total.csv
+DBAASPS_5270,P18 (2-18) [W2F],FKLFKKIPKFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5271,P18 N-3L,KWFKKIPKFLHLLKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5272,P18 N-4L,WFKKIPKFLHLLKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5273,P18 N-5L,WKKIPKFLHLLKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5274,P18 C-1,KWKLFKKIPFLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5275,P18 C-3,KWKLFKKIPLHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5276,P18 C-5,KWKLFKKIPHLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5279,P18 C-7,KWKLFKKIPLAKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5280,P18 C-9,KWKLFKKIPLKKF,leukemia,UACD-ACPs_total.csv
+DBAASPS_5344,"Pleurocidin-like prepropolypeptide (6-25), NRC-2",WLRRIGKGVKIIGGAALDHL,leukemia,UACD-ACPs_total.csv
+DBAASPS_5360,Pleurocidin-like peptide NRC-123,GWKDWFRKAKKVGKTVGGLALNHYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_5361,Pleurocidin-like peptide NRC-124,GIRKWFKKAAHVGKEVGKVALNACL,leukemia,UACD-ACPs_total.csv
+DBAASPS_5362,Pleurocidin-like peptide NRC-125,GLKKWFKKAVHVGKKVGKVALNAYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_5363,Pleurocidin-like peptide NRC-126,GWRKWIKKATHVGKHIGKAALDAYI,leukemia,UACD-ACPs_total.csv
+DBAASPS_5364,Pleurocidin-like peptide NRC-127,GCKKWFKKAAHVGKNVGKVALNAYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_5365,Pleurocidin-like peptide NRC-128,GIRKWFKKAAHVGKKVGKVALNAYL,leukemia,UACD-ACPs_total.csv
+DBAASPR_5888,"P28, Pep27, Pep27 protein",MRKEFHNVLSSGQLLADKRPARDYNRK,leukemia,UACD-ACPs_total.csv
+DBAASPS_5909,Pep27 [2R2W][4E4W][G12W],MWKWFHNVLSSWQLLADKRPARDYNRK,leukemia,UACD-ACPs_total.csv
+DBAASPS_5910,Pep27 [R2W][4E4W][11S11W][G12W][Q13W],MWKWFHNVLSWWWLLADKRPARDYNRK,leukemia,UACD-ACPs_total.csv
+DBAASPS_5911,Pep27 [E4W][R19W][R22W][R26W],MRKWFHNVLSSGQLLADKWPAWDYNWK,leukemia,UACD-ACPs_total.csv
+DBAASPS_5912,Pep27 [R2W][P20W][D23W][K27W],MWKEFHNVLSSGQLLADKRWARWYNRW,leukemia,UACD-ACPs_total.csv
+DBAASPS_5913,Pep27 [R2W][E4W][R19W][P20W][R22W][D23W][R26W][K27W],MWKWFHNVLSSGQLLADKWWAWWYNWW,leukemia,UACD-ACPs_total.csv
+DBAASPR_6840,Brevinin CTcu5,LIAGLAANFLPQILCKIARKC,leukemia,UACD-ACPs_total.csv
+DBAASPS_7009,"Sus scrofa Uncharacterized protein (208-235), SP-E",DKPKKKPPPPAGPPPPPPPPPGPPPPGP,leukemia,UACD-ACPs_total.csv
+DBAASPS_7041,No Description,WKWLKKWIK,leukemia,UACD-ACPs_total.csv
+DBAASPS_7042,No Description,ILRWKWRWWRWRR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7043,No Description,ILPWKWRWWKWRR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7045,No Description,RWRRKWWWW,leukemia,UACD-ACPs_total.csv
+DBAASPS_7046,No Description,WRKFWKYLK,leukemia,UACD-ACPs_total.csv
+DBAASPS_7047,No Description,KRWWKWWRR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7048,No Description,RRWWKWWWR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7049,No Description,RLWWWWRRK,leukemia,UACD-ACPs_total.csv
+DBAASPS_7050,No Description,KWKWWWRKI,leukemia,UACD-ACPs_total.csv
+DBAASPS_7051,No Description,RIRRWKFRW,leukemia,UACD-ACPs_total.csv
+DBAASPS_7052,No Description,RLKRWWKFL,leukemia,UACD-ACPs_total.csv
+DBAASPS_7055,No Description,KRWWWWRFR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7057,No Description,KRWWRKWWR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7058,No Description,RRWWRWVVW,leukemia,UACD-ACPs_total.csv
+DBAASPS_7061,No Description,WFKMRWWGR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7063,No Description,KFKWWRMLI,leukemia,UACD-ACPs_total.csv
+DBAASPS_7064,No Description,FIKWKFRWWKWRK,leukemia,UACD-ACPs_total.csv
+DBAASPS_7065,No Description,RIKRWWWWR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7066,No Description,RWRWWWRVY,leukemia,UACD-ACPs_total.csv
+DBAASPS_7068,No Description,LKRRWKWWI,leukemia,UACD-ACPs_total.csv
+DBAASPS_7069,No Description,RRRIKIRWY,leukemia,UACD-ACPs_total.csv
+DBAASPS_7071,No Description,KRRWRIWLV,leukemia,UACD-ACPs_total.csv
+DBAASPS_7072,No Description,FFIYVWRRR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7073,No Description,IRMRIRVLL,leukemia,UACD-ACPs_total.csv
+DBAASPS_7075,No Description,LRFILWWKR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7076,No Description,RWWIRIRWH,leukemia,UACD-ACPs_total.csv
+DBAASPS_7078,No Description,LRRWIRIRW,leukemia,UACD-ACPs_total.csv
+DBAASPS_7080,No Description,WKIVFWWRR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7081,No Description,RQRRVVIWW,leukemia,UACD-ACPs_total.csv
+DBAASPS_7082,No Description,RRWRVIVKW,leukemia,UACD-ACPs_total.csv
+DBAASPS_7083,"Bactenecin-1 [L2R,C3W,R4K,W10W,C11R]",RRWKIVVIRWRR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7084,No Description,RLWRIVVIRVKR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7085,No Description,RLRRIVVIRVFR,leukemia,UACD-ACPs_total.csv
+DBAASPS_7086,No Description,VRLRIRVRVIRK,leukemia,UACD-ACPs_total.csv
+DBAASPS_7088,No Description,RKWKIKWYW,leukemia,UACD-ACPs_total.csv
+DBAASPS_7089,No Description,YRLRVKWKW,leukemia,UACD-ACPs_total.csv
+DBAASPS_7090,No Description,WKWRVRVTI,leukemia,UACD-ACPs_total.csv
+DBAASPS_7091,No Description,RTKKWIVWI,leukemia,UACD-ACPs_total.csv
+DBAASPS_7092,No Description,NWRKLYRRK,leukemia,UACD-ACPs_total.csv
+DBAASPS_7095,No Description,YKFRWRIYI,leukemia,UACD-ACPs_total.csv
+DBAASPS_7096,No Description,KRKKRFKWW,leukemia,UACD-ACPs_total.csv
+DBAASPR_8062,Chensinin-1CEb,LALERRSGWLRLFGLKPRRKH,leukemia,UACD-ACPs_total.csv
+DBAASPR_8063,"Chensinin-3CE, Chensinin-2CE",NFAEIFAAVNKLIKQGVVKG,leukemia,UACD-ACPs_total.csv
+DBAASPR_8064,Temporin-1CEe,ILPIIGKILSTIFGK,leukemia,UACD-ACPs_total.csv
+DBAASPS_8203,Temporin-1Sa [S3K],FLKGIVGMLGKLF,leukemia,UACD-ACPs_total.csv
+DBAASPS_8921,ApoE (133-150),LRVRLASHLRKLRKRLLR,leukemia,UACD-ACPs_total.csv
+DBAASPR_9466,"Phylloseptin-S2, PLS-S2",FLSLIPHIVSGVASLAKHF,leukemia,UACD-ACPs_total.csv
+DBAASPR_9468,"Phylloseptin-S4, PLS-S4",FLSMIPHIVSGVAALAKHL,leukemia,UACD-ACPs_total.csv
+DBAASPR_9469,Temporin-SHd,FLPAALAGIGGILGKLF,leukemia,UACD-ACPs_total.csv
+DBAASPS_9487,Temporin-Retro-SHf,FIRSLFFF,leukemia,UACD-ACPs_total.csv
+DBAASPS_9488,Temporin-SHf [S5R],FFFLRRIF,leukemia,UACD-ACPs_total.csv
+DBAASPS_9494,"Mastoparan-L [A5I, A8R]",INLKILARLAKKIL,leukemia,UACD-ACPs_total.csv
+DBAASPS_9535,Crotalicidin (1-14),KRFKKFFKKVKKSV,leukemia,UACD-ACPs_total.csv
+DBAASPS_9549,Crotalicidin (15-34),KKRLKKIFKKPMVIGVTIPF,leukemia,UACD-ACPs_total.csv
+DBAASPS_10306,BP100 [Y10A],KKLFKKILKAL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10307,BP100 [Y10L],KKLFKKILKLL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10308,BP100 [Y10I],KKLFKKILKIL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10309,BP100 [Y10G],KKLFKKILKGL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10310,BP100 [Y10T],KKLFKKILKTL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10311,BP100 [Y10Q],KKLFKKILKQL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10312,BP100 [Y10E],KKLFKKILKEL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10313,BP100 [Y10D],KKLFKKILKDL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10314,BP100 [Y10R],KKLFKKILKRL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10315,BP100 [Y10H],KKLFKKILKHL,leukemia,UACD-ACPs_total.csv
+DBAASPS_10354,"Temporin-1Sa [L2,9A;V6A]",FASGIAGMAGKLF,leukemia,UACD-ACPs_total.csv
+DBAASPS_10519,TAT-RasGAP317–326,GRKKRRQRRRGGWMWVTNLRTD,leukemia,UACD-ACPs_total.csv
+DBAASPS_11228,"Di PGLa-H [V5G], Kiadin-2",KIAKGALKALKIAKVALKAL,leukemia,UACD-ACPs_total.csv
+DBAASPS_11229,"Di PGLa-H [V5,15G], Kiadin-3",KIAKGALKALKIAKGALKAL,leukemia,UACD-ACPs_total.csv
+DBAASPS_11230,Kiadin-4,KIGKALGKALKALGKALGKA,leukemia,UACD-ACPs_total.csv
+DBAASPS_11232,Kiadin-6,KIALKALKALKALGKALKAL,leukemia,UACD-ACPs_total.csv
+DBAASPS_12031,"Hemagglutinin (347-367)[E4G,E7A]-CAP7 (1-16); N-E5L-sC18",GLLEALAELLEGLRKRLRKFRNKIKEK,leukemia,UACD-ACPs_total.csv
+DBAASPS_12032,"Hemagglutinin (347-367)[E4G,E7A]-Tat (48–60); N-E5L-Tat (48–60)",GLLEALAELLEGRKKRRQRRRPPQ,leukemia,UACD-ACPs_total.csv
+DBAASPS_12113,"PKIL+L39e (4-18)[P6I,K10I], PaDBS1R1",PKILNKILGKILRLAAAFK,leukemia,UACD-ACPs_total.csv
+DBAASPS_12224,RTemp_4.3_210,LVPFIGRTLGGLLARF,leukemia,UACD-ACPs_total.csv
+DBAASPS_12228,RArv_10.1_19,LLGAALSALSSVIPSVISWFQK,leukemia,UACD-ACPs_total.csv
+DBAASPR_12235,"Tachyplesin-3, Tachyplesin-2",KWCFRVCYRGICYRKCR,leukemia,UACD-ACPs_total.csv
+DBAASPR_12306,"ChMAP-28, MAP28 Protein (102-128)",GRFKRFRKKLKRLWHKVGPFVGPILHY,leukemia,UACD-ACPs_total.csv
+DBAASPS_12577,"Bactenecin-5 (1-17), Bac5(1-17)",RFRPPIRRPPIRPPFYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_12632,"Chionodracine [F1W; H4,15,17K; I9K; S11,21K]",WFGKLYRGKTKVVKKVKGLLKG,leukemia,UACD-ACPs_total.csv
+DBAASPR_12671,"Acipensin 6, Ac6",ILELAGNAARDNKKTRIIPRHLQL,leukemia,UACD-ACPs_total.csv
+DBAASPS_12678,"FGR (7-22)-X13, FGF-X13",AAVALLPAVLLALLAPMPFSTGKRIMLGE,leukemia,UACD-ACPs_total.csv
+DBAASPS_13973,No Description,GLLKKLLKKLLKKL,leukemia,UACD-ACPs_total.csv
+DBAASPS_13974,No Description,GVVKKVVKKVVKKV,leukemia,UACD-ACPs_total.csv
+DBAASPS_14055,No Description,AIIKKIIKKIIKKI,leukemia,UACD-ACPs_total.csv
+DBAASPS_14056,No Description,EIIKKIIKKIIKKI,leukemia,UACD-ACPs_total.csv
+DBAASPS_14057,No Description,KIIKKIIKKIIKKI,leukemia,UACD-ACPs_total.csv
+DBAASPS_14058,No Description,VIIKKIIKKIIKKI,leukemia,UACD-ACPs_total.csv
+DBAASPS_14059,No Description,GIIKKIIKKIIKKA,leukemia,UACD-ACPs_total.csv
+DBAASPS_14060,No Description,GIIKKIIKKIIKKE,leukemia,UACD-ACPs_total.csv
+DBAASPS_14061,No Description,GIIKKIIKKIIKKK,leukemia,UACD-ACPs_total.csv
+DBAASPS_14062,No Description,GIIKKIIKKIIKKV,leukemia,UACD-ACPs_total.csv
+DBAASPS_14419,NK-2 [T13P],KILRGVCKKIMRPFLRRISKDILTGKK,leukemia,UACD-ACPs_total.csv
+DBAASPS_14420,"NK-2 [R4P,T13P]",KILPGVCKKIMRPFLRRISKDILTGKK,leukemia,UACD-ACPs_total.csv
+DBAASPS_14453,Bac5 (1-17)[F2W],RWRPPIRRPPIRPPFYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14457,Bac5 (1-17)[P4W],RFRWPIRRPPIRPPFYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14460,Bac5 (1-17)[F15W],RFRPPIRRPPIRPPWYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14461,Bac5 (1-17)[Y16W],RFRPPIRRPPIRPPFWP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14462,Bac5 (1-17)[P17R],RFRPPIRRPPIRPPFYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14463,Bac5 (1-17)[P17W],RFRPPIRRPPIRPPFYW,leukemia,UACD-ACPs_total.csv
+DBAASPS_14464,"Bac5 (1-17)[P4,9R]",RFRRPIRRRPIRPPFYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14467,"Bac5 (1-17)[F2W, P4W]",RWRWPIRRPPIRPPFYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14468,"Bac5 (1-17)[F2,15W; P4W]",RWRWPIRRPPIRPPWYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14470,"Bac5 (1-17)[P4W, P4R]",RFRWPIRRPPIRPPFYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14472,"Bac5 (1-17)[F2W; P4,17R]",RWRRPIRRPPIRPPFYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14473,"Bac5 (1-17)[F2,15W; P4R]",RWRRPIRRPPIRPPWYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14474,"Bac5 (1-17)[F2W; P4,9R]",RWRRPIRRRPIRPPFYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14476,"Bac5 (1-17)[P4W; P9,17R]",RFRWPIRRRPIRPPFYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14477,"Bac5 (1-17)[P4,17W; P9R]",RFRWPIRRRPIRPPFYW,leukemia,UACD-ACPs_total.csv
+DBAASPS_14478,"Bac5 (1-17)[F2W; P4,9R; P17W]",RWRRPIRRRPIRPPFYW,leukemia,UACD-ACPs_total.csv
+DBAASPS_14479,"Bac5 (1-17)[F2W; P4,9,17R]",RWRRPIRRRPIRPPFYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14480,"Bac5 (1-17)[F2,15W; P4,9R]",RWRRPIRRRPIRPPWYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14481,"Bac5 (1-17)[P4W, P9R, F15W]",RFRWPIRRRPIRPPWYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14482,"Bac5 (1-17)[P4,9,17R; Y16W]",RFRRPIRRRPIRPPFWR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14484,"Bac5 (1-17)[P4,9,17R; F15W]",RFRRPIRRRPIRPPWYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14486,"Bac5 (1-17)[F2,15W; P4,9,17R]",RWRRPIRRRPIRPPWYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14487,"Bac5 (1-17)[F2W; P4,9,17R; Y16W]",RWRRPIRRRPIRPPFWR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14488,"Bac5 (1-17)[F2W; P4,9,17R; I6W]",RWRRPWRRRPIRPPFYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14489,"Bac5 (1-17)[F2,15W; P4W; P9,17R]",RWRWPIRRRPIRPPWYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14490,"Bac5 (1-17)[F2W; P4W; P9,17R; Y16W]",RWRWPIRRRPIRPPFWR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14491,"Bac5 (1-17)[F2R; P4,9R; I6W; P17W]",RRRRPWRRRPIRPPFYW,leukemia,UACD-ACPs_total.csv
+DBAASPS_14493,"Bac5 (1-17)[F2,15W]",RWRPPIRRPPIRPPWYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14494,"Bac5 (1-17)[P4R,F15W]",RFRRPIRRPPIRPPWYP,leukemia,UACD-ACPs_total.csv
+DBAASPS_14495,"Bac5 (1-17)[F2R;P4,9,17R]",RRRRPIRRRPIRPPFYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14496,"Bac5 (1-17)[F2R;P4,9,17R;F15W]",RRRRPIRRRPIRPPWYR,leukemia,UACD-ACPs_total.csv
+DBAASPS_14695,"Cm-p5 [E4C, H8C]",SRSCLIVCQRLF,leukemia,UACD-ACPs_total.csv
+DBAASPS_14786,BP100-K,KKLFKKILKYLK,leukemia,UACD-ACPs_total.csv
+DBAASPR_14829,Astacidin PcAst-1a,SNGYRPAYRPAYRPSYRP,leukemia,UACD-ACPs_total.csv
+DBAASPR_14830,Astacidin PcAst-1b/c,SNVYRPPPYRPVYRPLRRPGYRP,leukemia,UACD-ACPs_total.csv
+DBAASPS_15454,CP24,MTWEEWDKKIEEYTKKIEELIKKS,leukemia,UACD-ACPs_total.csv
+DBAASPS_15457,IBP,DCAWHLGELVWCT,leukemia,UACD-ACPs_total.csv
+DBAASPR_16143,Temporin-SHe,FLPALAGIAGLLGKIF,leukemia,UACD-ACPs_total.csv
+DBAASPS_16507,Cathelicidin-BF-15-L,VKRFKKFFRKLKKSVL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16508,Cathelicidin-BF-15-LL,VKRFKKFFRKLKKSVLL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16509,L-Cathelicidin-BF-15-LL,LVKRFKKFFRKLKKSVLL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16510,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]",VRRFRRFFRRLRRSV,leukemia,UACD-ACPs_total.csv
+DBAASPS_16511,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]-L",VRRFRRFFRRLRRSVL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16512,"Cathelicidin-BF-15 [K2,5,6,10,12,13R]-LL",VRRFRRFFRRLRRSVLL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16514,"Cathelicidin-BF-15 [R9L,K13Del]",VKRFKKFFLKLKSV,leukemia,UACD-ACPs_total.csv
+DBAASPS_16515,"Cathelicidin-BF-15 [K6L,K13Del]",VKRFKLFFRKLKSV,leukemia,UACD-ACPs_total.csv
+DBAASPS_16516,"Cathelicidin-BF-15 [K2,5,6,10,12,13R;R9L]",VRRFRRFFLRLRRSV,leukemia,UACD-ACPs_total.csv
+DBAASPS_16517,"Cathelicidin-BF-15 [K2,5,10,12,13R;R6L]",VRRFRLFFRRLRRSV,leukemia,UACD-ACPs_total.csv
+DBAASPR_16644,"Cathelicidin-3.4, ChBac3.4",RFRLPFRRPPIRIHPPPFYPPFRRFL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16645,ChBac3.4-1-NH2,RFRLPFRRIHPPPFVRIHPPPFYRRFL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16646,ChBac3.4-1-COOH,RFRLPFRRIHPPPFVRIHPPPFYRRFL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16648,ChBac3.4-2-COOH,RFRLPFRRPWPIRIHPPPFYPWPFRRFL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16649,"ChBac3.4 (1-13, 15-26)",RFRLPFRRPPIRIPPPFYPPFRRFL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16650,ChBac3.4 (12-26),RIHPPPFYPPFRRFL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16651,ChBac3.4 (1-19),RFRLPFRRPPIRIHPPPFY,leukemia,UACD-ACPs_total.csv
+DBAASPS_16652,ChBac3.4 (1-14),RFRLPFRRPPIRIH,leukemia,UACD-ACPs_total.csv
+DBAASPS_16653,RFR-ChBac3.4 (1-14),RFRRFRLPFRRPPIRIH,leukemia,UACD-ACPs_total.csv
+DBAASPS_16928,BP100-KK,KKLFKKILKYLKK,leukemia,UACD-ACPs_total.csv
+DBAASPS_16929,BP100-KKL,KKLFKKILKYLKKL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16930,L-BP100,LKKLFKKILKYL,leukemia,UACD-ACPs_total.csv
+DBAASPS_16931,L-BP100-K,LKKLFKKILKYLK,leukemia,UACD-ACPs_total.csv
+DBAASPS_16932,L-BP100-KK,LKKLFKKILKYLKK,leukemia,UACD-ACPs_total.csv
+DBAASPS_16933,BP100 (1-10),KKLFKKILKY,leukemia,UACD-ACPs_total.csv
+DBAASPS_16934,L-BP100 (1-10),LKKLFKKILKY,leukemia,UACD-ACPs_total.csv
+DBAASPS_16935,KL-BP100 (1-10),KLKKLFKKILKY,leukemia,UACD-ACPs_total.csv
+DBAASPS_17720,Bac7 (1-16)[R1W],WRIRPRPPRLPRPRPR,leukemia,UACD-ACPs_total.csv
+DBAASPS_17722,"Bac7 (1-16)[R1W,P13W]",WRIRPRPPRLPRWRPR,leukemia,UACD-ACPs_total.csv
+DBAASPS_17723,"Bac7 (1-16)[R1W,P5R,P15W]",WRIRRRPPRLPRPRWR,leukemia,UACD-ACPs_total.csv
+DBAASPS_17724,"Bac7 (1-16)[R1W,P5R,P7W,P15W]",WRIRRRWPRLPRPRWR,leukemia,UACD-ACPs_total.csv
+DBAASPS_17826,"Centrocin 1a heavy chain, CEN1 HC (1-20)",GWFKKTFHKVSHAVKSGIHA,leukemia,UACD-ACPs_total.csv
+DBAASPS_887,Buforin-2 (5-13)[17-20]3,RAGLQFPVGRLLRRLLRRLLR,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3178,Crabrolin,FLPLILRKIVTAL,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3731,"Ranatuerin-2R-RA2, Ranatuerin-2Ra, Ranatuerin-2SHb, Andersonin-W2",AVNIPFKVHFRCKAAFC,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4297,TsAP-1,FLSLIPSLVGGSISAFK,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4298,TsAP2,FLGMIPGLIGGLISAFK,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4299,TsAP-1 [S7K][G10K][G11K][S12I][S14K],FLSLIPKLVKKIIKAFK,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4300,TsAP-2 [G7K][G10K][G11K][S14K],FLGMIPKLIKKLIKAFK,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4313,Palustrin-2ISb (1-29),GLWNSIKIAGKKLFVNVLDKIRCKVAGGC,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12587,"pEM-2 [W5K,K8W9L10Del]",KKWRKWLAKK,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12644,Japonicin-2LF,FIVPSIFLLKKAFCIALKKC,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13831,PPF-BBI,ALRGCWTKSIPPKPCP,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13832,PPF-BBI [K8F],ALRGCWTFSIPPKPCP,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13833,PPF-BBI [P16K],ALRGCWTKSIPPKPCK,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13836,Tat (48-56) + PPF-BBI [5-15],RKKRRQRRRCWTKSIPPKPC,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_15602,"Brevinin-1GHd, Brevinin-1HL",FLGALFKVASKLVPAAICSISKKC,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_15994,Kassiniatuerin-3,FIQHLIPLIPHAIQGIKDIF,lung adenocarcinoma,UACD-ACPs_total.csv
+O00762,UBE2C_HUMAN,MASQNRDPAATSVAAARKGAEPSGGAARGP,lung adenocarcinoma,UACD-ACPs_total.csv
+O14494,PLPP1_HUMAN,MFDKTRLPYVALDVLCVLLAGLPFAILTSR,lung adenocarcinoma,UACD-ACPs_total.csv
+O15075,DCLK1_HUMAN,MSFGRDMELEHFDERDKAQRYSRGSRVNGL,lung adenocarcinoma,UACD-ACPs_total.csv
+O43293,DAPK3_HUMAN,MSTFRQEDVEDHYEMGEELGSGQFAIVRKC,lung adenocarcinoma,UACD-ACPs_total.csv
+O43353,RIPK2_HUMAN,MNGEAICSALPTIPYHKLADLRYLSRGASG,lung adenocarcinoma,UACD-ACPs_total.csv
+O60942,MCE1_HUMAN,MAHNKIPPRWLNCPRRGQPVAGRFLPLKTM,lung adenocarcinoma,UACD-ACPs_total.csv
+O75385,ULK1_HUMAN,MEPGRGGTETVGKFEFSRKDLIGHGAFAVV,lung adenocarcinoma,UACD-ACPs_total.csv
+O75460,ERN1_HUMAN,MPARRLLLLLTLLLPGLGIFGSTSTVTLPE,lung adenocarcinoma,UACD-ACPs_total.csv
+O95671,ASML_HUMAN,MVLCPVIGKLLHKRVVLASASPRRQEILSN,lung adenocarcinoma,UACD-ACPs_total.csv
+O95835,LATS1_HUMAN,MKRSEKPEGYRQMRPKTFPASNYTVSSRQM,lung adenocarcinoma,UACD-ACPs_total.csv
+P00533,EGFR_HUMAN,MRPSGTAGAALLALLAALCPASRALEEKKV,lung adenocarcinoma,UACD-ACPs_total.csv
+P00540,MOS_HUMAN,MPSPLALRPYLRSEFSPSVDARPCSSPSEL,lung adenocarcinoma,UACD-ACPs_total.csv
+P00813,ADA_HUMAN,MAQTPAFDKPKVELHVHLDGSIKPETILYY,lung adenocarcinoma,UACD-ACPs_total.csv
+P04049,RAF1_HUMAN,MEHIQGAWKTISNGFGFKDAVFDGSSCISP,lung adenocarcinoma,UACD-ACPs_total.csv
+P04406,G3P_HUMAN,MGKVKVGVNGFGRIGRLVTRAAFNSGKVDI,lung adenocarcinoma,UACD-ACPs_total.csv
+P04626,ERBB2_HUMAN,MELAALCRWGLLLALLPPGAASTQVCTGTD,lung adenocarcinoma,UACD-ACPs_total.csv
+P06213,INSR_HUMAN,MATGGRRGAAAAPLLVAVAALLLGAAGHLY,lung adenocarcinoma,UACD-ACPs_total.csv
+P07949,RET_HUMAN,MAKATSGAAGLRLLLLLLLPLLGKVALGLY,lung adenocarcinoma,UACD-ACPs_total.csv
+P08922,ROS1_HUMAN,MKNIYCLIPKLVNFATLGCLWISVVQCTVL,lung adenocarcinoma,UACD-ACPs_total.csv
+P14091,CATE_HUMAN,MKTLLLLLLVLLELGEAQGSLHRVPLRRHP,lung adenocarcinoma,UACD-ACPs_total.csv
+P14616,INSRR_HUMAN,MAVPSLWPWGACLPVIFLSLGFGLDTVEVC,lung adenocarcinoma,UACD-ACPs_total.csv
+P15056,BRAF_HUMAN,MAALSGGGGGGAEPGQALFNGDMEPEAGAG,lung adenocarcinoma,UACD-ACPs_total.csv
+P17948,VGFR1_HUMAN,MVSYWDTGVLLCALLSCLLLTGSSSGSKLK,lung adenocarcinoma,UACD-ACPs_total.csv
+P19525,E2AK2_HUMAN,MAGDLSAGFFMEELNTYRQKQGVVLKYQEL,lung adenocarcinoma,UACD-ACPs_total.csv
+P21802,FGFR2_HUMAN,MVSWGRFICLVVVTMATLSLARPSFSLVED,lung adenocarcinoma,UACD-ACPs_total.csv
+P22455,FGFR4_HUMAN,MRLLLALLGVLLSVPGPPVLSLEASEEVEL,lung adenocarcinoma,UACD-ACPs_total.csv
+P22607,FGFR3_HUMAN,MGAPACALALCVAVAIVAGASSESLGTEQR,lung adenocarcinoma,UACD-ACPs_total.csv
+P24723,KPCL_HUMAN,MSSGTMKFNGYLRVRIGEAVGLQPTRWSLR,lung adenocarcinoma,UACD-ACPs_total.csv
+P27708,PYR1_HUMAN,MAALVLEDSVLRGQPFGAAVSTAGEVVFQ,lung adenocarcinoma,UACD-ACPs_total.csv
+P29317,EPHA2_HUMAN,MELQAARAFALLWGCALAAAAAAQGKEVV,lung adenocarcinoma,UACD-ACPs_total.csv
+P29320,EPHA3_HUMAN,MDCQLSILLLSCSVLDSFGELIPQPSNEV,lung adenocarcinoma,UACD-ACPs_total.csv
+P29322,EPHA8_HUMAN,MAPARGRLPALWVVTAAAAAATCVSAARG,lung adenocarcinoma,UACD-ACPs_total.csv
+P30530,UFO_HUMAN,MAWRCPRMGRVPLAWCLALCGWACMAPRGT,lung adenocarcinoma,UACD-ACPs_total.csv
+P31939,PUR9_HUMAN,MAPGQLALFSVSDKTGLVEFARNLTALGLN,lung adenocarcinoma,UACD-ACPs_total.csv
+P31941,ABC3A_HUMAN,MEASPASGPRHLMDPHIFTSNFNNGIGRHK,lung adenocarcinoma,UACD-ACPs_total.csv
+P35968VGFR2_HUMAN,No Description,MQSKVLLAVALWLCVETRAASVGLPSVSLD,lung adenocarcinoma,UACD-ACPs_total.csv
+P36894,BMR1A_HUMAN,MPQLYIYIRLLGAYLFIISRVQGQNLDSML,lung adenocarcinoma,UACD-ACPs_total.csv
+P37173,TGFR2_HUMAN,MGRGLLRGLWPLHIVLWTRIASTIPPHVQK,lung adenocarcinoma,UACD-ACPs_total.csv
+P42679,MATK_HUMAN,MAGRGSLVSWRAFHGCDSAEELPRVSPRFL,lung adenocarcinoma,UACD-ACPs_total.csv
+P42680,TEC_HUMAN,MNFNTILEILIKRSQQKKKTSPLNYKERL,lung adenocarcinoma,UACD-ACPs_total.csv
+P42892,ECE1_HUMAN,MRGVWPPPVSALLSALGMSTYKRATLDEED,lung adenocarcinoma,UACD-ACPs_total.csv
+P45985,MP2K4_HUMAN,MAAPSPSGGGSGGGSGSGTPGPVGSPAPG,lung adenocarcinoma,UACD-ACPs_total.csv
+P49336,CDK8_HUMAN,MDYDFKVKLSSERERVEDLFEYEGCKVGRG,lung adenocarcinoma,UACD-ACPs_total.csv
+P49674,KC1E_HUMAN,MELRVGNKYRLGRKIGSGSFGDIYLGANIA,lung adenocarcinoma,UACD-ACPs_total.csv
+P49959,MRE11_HUMAN,MSTADALDDENTFKILVATDIHLGFMEKDA,lung adenocarcinoma,UACD-ACPs_total.csv
+P50225,ST1A1_HUMAN,MELIQDTSRPPLEYVKGVPLIKYFAEALGP,lung adenocarcinoma,UACD-ACPs_total.csv
+P51617,IRAK1_HUMAN,MAGGPGPGEPAAPGAQHFLYEVPPWVMCRF,lung adenocarcinoma,UACD-ACPs_total.csv
+P51957,NEK4_HUMAN,MPLAAYCYLRVVGKGSYGEVTLVKHRRDGK,lung adenocarcinoma,UACD-ACPs_total.csv
+P54756,EPHA5_HUMAN,MRGSGPRGAGRRRPPSGGGDTPITPASLAG,lung adenocarcinoma,UACD-ACPs_total.csv
+P54760,EPHB4_HUMAN,MELRVLLCWASLAAALEETLLNTKLETADL,lung adenocarcinoma,UACD-ACPs_total.csv
+Q04912,RON_HUMAN,MELLPPLPQSFLLLLLLPAKPAAGEDWQCP,lung adenocarcinoma,UACD-ACPs_total.csv
+Q05513,KPCZ_HUMAN,MPSRTGPKMEGSGGRVRLKAHYGGDIFITS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q07912,ACK1_HUMAN,MQPEEGTGWLLELLSEVQLQQYFLRLRDDL,lung adenocarcinoma,UACD-ACPs_total.csv
+Q13237KGP2_HUMAN,No Description,MGNGSVKKHSKHPDGHSGNLTTDALRNKV,lung adenocarcinoma,UACD-ACPs_total.csv
+Q13470,TNK1_HUMAN,MLPEAGSLWLLKLLRDIQLAQFYWPILEEL,lung adenocarcinoma,UACD-ACPs_total.csv
+Q13554,KCC2B_HUMAN,MATTVTCTRFTDEYQLYEDIGKGAFSVVRR,lung adenocarcinoma,UACD-ACPs_total.csv
+sp|Q15303,ERBB4_HUMAN,MKPATGLWVWVSLLVAAGTVQPSDSQSVCA,lung adenocarcinoma,UACD-ACPs_total.csv
+Q15349,KS6A2_HUMAN,MDLSMKKFAVRRFFSVYLRRKSRSKSSSLS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q15375,EPHA7_HUMAN,MVFQTRYPSWIILCYIWLLRFAHTGEAQAA,lung adenocarcinoma,UACD-ACPs_total.csv
+Q15831,STK11_HUMAN,MEVVDPQQLGMFTEGELMSVGMDTFIHRID,lung adenocarcinoma,UACD-ACPs_total.csv
+Q16288,NTRK3_HUMAN,MDVSLCPAKCSFWRIFLLGSVWLDYVGSVL,lung adenocarcinoma,UACD-ACPs_total.csv
+Q16512,PKN1_HUMAN,MASDAVQSEPRSWSLLEQLGLAGADLAAPG,lung adenocarcinoma,UACD-ACPs_total.csv
+Q16539,MK14_HUMAN,MSQERPTFYRQELNKTIWEVPERYQNLSPV,lung adenocarcinoma,UACD-ACPs_total.csv
+Q16566,KCC4_HUMAN,MLKVTVPSCSASSCSSVTASAAPGTASLVP,lung adenocarcinoma,UACD-ACPs_total.csv
+Q16620,NTRK2_HUMAN,MSSWIRWHGPAMARLWGFCWLVVGFWRAAF,lung adenocarcinoma,UACD-ACPs_total.csv
+Q16881,TRXR1_HUMAN,MGCAEGKAVAAAAPTELQTKGKNGDGRRRS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q6VAB6,KSR2_HUMAN,MDEENMTKSEEQQPLSLQKALQQCELVQNM,lung adenocarcinoma,UACD-ACPs_total.csv
+Q6ZMQ8,LMTK1_HUMAN,MSSSFFNPSFAFSSHFDPDGAPLSELSWPS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q6ZN16,M3K15_HUMAN,MESGGGNAPAGALGAASESPQCPPPPGVEG,lung adenocarcinoma,UACD-ACPs_total.csv
+Q7Z2E3,APTX_HUMAN,MSNVNLSVSDFWRVMMRVCWLVRQDSRHQR,lung adenocarcinoma,UACD-ACPs_total.csv
+Q7Z3V4,UBE3B_HUMAN,MFTLSQTSRAWFIDRARQAREERLVQKERE,lung adenocarcinoma,UACD-ACPs_total.csv
+Q7Z7L1,SLN11_HUMAN,MEANQCPLVVEPSYPDLVINVGEVTLGEEN,lung adenocarcinoma,UACD-ACPs_total.csv
+Q86UE8,TLK2_HUMAN,MMEELHSLDPRRQELLEARFTGVGVSKGPL,lung adenocarcinoma,UACD-ACPs_total.csv
+Q86V86,PIM3_HUMAN,MLLSKFGSLAHLCGPGGVDHLPVKILQPAK,lung adenocarcinoma,UACD-ACPs_total.csv
+Q8N2I9,STK40_HUMAN,MKRRASDRGAGETSARAKALGSGISGNNAK,lung adenocarcinoma,UACD-ACPs_total.csv
+Q8NCE2,MTMRE_HUMAN,MAGARAAAAAASAGSSASSGNQPPQELGLG,lung adenocarcinoma,UACD-ACPs_total.csv
+Q8NG66,NEK11_HUMAN,MLKFQEAAKCVSGSTAISTYPKTLIARRYV,lung adenocarcinoma,UACD-ACPs_total.csv
+Q8TDC3,BRSK1_HUMAN,MSSGAKEGGGGSPAYHLPHPHPHPPQHAQY,lung adenocarcinoma,UACD-ACPs_total.csv
+Q8WZ42,TITIN_HUMAN,MTTQAPTFTQPLQSVVVLEGSTATFEAHIS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q92560,BAP1_HUMAN,MNKGWLELESDPGLFTLLVEDFGVKGVQVE,lung adenocarcinoma,UACD-ACPs_total.csv
+Q92772,CDKL2_HUMAN,MEKYENLGLVGEGSYGMVMKCRNKDTGRIV,lung adenocarcinoma,UACD-ACPs_total.csv
+Q92851,CASPA_HUMAN,MKSQGQHWYSSSDKNCKVSFREKLLIIDSN,lung adenocarcinoma,UACD-ACPs_total.csv
+Q969T4,UB2E3_HUMAN,MSSDRQRSDDESPSTSSGSSDADQRDPAAP,lung adenocarcinoma,UACD-ACPs_total.csv
+Q96L34,MARK4_HUMAN,MSSRTVLAPGNDRNSDTHGTLGSGRSSDKG,lung adenocarcinoma,UACD-ACPs_total.csv
+Q96PY6,NEK1_HUMAN,MEKYVRLQIGEGSFGKAILVKSTEDGRQY,lung adenocarcinoma,UACD-ACPs_total.csv
+Q96RR4,KKCC2_HUMAN,MSSCVSSQPSSNRAAPQDELGGRGSSSSES,lung adenocarcinoma,UACD-ACPs_total.csv
+Q96S38,KS6C1_HUMAN,MTSYRERSADLARFYTVTEPQRHPRGYTVY,lung adenocarcinoma,UACD-ACPs_total.csv
+Q99N57,RAF1_MOUSE,MEHIQGAWKTISNGFGLKDAVFDGSSCISP,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9BQI3,E2AK1_HUMAN,MQGGNSGVRKREEEGDGAGAVAAPPAIDFP,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9BX84,TRPM6_HUMAN,MKEQPVLERLQSQKSWIKGVFDKRECSTII,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9BYM8,HOIL1_HUMAN,MDEKTKKAEEMALSLTRAVAGGDEQVAMKC,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9BZL6,KPCD2_HUMAN,MATAPSYPAGLPGSPGPGSPPPPGGLELQS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9C098,DCLK3_HUMAN,MGKEPLTLKSIQVAVEELYPNKARALTLAQ,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9H2G2,SLK_HUMAN,MSFFNFRKIFKLGSEKKKKQYEHVKRDLNP,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9H2K8,TAOK3_HUMAN,MRKGVLKDPEIADLFYKDDPEELFIGLHEI,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9H4A3,WNK1_HUMAN,MSGGAAEKQSSTPGSLFLSPPAPAPKNGSS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9HBY8,SGK2_HUMAN,MNSSPAGTPSPQPSRANGNINLGPSANPNA,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9NRM7,LATS2_HUMAN,MRPKTFPATTYSGNSRQRLQEIREGLKQPS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9NRP7,STK36_HUMAN,MEKYHVLEMIGEGSFGRVYKGRRKYSAQVV,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9NYY3,PLK2_HUMAN,MELLRTITYQPAASTKMCEQALGKGCGADS,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9NZC7,WWOX_HUMAN,MAALRYAGLDDTDSEDELPPGWEERTTKDG,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9NZP8,C1RL_HUMAN,MPGPRVWGKYLWRSPHSKGCPGAMWWLLLW,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9P286,PAK5_HUMAN,MFGKKKKKIEISGPSNFEHRVHTGFDPQEQ,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9UIF7,MUTYH_HUMAN,MTPLVSRLSRLWAIMRKPRAAVGSGHRKQA,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9UK32,KS6A6_HUMAN,MLPFAPQDEPWDREMEVFSGGGASSGEVNG,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9UL19,PLAT4_HUMAN,MASPHQEPKPGDLIEIFRLGYEHWALYIGD,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9UQB9,AURKC_HUMAN,MSSPRAVVQLGKAQPAGEELATANQTAQQP,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9Y5S2,MRCKB_HUMAN,MSAKVRLKKLEQLLLDGPWRNESALSVETL,lung adenocarcinoma,UACD-ACPs_total.csv
+P84531,RIP_CUCMO,NVRFDLSSATSSSYKTFIKNLREALPKDGK,lung adenocarcinoma,UACD-ACPs_total.csv
+Q0C9L7,CTVA_ASPTN,MAHMEPIAIVGTACRFAGSSSSPSKLWELL,lung adenocarcinoma,UACD-ACPs_total.csv
+Q9QZU9,UB2L6_MOUSE,MMASKRVAKELESLSKELPPYLRQLSSDDA,lung adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_447,"Cecropin (1-7)+Melittin (2-9), CAMEL",KWKLFKKIGAVLKVL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_491,"Cathelicidin-4, Indolicidin",ILPWKWPWWPWRR,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_626,Gaegurin-5,FLGALFKVASKVLPSVKCAITKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_655,Gaegurin 5 (1-11)[V8W],FLGALFKWASK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_887,Buforin-2 (5-13)[17-20]3,RAGLQFPVGRLLRRLLRRLLR,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_904,"Cecropin A (2-8) + Melittin (6-9), CM5, CM11",WKLFKKILKVL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_926,Gaegurin 5 (1-11)[A4W],FLGWLFKVASK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_928,Gaegurin 5 (1-11)[A4W][V8W][S10W],FLGWLFKWAWK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_941,Gaegurin 5 (1-11)[G3W][A4W][V8W][S10W],FLWWLFKWAWK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_942,Gaegurin 5 (1-11)[A4W][V8W][S10K],FLGWLFKWAKK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_943,Gaegurin 5 (1-11)[G3K][A4W][V8W][S10K],FLKWLFKWAKK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1417,"HB71, Shiva 10 (1-18)",FAKKLAKKLKKLAKKLAK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1418,"HB25, FLAKO3 AMD",FALALKALKKLLKKLKKLAKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1419,"HB35, FLAK26 AMD",FAKKLAKLAKKLAKLAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1421,"HB43, FLAK50 AMD",FAKLLAKLAKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_1422,"HB55, FLAK50D AMD",FAKLLAKALKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1468,"Brevinin-1DYa, Amurin-2c",FLSLALAALPKFLCLVFKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1469,"Brevinin-1DYb, Amurin-2",FLSLALAALPKLFCLIFKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_1584,"Mastoparan-1, Mastoparan I, MPI, MP-1",IDWKKLLDAAKQIL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2018,"NK-2, NK-lysin (39-65)",KILRGVCKKIMRTFLRRISKDILTGKK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2317,"Gaegurin 6 (4-24), GGN6 (4-24)",LLAGLAANFLPTIICKISYKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_2318,Gaegurin-6,FLPLLAGLAANFLPTIICKISYKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2319,"Gaegurin 6 (1, 6-24), GGN6 (1, 6-24)",FAGLAANFLPTIICKISYKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2320,"Gaegurin 6 [P3K][A6K][C7K][N11K], GGN6 [P3K][A6K][C7K][N11K]",FLKLLKKLAAKFLPTIICKISYKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2322,PTP6,FLKLLKKLAAKLF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2323,"Gaegurin-5 (1-13)[V8A,A9L,V12L], PTP7",FLGALFKALSKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_2324,PTP8,FLKLLAGLLKNFA,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3178,Crabrolin,FLPLILRKIVTAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3343,Mastoparan-L,INLKALAALAKKIL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3884,"Antimicrobial peptide 1, AamAP1a",FLFSLIPHAIGGLISAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_3885,"Antimicrobial peptide 2, AamAP2",FPFSLIPHAIGGLISAIK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_3886,"AamAP1 [H8K], AamAP-S1a",FLFSLIPKAIGGLISAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4146,Warnericin RK,MQFITDLIKKAVDFFKGLFGNK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4274,"Tryptophyllin-1, PsT-1",KPPPWVPV,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4297,TsAP-1,FLSLIPSLVGGSISAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4298,TsAP2,FLGMIPGLIGGLISAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4299,TsAP-1 [S7K][G10K][G11K][S12I][S14K],FLSLIPKLVKKIIKAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_4300,TsAP-2 [G7K][G10K][G11K][S14K],FLGMIPKLIKKLIKAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_4806,Indolicidin-OH,ILPWKWPWWPWRR,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_6703,"Brevinin-1ZHb, Amurin-2b",FLPLLLSALPSFLCLVFKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_7386,Citropin 1.1,GLFDVIKKVASVIGGL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_8151,AaeAP1,FLFSLIPSVIAGLVSAIRN,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_8152,AaeAP2,FLFSLIPSAIAGLVSAIRN,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8153,"AaeAP1 [S4,8,15K; A11K, N19K]",FLFKLIPKVIKGLVKAIRK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_8154,"AaeAP2 [S4,8,15K; A11K, N19K]",FLFKLIPKAIKGLVKAIRK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_9847,Cathelicidin-RC1,KKCKFFCKVKKKIKSIGFQIPIVSIPFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10834,Phylloseptin-PBa,FFSMIPKIAGGIASLVKNL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10849,Dermaseptin-PH,ALWKEVLKNAGKAALNEINNLVQ,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10851,Phylloseptin-PHa,FLSLIPAAISAVSALANHF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_10906,Temporin-PE,FLPIVAKLLSGLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10907,Temporin-PE [P3Y],FLYIVAKLLSGLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_10908,Temporin-PE - Tat (48–57),FLPIVAKLLSGLLGRKKRRQRRR,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11075,Amurin-2a,FLPLLLAGLPSFLCLVFKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11076,Amurin-2a [L4K],FLPKLLAGLPSFLCLVFKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11077,Amurin-2a [S11K],FLPLLLAGLPKFLCLVFKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11468,"Mastoparan-C, MP-C",LNLKALLAVAKKIL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11470,"t Mastoparan-C, tMP-C, Tat (49-57)-Mastoparan-C",RKKRRQRRRLNLKALLAVAKKIL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11567,"Dermaseptin-PS3, DPS3, Dermaseptin-4",ALWKDILKNAGKAALNEINQIVQ,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11568,"Dermaseptin-PS3 [D5K,E17K]",ALWKKILKNAGKAALNKINQIVQ,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11569,"Dermaseptin-PS3 [A10L,G11L]",ALWKDILKNLLKAALNEINQIVQ,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11804,Dermaseptin DRS-CA-1,ALWKDLLKNVGKAAGKAVLNKVTDMVNQ,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_11805,Dermaseptin DRS-DU-1,ALWKSLLKNVGKAAGKAALNAVTDMVNQ,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11806,"Dermaseptin DRS-DU-1 (1-13), DP-1",ALWKSLLKNVGKA,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_11807,"TAT(48-57)-G-Dermaseptin DRS-DU-1 (1-13), DP-2",GRKKRRQRRRGALWKSLLKNVGKA,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_12184,"Ranatuerin-2PLx, R2PLx",GIMDTVKNAAKNLAGQLLDKLKCKITAC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12185,"Ranatuerin-2PLx (1-22), R2PLx (1-22)",GIMDTVKNAAKNLAGQLLDKLK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12186,"Ranatuerin-2PLx [K24S], R2PLx [K24S]",GIMDTVKNAAKNLAGQLLDKLKCSITAC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12626,Phylloseptin-PHa [A7K],FLSLIPKAISAVSALANHF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12627,"Phylloseptin-Pha [A7K, V12I]",FLSLIPKAISAISALANHF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12628,"Phylloseptin-PHa [A7K, V12I, A16I]",FLSLIPKAISAISALINHF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12629,"Phylloseptin-PHa [A7K, A8I, V12I, A16I]",FLSLIPKIISAISALINHF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12630,"Phylloseptin-PHa [A7K, A8I, V12I, A16I, N17K]",FLSLIPKIISAISALIKHF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_12632,"Chionodracine [F1W; H4,15,17K; I9K; S11,21K]",WFGKLYRGKTKVVKKVKGLLKG,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13343,FLAKO5 AMD,FALAKLAKKAKAKLKKALKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13626,Ranatuerin-2Pb (1-16),SFLTTVKKLVTNLAAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13647,"AcrAP1, AP1-Z1",FLFSLIPHAISGLISAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13648,"AcrAP1 [S4K,H8K,S11K,S15K]",FLFKLIPKAIKGLIKAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13649,AcrAP2,FLFSLIPNAISGLLSAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13650,"AcrAP2 [S4K,N8K,S11K,S15K]",FLFKLIPKAIKGLLKAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_13831,PPF-BBI,ALRGCWTKSIPPKPCP,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13832,PPF-BBI [K8F],ALRGCWTFSIPPKPCP,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13833,PPF-BBI [P16K],ALRGCWTKSIPPKPCK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13836,Tat (48-56) + PPF-BBI [5-15],RKKRRQRRRCWTKSIPPKPC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13908,Nigrocin-2-OV,FLPAIAGLAAKFLPKIFCAITKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13909,Brevinin-1-PLr,FLPAIAGVAAKFLPKIFCAITKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_13929,"P-rpl39e (9-18)[A15K, A16I]",KKLRLKIAFK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_14048,"Dermaseptin-PS4, Der-PS4",ALWKTLLKHVGKAAGKAALNAVTDMVNQ,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_14233,Dermaseptin-PT9,GLWSKIKDAAKTAGKAALGFVNEMV,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14234,"Dermaseptin-PT9 [D8K,E23K]",GLWSKIKKAAKTAGKAALGFVNKMV,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14301,FLAK25 AMD,FAKKLAKLAKKLAKLALAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14302,FLAKO4 AMD,FALALKALKKLAKKLKKLAKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14303,FLAKO6 AMD,FALALKALKKLKKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14304,CA(1-7)-Hecate11/23,KWKLFKKALKKLKKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14419,NK-2 [T13P],KILRGVCKKIMRPFLRRISKDILTGKK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14420,"NK-2 [R4P,T13P]",KILPGVCKKIMRPFLRRISKDILTGKK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14700,"Mastoparan-L [I1K,N2I,A5R,L9K,A10I]",KILKRLAAKIKKIL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14701,"Mastoparan-L [A5K,L9R,A10I,I13K,L14I]",INLKKLAARIKKKI,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_14716,"P-MerP fragment [F5K,A6L,A9R,V13K,V14I], EcDBS1R5",PMKKLKLALRLAAKIAPVW,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_15602,"Brevinin-1GHd, Brevinin-1HL",FLGALFKVASKLVPAAICSISKKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15913,"Hecate, DP1",FALALKALKKALKKLKKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15914,Hecate AMD,FALALKALKKALKKLKKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15918,Shiva 10,FAKKLAKKLKKLAKKLAKLALAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15919,FLAKO6,FALALKALKKLKKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15920,FLAKO6 R,FAKKLAKKLKKLAKLALAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15921,KAL V,VALALKALKKALKKLKKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15922,FLAK17 AMD,FALALKKALKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15924,FLAK43 AMD,FAKKLAKLAKKLLAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15925,FLAK44 AMD,FAKKLAKLAKKALAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15926,FLAK62 AMD,FALAKKALKKAKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15927,FLAK06 R AMD,FAKKLAKKLKKLAKLALAK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15928,FLAK51 AMD,FAKKLAKLALKLAKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15929,FLAK57 AMD,FAKKLAKKLAKLAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15930,FLAK71 AMD,FAKKLKKLAKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15931,FLAK57 AMD,FAKKALKALKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15942,FLAK50V AMD,VAKLLAKLAKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15943,FLAK50F AMD,FAKLLAKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15944,FLAK26V AMD,VAKKLAKLAKKLAKLAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15945,FLAK50C AMD,FAKLLAKLAKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15946,FLAK50E AMD,FAKLLKLAAKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15947,FLAK80 AMD,FAKLLAKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15948,FLAK81 AMD,FAKKLAKALL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15949,FLAK82 AMD,FAKKLAKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15950,FLAK83M AMD,FAKLAKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15951,FLAK26,FAKKLAKLAKKLAKLAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15952,FLAK17C AMD,FAKALKALLKALKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15953,FLAK50H AMD,FAKLLAKLAKAKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15954,FLAK50G AMD,FAKLLAKLAKLKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15955,Shiva 10 (1-18)-KWKL,FAKKLAKKLKKLAKKLAKKWKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15956,Shiva 10 (1-18)-KWKL,FAKKLAKKLKKLAKKLAKKWKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15957,CA(1-7)-CA(1-7)[W2T]-Shiva 10 (1-9),KWKLFKKKTKLFKKFAKKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15958,FLAK54 AMD,FAKKLAKKLAKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15959,FLAK56 AMD,FAKKLAKKLAKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15960,FLAK58 AMD,FAKKLAKKLAKAAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15961,FLAK72 AMD,FAKKLAKKAKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15962,FLAK75 AMD,FAKKLKKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15963,CA(1-7)[W2T]-Shiva 10 (1-16),KTKLFKKFAKKLAKKLKKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15964,CA(1-7)-CA(1-7)[W2T]-Shiva 10 (1-9),KWKLFKKKTKLFKKFAKKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15965,FLAK50B AMD,FAKALAKLAKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15974,FLAK50J AMD,FAKLLAKLAKKAA,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15976,FLAK50K AMD,FAKLLAKLAKAKA,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15977,FLAK50L AMD,FAKLLAKLAKAKG,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15979,Shiva-11 (1-16)-ME(2-8),FAKKLAKKLKKLAKKLIGAVLKV,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15980,FLAK50N AMD,FAKLLAKALKLKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15981,FLAK50O AMD,FAKLLAKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15982,FLAK50P AMD,FAKLLAKALKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15984,FLAK26-D1,FAKKLAKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15985,Vishnu3,MPKEKVFLKIEKMGRNIRN,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15986,FLAK26-D2,FAKKLAKLAKKLAKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15987,FLAK26-D3,FAKKLLAKALKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15988,FLAK50 Q1,FAKFLAKFLKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15989,FLAK50 Q2,FAKLLFKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_15994,Kassiniatuerin-3,FIQHLIPLIPHAIQGIKDIF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_15995,FLAK50 Q3,FAKLLAKFLKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16007,FLAK50 Q4,FAKLLAKAFKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16008,FLAK50 Q5,FAKLFAKAFKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16009,FLAK50 Q6,FAKLLAKALKKFL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16010,FLAK50 Q7,FAKLLAKALKKFAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16011,FLAK50 Q8,FAKLLAKLAKKFAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16012,FLAK50 Q9,FAKLFAKLAKKFAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16013,FLAK50 Q10,FKLAFKLAKKAFL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16014,FLAK50 T1,FAKLLAKLAK,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16015,FLAK50 T2,FAKLLAKLAKKVL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16016,FLAK50 T3,FAKLLAKLAKKIL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16017,FLAK50 Z4,FAKLWAKLAFGKGIGKVGKKLL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16018,FLAK50 Z5,FAKLWAKLAKKL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16019,FLAK96,FALALKALKKAL,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPR_16101,Brevinin-1H,FALGAVTKVLPKLFCLITRKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16102,"Brevinin-1H with transferred Rana-box, Brevinin-1Ha",FALGAVTCLIRTKCKVLPKLF,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16103,Brevinin-1H [P11Y],FALGAVTKVLYKLFCLITRKC,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16496,"Citropin 1.1 [G15P]-G, Citropin A",GLFDVIKKVASVIGPLG,prostate adenocarcinoma,UACD-ACPs_total.csv
+DBAASPS_16497,Citropin-MMP,GLFDVIKKVASVIGPLGIAGQGGD,prostate adenocarcinoma,UACD-ACPs_total.csv

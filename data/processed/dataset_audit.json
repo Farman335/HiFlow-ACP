@@ -1,0 +1,31 @@
+{
+  "n_unique_all": 4769,
+  "n_clusters_40pct": 1977,
+  "stage1_total": 3306,
+  "stage1_pos": 1122,
+  "stage1_neg": 2184,
+  "stage2_raw_rows": 1680,
+  "stage2_unique_seqs": 1122,
+  "stage2_exact_seq_label_duplicates": 34,
+  "stage2_single_label_unique_seqs": 761,
+  "stage2_multi_label_unique_seqs": 361,
+  "stage2_multi_label_rows": 918,
+  "stage2_bayes_single_class_ceiling_correct": 1137,
+  "stage2_bayes_single_class_ceiling_acc": 0.676786,
+  "stage2_class_counts": {
+    "Gastric Adenocarcinoma": 110,
+    "Breast Adenocarcinoma": 368,
+    "Cervical Carcinoma": 231,
+    "Colon Adenocarcinoma": 227,
+    "Hepatocellular Carcinoma": 105,
+    "Histiocytic Lymphoma": 53,
+    "Leukemia": 288,
+    "Lung Adenocarcinoma": 127,
+    "Prostate Adenocarcinoma": 171
+  },
+  "hemolysis_train_cv": 1540,
+  "hemolysis_independent_test": 386,
+  "table3_exact_in_stage2": 0,
+  "l_max_predictive": 54,
+  "split_b_cluster_leakage_verified_zero": true
+}

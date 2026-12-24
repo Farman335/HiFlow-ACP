@@ -1,0 +1,22 @@
+# Core scientific stack
+numpy>=1.26.0,<3.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+joblib>=1.3.0
+
+# Deep learning & PLM encoders
+torch>=2.2.0
+transformers>=4.40.0
+sentencepiece>=0.2.0
+accelerate>=0.28.0
+einops>=0.7.0
+
+# State-space / gradient boosting / utilities
+lightgbm>=4.3.0
+xgboost>=2.0.0
+catboost>=1.2.5
+tqdm>=4.66.0
+biopython>=1.83

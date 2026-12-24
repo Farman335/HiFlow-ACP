@@ -1,0 +1,302 @@
+[{"stream_name":"stderr","time":7.762683538,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.762723849,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.762732031,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.762739471,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.352287909,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.35231824,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.352323357,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.352327458,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.318486604,"data":"[07:26:22] === HiFlow-ACP Stage 2 Multi-PLM Extraction Starting ===\n"}
+,{"stream_name":"stdout","time":16.348304456,"data":"Sat Nov 28 07:26:22 2026       \n"}
+,{"stream_name":"stdout","time":16.348333452,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.348338705,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":16.348342462,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.348346229,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":16.348350076,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":16.348357698,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":16.34836134,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":16.392971053,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":16.392999951,"data":"| N/A   56C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":16.393003741,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":16.393006401,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.393009135,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":16.393011772,"data":"| N/A   50C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":16.393014269,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":16.393016735,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.39360375,"data":"\n"}
+,{"stream_name":"stdout","time":16.393615768,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.39362602,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":16.393638814,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":16.393641578,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":16.39364411,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":16.395328679,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":16.395342007,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.518558348,"data":"Sat Nov 28 07:26:22 2026       \n"}
+,{"stream_name":"stdout","time":16.51858079,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.518587856,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":16.518591872000002,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.518595371,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":16.518598813,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":16.518602187,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":16.518605619,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":16.518610463999998,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":16.518618271,"data":"| N/A   56C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":16.518620625,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":16.518623011,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.518625365,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":16.518627858,"data":"| N/A   50C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":16.518630125,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":16.51863313,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.518635531,"data":"\n"}
+,{"stream_name":"stdout","time":16.518637666,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.518639921,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":16.518642253,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":16.518644505,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":16.518656283,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":16.518658854999998,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":16.518661893,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":17.011584898,"data":"[07:26:23] GPU: Tesla T4 | VRAM: 15.64 GB\n"}
+,{"stream_name":"stdout","time":17.368143773,"data":"[07:26:23] PROC_DIR=/kaggle/input/datasets/zahrrrrreee/hiflow-acp-workspace/processed | sys.path[0]=/kaggle/input/datasets/zahrrrrreee/hiflow-acp-workspace/src\n"}
+,{"stream_name":"stdout","time":23.886336984,"data":"[smoke_test] AST syntax checks PASSED for all package modules.\n"}
+,{"stream_name":"stdout","time":35.534327575,"data":"[smoke_test] Full PyTorch models + DFM + MO-DPO + Baselines PASSED.\n"}
+,{"stream_name":"stdout","time":46.968642903,"data":"[07:26:52] torch=2.11.0+cu130 | transformers=5.20.2\n"}
+,{"stream_name":"stdout","time":47.077463059,"data":"[07:26:53] Loaded 4769 unique sequences | L_MAX=54 | min_len=4 | max_len=54\n"}
+,{"stream_name":"stdout","time":50.305717101,"data":"[07:26:56] [1/5] Loading Rostlab/prot_bert_bfd ...\n"}
+,{"stream_name":"stderr","time":50.565887141,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":50.565918919,"data":"\n"}
+,{"stream_name":"stderr","time":50.565924986,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":65.057938085,"data":"[transformers] \u001b[1mBertModel LOAD REPORT\u001b[0m from: Rostlab/prot_bert_bfd\n"}
+,{"stream_name":"stderr","time":65.057987827,"data":"Key                                        | Status     |  | \n"}
+,{"stream_name":"stderr","time":65.05799406,"data":"-------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":65.058003509,"data":"cls.predictions.bias                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058007647,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058010664,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058013651,"data":"cls.seq_relationship.weight                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058016544,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058019501,"data":"cls.predictions.decoder.bias               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058053347,"data":"cls.predictions.decoder.weight             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058060159,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058065177,"data":"cls.seq_relationship.bias                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058069385,"data":"\n"}
+,{"stream_name":"stderr","time":65.058073436,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":65.058079186,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":65.058089738,"data":"\n"}
+,{"stream_name":"stderr","time":65.058092715,"data":"[transformers] \u001b[1mBertModel LOAD REPORT\u001b[0m from: Rostlab/prot_bert_bfd\n"}
+,{"stream_name":"stderr","time":65.058104151,"data":"Key                                        | Status     |  | \n"}
+,{"stream_name":"stderr","time":65.058106645,"data":"-------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":65.05810893,"data":"cls.predictions.bias                       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058111103,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058113306,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058115597,"data":"cls.seq_relationship.weight                | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058117806,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058120073,"data":"cls.predictions.decoder.bias               | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058122349,"data":"cls.predictions.decoder.weight             | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058124618,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058126846,"data":"cls.seq_relationship.bias                  | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":65.058129121,"data":"\n"}
+,{"stream_name":"stderr","time":65.05813123,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":65.058133439,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":69.764472978,"data":"[07:27:15]   ProtBERT-BFD: 1024/4769\n"}
+,{"stream_name":"stdout","time":71.832718713,"data":"[07:27:17]   ProtBERT-BFD: 2048/4769\n"}
+,{"stream_name":"stdout","time":73.982970533,"data":"[07:27:19]   ProtBERT-BFD: 3072/4769\n"}
+,{"stream_name":"stdout","time":76.187519525,"data":"[07:27:22]   ProtBERT-BFD: 4096/4769\n"}
+,{"stream_name":"stdout","time":77.657792258,"data":"[07:27:23]   ProtBERT-BFD: 4769/4769\n"}
+,{"stream_name":"stdout","time":81.64357022,"data":"[07:27:27] Saved plm_protbert.npy: shape=(4769, 54, 1024), dtype=float16, size=503.0 MB\n"}
+,{"stream_name":"stdout","time":81.957933657,"data":"[07:27:27] [2/5] Loading facebook/esm2_t33_650M_UR50D ...\n"}
+,{"stream_name":"stderr","time":100.723127566,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":100.723169049,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stderr","time":100.723176017,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":100.723182375,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723187764,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723193613,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723199749,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723205728,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723211814,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stderr","time":100.723217926,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stderr","time":100.723223946,"data":"\n"}
+,{"stream_name":"stderr","time":100.723229843,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":100.723235714,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":100.723255129,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":100.723260514,"data":"\n"}
+,{"stream_name":"stderr","time":100.723265028,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: facebook/esm2_t33_650M_UR50D\n"}
+,{"stream_name":"stderr","time":100.723269925,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stderr","time":100.723273267,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":100.723277109,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723280403,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.72328353,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723286714,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723290063,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":100.723293521,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stderr","time":100.723296702,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stderr","time":100.723300006,"data":"\n"}
+,{"stream_name":"stderr","time":100.723303153,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":100.723306462,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":100.723310104,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":106.201404443,"data":"[07:27:52]   ESM-2 650M: 1024/4769\n"}
+,{"stream_name":"stdout","time":111.123606691,"data":"[07:27:57]   ESM-2 650M: 2048/4769\n"}
+,{"stream_name":"stdout","time":116.332689874,"data":"[07:28:02]   ESM-2 650M: 3072/4769\n"}
+,{"stream_name":"stdout","time":121.73147802,"data":"[07:28:07]   ESM-2 650M: 4096/4769\n"}
+,{"stream_name":"stdout","time":125.337128131,"data":"[07:28:11]   ESM-2 650M: 4769/4769\n"}
+,{"stream_name":"stdout","time":130.502500278,"data":"[07:28:16] Saved plm_esm2.npy: shape=(4769, 54, 1280), dtype=float16, size=628.7 MB\n"}
+,{"stream_name":"stdout","time":130.602132204,"data":"[07:28:16] [3/5] Loading Rostlab/prot_t5_xl_half_uniref50-enc ...\n"}
+,{"stream_name":"stdout","time":153.641921293,"data":"[07:28:39]   ProtT5 sample token count for 'A C D': 4 -\u003e ['▁A', '▁C', '▁D', '\u003c/s\u003e']\n"}
+,{"stream_name":"stdout","time":168.2444069,"data":"[07:28:54]   ProtT5-XL: 1024/4769\n"}
+,{"stream_name":"stdout","time":182.525821753,"data":"[07:29:08]   ProtT5-XL: 2048/4769\n"}
+,{"stream_name":"stdout","time":198.757218648,"data":"[07:29:24]   ProtT5-XL: 3072/4769\n"}
+,{"stream_name":"stdout","time":215.745145011,"data":"[07:29:41]   ProtT5-XL: 4096/4769\n"}
+,{"stream_name":"stdout","time":227.012691852,"data":"[07:29:53]   ProtT5-XL: 4769/4769\n"}
+,{"stream_name":"stdout","time":231.507470971,"data":"[07:29:57] Saved plm_prott5.npy: shape=(4769, 54, 1024), dtype=float16, size=503.0 MB\n"}
+,{"stream_name":"stdout","time":231.905555913,"data":"[07:29:57] [4/5] Loading ESM-C HF model: Synthyra/ESMplusplus_large ...\n"}
+,{"stream_name":"stderr","time":232.626415949,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/Synthyra/ESMplusplus_large:\n"}
+,{"stream_name":"stderr","time":232.626450031,"data":"- fastplms_bundle.py\n"}
+,{"stream_name":"stderr","time":232.626454483,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":232.62645842,"data":"\n"}
+,{"stream_name":"stderr","time":232.626461803,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/Synthyra/ESMplusplus_large:\n"}
+,{"stream_name":"stderr","time":232.626465571,"data":"- fastplms_bundle.py\n"}
+,{"stream_name":"stderr","time":232.626468954,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":232.627389699,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/Synthyra/ESMplusplus_large:\n"}
+,{"stream_name":"stderr","time":232.627410679,"data":"- modeling_fastplms.py\n"}
+,{"stream_name":"stderr","time":232.627415141,"data":"- fastplms_bundle.py\n"}
+,{"stream_name":"stderr","time":232.627418936,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":232.627423101,"data":"\n"}
+,{"stream_name":"stderr","time":232.627426548,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/Synthyra/ESMplusplus_large:\n"}
+,{"stream_name":"stderr","time":232.627430421,"data":"- modeling_fastplms.py\n"}
+,{"stream_name":"stderr","time":232.62743394,"data":"- fastplms_bundle.py\n"}
+,{"stream_name":"stderr","time":232.627437526,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":232.88630222,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":232.886328539,"data":"\n"}
+,{"stream_name":"stderr","time":232.886332849,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":250.144210393,"data":"[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!\n"}
+,{"stream_name":"stderr","time":250.144250699,"data":"\n"}
+,{"stream_name":"stderr","time":250.144256201,"data":"[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!\n"}
+,{"stream_name":"stdout","time":250.217175576,"data":"[07:30:16]   Loaded Synthyra/ESMplusplus_large: probe_toks=(1, 7), start_off=1, dim=1152\n"}
+,{"stream_name":"stdout","time":254.079770183,"data":"[07:30:20]   Synthyra/ESMplusplus_large: 1024/4769\n"}
+,{"stream_name":"stdout","time":258.063085207,"data":"[07:30:24]   Synthyra/ESMplusplus_large: 2048/4769\n"}
+,{"stream_name":"stdout","time":262.245844266,"data":"[07:30:28]   Synthyra/ESMplusplus_large: 3072/4769\n"}
+,{"stream_name":"stdout","time":266.59846158,"data":"[07:30:32]   Synthyra/ESMplusplus_large: 4096/4769\n"}
+,{"stream_name":"stdout","time":269.48426761,"data":"[07:30:35]   Synthyra/ESMplusplus_large: 4769/4769\n"}
+,{"stream_name":"stdout","time":275.370018389,"data":"[07:30:41] Saved plm_esmc.npy: shape=(4769, 54, 1152), dtype=float16, size=565.9 MB\n"}
+,{"stream_name":"stdout","time":275.397785452,"data":"[07:30:41] [5/5] Loading causal protein LM: hugohrban/progen2-small ...\n"}
+,{"stream_name":"stderr","time":275.816665563,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/hugohrban/progen2-small:\n"}
+,{"stream_name":"stderr","time":275.816711149,"data":"- configuration_progen.py\n"}
+,{"stream_name":"stderr","time":275.816715619,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":275.816718705,"data":"\n"}
+,{"stream_name":"stderr","time":275.816721196,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/hugohrban/progen2-small:\n"}
+,{"stream_name":"stderr","time":275.816724004,"data":"- configuration_progen.py\n"}
+,{"stream_name":"stderr","time":275.816726664,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":276.923371543,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/hugohrban/progen2-small:\n"}
+,{"stream_name":"stderr","time":276.923396681,"data":"- modeling_progen.py\n"}
+,{"stream_name":"stderr","time":276.923401259,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stderr","time":276.923405513,"data":"\n"}
+,{"stream_name":"stderr","time":276.923409214,"data":"[transformers] A new version of the following files was downloaded from https://huggingface.co/hugohrban/progen2-small:\n"}
+,{"stream_name":"stderr","time":276.923413103,"data":"- modeling_progen.py\n"}
+,{"stream_name":"stderr","time":276.923416494,"data":". Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.\n"}
+,{"stream_name":"stdout","time":283.025455987,"data":"[07:30:48]   Causal LM hugohrban/progen2-small failed (RuntimeError: Tensor on device meta is not on the expected device cuda:0!)\n"}
+,{"stream_name":"stdout","time":283.026376053,"data":"[07:30:49] [5/5] Loading causal protein LM: nferruz/ProtGPT2 ...\n"}
+,{"stream_name":"stderr","time":305.3279319,"data":"[transformers] \u001b[1mGPT2LMHeadModel LOAD REPORT\u001b[0m from: nferruz/ProtGPT2\n"}
+,{"stream_name":"stderr","time":305.327989801,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":305.327995092,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":305.328000002,"data":"transformer.h.{0...35}.attn.masked_bias | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":305.32800487,"data":"\n"}
+,{"stream_name":"stderr","time":305.328009033,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":305.328013404,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":305.328017971,"data":"\n"}
+,{"stream_name":"stderr","time":305.329716647,"data":"[transformers] \u001b[1mGPT2LMHeadModel LOAD REPORT\u001b[0m from: nferruz/ProtGPT2\n"}
+,{"stream_name":"stderr","time":305.329734968,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":305.329739569,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":305.329743871,"data":"transformer.h.{0...35}.attn.masked_bias | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":305.329747793,"data":"\n"}
+,{"stream_name":"stderr","time":305.329751581,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":305.329755581,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":306.136857117,"data":"[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.\n"}
+,{"stream_name":"stderr","time":306.136892347,"data":"\n"}
+,{"stream_name":"stderr","time":306.136897464,"data":"[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.\n"}
+,{"stream_name":"stdout","time":306.246499328,"data":"[07:31:12]   Verified nferruz/ProtGPT2: probe_hs=(1, 6, 1280), ppl=228.48\n"}
+,{"stream_name":"stdout","time":342.253727927,"data":"[07:31:48]   nferruz/ProtGPT2: 1024/4769 | mean_ppl=758.83\n"}
+,{"stream_name":"stdout","time":372.384189496,"data":"[07:32:18]   nferruz/ProtGPT2: 2048/4769 | mean_ppl=679.09\n"}
+,{"stream_name":"stdout","time":403.061387421,"data":"[07:32:48]   nferruz/ProtGPT2: 3072/4769 | mean_ppl=636.88\n"}
+,{"stream_name":"stdout","time":432.773155205,"data":"[07:33:18]   nferruz/ProtGPT2: 4096/4769 | mean_ppl=719.99\n"}
+,{"stream_name":"stdout","time":452.288910308,"data":"[07:33:38]   nferruz/ProtGPT2: 4769/4769 | mean_ppl=841.87\n"}
+,{"stream_name":"stdout","time":458.37040036,"data":"[07:33:44] Saved plm_progen2.npy: shape=(4769, 54, 1280), dtype=float16, size=628.7 MB\n"}
+,{"stream_name":"stdout","time":458.67948846,"data":"[07:33:44] ALL 5 PLMs EXTRACTED AND VERIFIED SUCCESSFULLY!\n"}
+,{"stream_name":"stdout","time":458.680536474,"data":"{\n"}
+,{"stream_name":"stdout","time":458.680557484,"data":"  \"n_sequences\": 4769,\n"}
+,{"stream_name":"stdout","time":458.680562746,"data":"  \"l_max\": 54,\n"}
+,{"stream_name":"stdout","time":458.680567011,"data":"  \"models\": {\n"}
+,{"stream_name":"stdout","time":458.680571298,"data":"    \"protbert\": {\n"}
+,{"stream_name":"stdout","time":458.680575591,"data":"      \"file\": \"plm_protbert.npy\",\n"}
+,{"stream_name":"stdout","time":458.680580059,"data":"      \"shape\": [\n"}
+,{"stream_name":"stdout","time":458.680584191,"data":"        4769,\n"}
+,{"stream_name":"stdout","time":458.680588771,"data":"        54,\n"}
+,{"stream_name":"stdout","time":458.680593622,"data":"        1024\n"}
+,{"stream_name":"stdout","time":458.680598712,"data":"      ],\n"}
+,{"stream_name":"stdout","time":458.680603637,"data":"      \"dim\": 1024,\n"}
+,{"stream_name":"stdout","time":458.680608319,"data":"      \"size_mb\": 502.98,\n"}
+,{"stream_name":"stdout","time":458.680612551,"data":"      \"model_id\": \"Rostlab/prot_bert_bfd\",\n"}
+,{"stream_name":"stdout","time":458.680616843,"data":"      \"elapsed_s\": 31.3\n"}
+,{"stream_name":"stdout","time":458.680621056,"data":"    },\n"}
+,{"stream_name":"stdout","time":458.680625181,"data":"    \"esm2\": {\n"}
+,{"stream_name":"stdout","time":458.680629359,"data":"      \"file\": \"plm_esm2.npy\",\n"}
+,{"stream_name":"stdout","time":458.680633651,"data":"      \"shape\": [\n"}
+,{"stream_name":"stdout","time":458.680637706,"data":"        4769,\n"}
+,{"stream_name":"stdout","time":458.680641721,"data":"        54,\n"}
+,{"stream_name":"stdout","time":458.680645755,"data":"        1280\n"}
+,{"stream_name":"stdout","time":458.680649803,"data":"      ],\n"}
+,{"stream_name":"stdout","time":458.680653728,"data":"      \"dim\": 1280,\n"}
+,{"stream_name":"stdout","time":458.680657901,"data":"      \"size_mb\": 628.73,\n"}
+,{"stream_name":"stdout","time":458.680663506,"data":"      \"model_id\": \"facebook/esm2_t33_650M_UR50D\",\n"}
+,{"stream_name":"stdout","time":458.680672599,"data":"      \"elapsed_s\": 48.3\n"}
+,{"stream_name":"stdout","time":458.68069106,"data":"    },\n"}
+,{"stream_name":"stdout","time":458.680710047,"data":"    \"prott5\": {\n"}
+,{"stream_name":"stdout","time":458.680713804,"data":"      \"file\": \"plm_prott5.npy\",\n"}
+,{"stream_name":"stdout","time":458.680717279,"data":"      \"shape\": [\n"}
+,{"stream_name":"stdout","time":458.680720521,"data":"        4769,\n"}
+,{"stream_name":"stdout","time":458.680723693,"data":"        54,\n"}
+,{"stream_name":"stdout","time":458.680726893,"data":"        1024\n"}
+,{"stream_name":"stdout","time":458.680730079,"data":"      ],\n"}
+,{"stream_name":"stdout","time":458.680733229,"data":"      \"dim\": 1024,\n"}
+,{"stream_name":"stdout","time":458.680736516,"data":"      \"size_mb\": 502.98,\n"}
+,{"stream_name":"stdout","time":458.680739764,"data":"      \"model_id\": \"Rostlab/prot_t5_xl_half_uniref50-enc\",\n"}
+,{"stream_name":"stdout","time":458.680743298,"data":"      \"elapsed_s\": 100.9\n"}
+,{"stream_name":"stdout","time":458.680746494,"data":"    },\n"}
+,{"stream_name":"stdout","time":458.680749603,"data":"    \"esmc\": {\n"}
+,{"stream_name":"stdout","time":458.68075279,"data":"      \"file\": \"plm_esmc.npy\",\n"}
+,{"stream_name":"stdout","time":458.680756081,"data":"      \"shape\": [\n"}
+,{"stream_name":"stdout","time":458.680759243,"data":"        4769,\n"}
+,{"stream_name":"stdout","time":458.680768303,"data":"        54,\n"}
+,{"stream_name":"stdout","time":458.680771291,"data":"        1152\n"}
+,{"stream_name":"stdout","time":458.680786312,"data":"      ],\n"}
+,{"stream_name":"stdout","time":458.680790183,"data":"      \"dim\": 1152,\n"}
+,{"stream_name":"stdout","time":458.680794059,"data":"      \"size_mb\": 565.85,\n"}
+,{"stream_name":"stdout","time":458.68079799,"data":"      \"model_id\": \"Synthyra/ESMplusplus_large\",\n"}
+,{"stream_name":"stdout","time":458.680802179,"data":"      \"elapsed_s\": 43.2\n"}
+,{"stream_name":"stdout","time":458.680805468,"data":"    },\n"}
+,{"stream_name":"stdout","time":458.680808523,"data":"    \"progen2\": {\n"}
+,{"stream_name":"stdout","time":458.680811736,"data":"      \"file\": \"plm_progen2.npy\",\n"}
+,{"stream_name":"stdout","time":458.680815081,"data":"      \"shape\": [\n"}
+,{"stream_name":"stdout","time":458.680818343,"data":"        4769,\n"}
+,{"stream_name":"stdout","time":458.680821518,"data":"        54,\n"}
+,{"stream_name":"stdout","time":458.680824598,"data":"        1280\n"}
+,{"stream_name":"stdout","time":458.680827733,"data":"      ],\n"}
+,{"stream_name":"stdout","time":458.680830896,"data":"      \"dim\": 1280,\n"}
+,{"stream_name":"stdout","time":458.680834074,"data":"      \"size_mb\": 628.73,\n"}
+,{"stream_name":"stdout","time":458.680838014,"data":"      \"model_id\": \"nferruz/ProtGPT2\",\n"}
+,{"stream_name":"stdout","time":458.680841749,"data":"      \"elapsed_s\": 183.0\n"}
+,{"stream_name":"stdout","time":458.680845006,"data":"    }\n"}
+,{"stream_name":"stdout","time":458.680848139,"data":"  },\n"}
+,{"stream_name":"stdout","time":458.680851279,"data":"  \"progen2_ppl_summary\": {\n"}
+,{"stream_name":"stdout","time":458.680854566,"data":"    \"mean\": 768.402,\n"}
+,{"stream_name":"stdout","time":458.680859346,"data":"    \"median\": 604.265,\n"}
+,{"stream_name":"stdout","time":458.680869055,"data":"    \"min\": 7.073,\n"}
+,{"stream_name":"stdout","time":458.68087256,"data":"    \"max\": 8501.042\n"}
+,{"stream_name":"stdout","time":458.680877494,"data":"  }\n"}
+,{"stream_name":"stdout","time":458.680880701,"data":"}\n"}
+,{"stream_name":"stderr","time":464.852528089,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":464.852577507,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":465.076378388,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":465.076402986,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":465.919412956,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":466.064930636,"data":"[NbConvertApp] Writing 609492 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":468.561529598,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":469.227788882,"data":"[NbConvertApp] Writing 833993 bytes to __results__.html\n"}
+]

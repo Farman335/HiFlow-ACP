@@ -1,0 +1,72 @@
+{
+  "n_sequences": 4769,
+  "l_max": 54,
+  "models": {
+    "protbert": {
+      "file": "plm_protbert.npy",
+      "shape": [
+        4769,
+        54,
+        1024
+      ],
+      "dim": 1024,
+      "size_mb": 502.98,
+      "model_id": "Rostlab/prot_bert_bfd",
+      "elapsed_s": 31.3
+    },
+    "esm2": {
+      "file": "plm_esm2.npy",
+      "shape": [
+        4769,
+        54,
+        1280
+      ],
+      "dim": 1280,
+      "size_mb": 628.73,
+      "model_id": "facebook/esm2_t33_650M_UR50D",
+      "elapsed_s": 48.3
+    },
+    "prott5": {
+      "file": "plm_prott5.npy",
+      "shape": [
+        4769,
+        54,
+        1024
+      ],
+      "dim": 1024,
+      "size_mb": 502.98,
+      "model_id": "Rostlab/prot_t5_xl_half_uniref50-enc",
+      "elapsed_s": 100.9
+    },
+    "esmc": {
+      "file": "plm_esmc.npy",
+      "shape": [
+        4769,
+        54,
+        1152
+      ],
+      "dim": 1152,
+      "size_mb": 565.85,
+      "model_id": "Synthyra/ESMplusplus_large",
+      "elapsed_s": 43.2
+    },
+    "progen2": {
+      "file": "plm_progen2.npy",
+      "shape": [
+        4769,
+        54,
+        1280
+      ],
+      "dim": 1280,
+      "size_mb": 628.73,
+      "model_id": "nferruz/ProtGPT2",
+      "elapsed_s": 183.0
+    }
+  },
+  "progen2_ppl_summary": {
+    "mean": 768.402,
+    "median": 604.265,
+    "min": 7.073,
+    "max": 8501.042
+  }
+}

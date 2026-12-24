@@ -1,0 +1,159 @@
+[{"stream_name":"stderr","time":8.803490307,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.803545936,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.803551555,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.803555124,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.384760215,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.384796872,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.384800694,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.384803322,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.101406975,"data":"[17:16:12] === HiFlow-ACP v4 (Clean-40% + TabM/TabPFN/HiFlow-v4) Starting ===\n"}
+,{"stream_name":"stdout","time":19.13094693,"data":"Sun Nov 29 17:16:12 2026       \n"}
+,{"stream_name":"stdout","time":19.130970969,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":19.130995649,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":19.130999762,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19.131003075,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":19.131006445,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":19.131010013,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":19.131013405,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":19.181848352,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":19.181866937,"data":"| N/A   53C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":19.181872762,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":19.18187805,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19.181883395,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":19.181888769,"data":"| N/A   51C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":19.181894123,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":19.181899502,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19.182580005,"data":"\n"}
+,{"stream_name":"stdout","time":19.182595954,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":19.182600599,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":19.182616079,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":19.182621368,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":19.182626828,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":19.184079254,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":19.184094342,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":19.302160952,"data":"Sun Nov 29 17:16:12 2026       \n"}
+,{"stream_name":"stdout","time":19.302176349,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":19.30219912,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":19.302204339,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19.302209548,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":19.302214028,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":19.302217273,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":19.302222412,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":19.302227905,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":19.302233327,"data":"| N/A   53C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":19.302238775,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":19.302244226,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19.302247874,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":19.302253322,"data":"| N/A   51C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":19.302258773,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":19.30226422,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19.302269687,"data":"\n"}
+,{"stream_name":"stdout","time":19.302275153,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":19.302280432,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":19.302284082,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":19.302289528,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":19.302301832,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":19.302307091,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":19.302311548,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":32.339005026,"data":"[17:16:25] TabPFN v2 available!\n"}
+,{"stream_name":"stdout","time":32.342713513,"data":"[17:16:25] TabM (ICLR 2025) available!\n"}
+,{"stream_name":"stdout","time":34.070092324,"data":"[17:16:27] Original Stage 1: N=3306 (Pos=1122, Neg=2184)\n"}
+,{"stream_name":"stdout","time":34.070916308,"data":"[17:16:27] Clean-40% Stage 1: N=2880 (Pos=1122, Neg=1758)\n"}
+,{"stream_name":"stdout","time":65.737966593,"data":"[17:16:58] Loaded 5 PLMs and pooled features: (4769, 11520)\n"}
+,{"stream_name":"stdout","time":65.812599606,"data":"[17:16:59] === Running v4 Benchmark: clean40_splitA (N=2880, split_a_fold) ===\n"}
+,{"stream_name":"stdout","time":230.897361641,"data":"[17:19:44] TabM runtime note: num_embeddings of the type \u003cclass 'dict'\u003e is not supported\n"}
+,{"stream_name":"stdout","time":231.312716218,"data":"[17:19:44] TabPFN runtime note: TabPFN requires a one-time license acceptance to download model weights\n"}
+,{"stream_name":"stdout","time":231.312774452,"data":"for local inference. Your datasets stay local and are never sent to Prior\n"}
+,{"stream_name":"stdout","time":231.31278127,"data":"Labs, and TabPFN works offline once the weights are downloaded.\n"}
+,{"stream_name":"stdout","time":231.312786328,"data":"\n"}
+,{"stream_name":"stdout","time":231.312790872,"data":"There is no interactive terminal available.\n"}
+,{"stream_name":"stdout","time":231.312795446,"data":"\n"}
+,{"stream_name":"stdout","time":231.312799872,"data":"To authenticate in a non-interactive environment:\n"}
+,{"stream_name":"stdout","time":231.312804508,"data":"  1. Open https://ux.priorlabs.ai in a browser and log in (or register)\n"}
+,{"stream_name":"stdout","time":231.312809205,"data":"  2. Accept the license on the Licenses tab\n"}
+,{"stream_name":"stdout","time":231.312813747,"data":"  3. Copy your API Key from https://ux.priorlabs.ai/account\n"}
+,{"stream_name":"stdout","time":231.312818349,"data":"  4. Set the environment variable: export TABPFN_TOKEN=\"\u003cyour-api-key\u003e\"\n"}
+,{"stream_name":"stdout","time":231.312823367,"data":"     or in Python (before calling .fit()): import os; os.environ[\"TABPFN_TOKEN\"] = \"\u003cyour-api-key\u003e\"\n"}
+,{"stream_name":"stdout","time":901.571183297,"data":"[17:30:54]   [clean40_splitA | Fold 1/5] Stack=0.9521 (AUC=0.9879) | LGB_Bio=0.9469 (835.7s)\n"}
+,{"stream_name":"stdout","time":1736.313685634,"data":"[17:44:49]   [clean40_splitA | Fold 2/5] Stack=0.9376 (AUC=0.9821) | LGB_Bio=0.9411 (834.7s)\n"}
+,{"stream_name":"stdout","time":2580.610616448,"data":"[17:58:53]   [clean40_splitA | Fold 3/5] Stack=0.9546 (AUC=0.9824) | LGB_Bio=0.9459 (844.2s)\n"}
+,{"stream_name":"stdout","time":3425.155194323,"data":"[18:12:58]   [clean40_splitA | Fold 4/5] Stack=0.9496 (AUC=0.9797) | LGB_Bio=0.9357 (844.5s)\n"}
+,{"stream_name":"stdout","time":4304.077943253,"data":"[18:27:37]   [clean40_splitA | Fold 5/5] Stack=0.9387 (AUC=0.9843) | LGB_Bio=0.9212 (878.9s)\n"}
+,{"stream_name":"stdout","time":4304.254067092,"data":"[18:27:37] === clean40_splitA FINAL SUMMARY ===\n"}
+,{"stream_name":"stdout","time":4304.2551551,"data":"[18:27:37]   hiflow_v4          | Acc=0.93403 | F1=0.91563 | AUROC=0.97630 | MCC=0.86148\n"}
+,{"stream_name":"stdout","time":4304.256687345,"data":"[18:27:37]   plm_fusion_mlp     | Acc=0.88958 | F1=0.85413 | AUROC=0.95211 | MCC=0.76628\n"}
+,{"stream_name":"stdout","time":4304.257707802,"data":"[18:27:37]   xgb_bio            | Acc=0.93750 | F1=0.91928 | AUROC=0.97994 | MCC=0.86834\n"}
+,{"stream_name":"stdout","time":4304.258981182,"data":"[18:27:37]   lgb_bio            | Acc=0.93819 | F1=0.92025 | AUROC=0.98058 | MCC=0.86983\n"}
+,{"stream_name":"stdout","time":4304.259825706,"data":"[18:27:37]   cat_bio            | Acc=0.93681 | F1=0.91860 | AUROC=0.97857 | MCC=0.86697\n"}
+,{"stream_name":"stdout","time":4304.26080048,"data":"[18:27:37]   xgb_plm            | Acc=0.93958 | F1=0.92183 | AUROC=0.97958 | MCC=0.87268\n"}
+,{"stream_name":"stdout","time":4304.261792086,"data":"[18:27:37]   lgb_plm            | Acc=0.94028 | F1=0.92266 | AUROC=0.98051 | MCC=0.87412\n"}
+,{"stream_name":"stdout","time":4304.262585082,"data":"[18:27:37]   cat_plm            | Acc=0.93889 | F1=0.92093 | AUROC=0.98019 | MCC=0.87121\n"}
+,{"stream_name":"stdout","time":4304.263639569,"data":"[18:27:37]   hiflow_v4_stack    | Acc=0.94653 | F1=0.93100 | AUROC=0.98332 | MCC=0.88739\n"}
+,{"stream_name":"stdout","time":4304.264132745,"data":"[18:27:37] === Running v4 Benchmark: clean40_splitB (N=2880, split_b_fold) ===\n"}
+,{"stream_name":"stdout","time":4544.111140024,"data":"[18:31:37] TabM runtime note: num_embeddings of the type \u003cclass 'dict'\u003e is not supported\n"}
+,{"stream_name":"stdout","time":4544.227124936,"data":"[18:31:37] TabPFN runtime note: TabPFN requires a one-time license acceptance to download model weights\n"}
+,{"stream_name":"stdout","time":4544.227150695,"data":"for local inference. Your datasets stay local and are never sent to Prior\n"}
+,{"stream_name":"stdout","time":4544.227185381,"data":"Labs, and TabPFN works offline once the weights are downloaded.\n"}
+,{"stream_name":"stdout","time":4544.227190139,"data":"\n"}
+,{"stream_name":"stdout","time":4544.227194389,"data":"There is no interactive terminal available.\n"}
+,{"stream_name":"stdout","time":4544.22719874,"data":"\n"}
+,{"stream_name":"stdout","time":4544.227202944,"data":"To authenticate in a non-interactive environment:\n"}
+,{"stream_name":"stdout","time":4544.227207297,"data":"  1. Open https://ux.priorlabs.ai in a browser and log in (or register)\n"}
+,{"stream_name":"stdout","time":4544.227211629,"data":"  2. Accept the license on the Licenses tab\n"}
+,{"stream_name":"stdout","time":4544.227215842,"data":"  3. Copy your API Key from https://ux.priorlabs.ai/account\n"}
+,{"stream_name":"stdout","time":4544.227220265,"data":"  4. Set the environment variable: export TABPFN_TOKEN=\"\u003cyour-api-key\u003e\"\n"}
+,{"stream_name":"stdout","time":4544.227231881,"data":"     or in Python (before calling .fit()): import os; os.environ[\"TABPFN_TOKEN\"] = \"\u003cyour-api-key\u003e\"\n"}
+,{"stream_name":"stdout","time":5026.336937939,"data":"[18:39:39]   [clean40_splitB | Fold 1/5] Stack=0.9480 (AUC=0.9821) | LGB_Bio=0.9341 (722.1s)\n"}
+,{"stream_name":"stdout","time":5698.819507982,"data":"[18:50:52]   [clean40_splitB | Fold 2/5] Stack=0.9010 (AUC=0.9601) | LGB_Bio=0.9010 (672.4s)\n"}
+,{"stream_name":"stdout","time":6435.073399479,"data":"[19:03:08]   [clean40_splitB | Fold 3/5] Stack=0.9243 (AUC=0.9762) | LGB_Bio=0.9102 (736.2s)\n"}
+,{"stream_name":"stdout","time":7058.08748464,"data":"[19:13:31]   [clean40_splitB | Fold 4/5] Stack=0.9196 (AUC=0.9716) | LGB_Bio=0.9062 (623.0s)\n"}
+,{"stream_name":"stdout","time":7699.519687198,"data":"[19:24:12]   [clean40_splitB | Fold 5/5] Stack=0.9244 (AUC=0.9762) | LGB_Bio=0.9188 (641.4s)\n"}
+,{"stream_name":"stdout","time":7699.733027482,"data":"[19:24:12] === clean40_splitB FINAL SUMMARY ===\n"}
+,{"stream_name":"stdout","time":7699.734411515,"data":"[19:24:12]   hiflow_v4          | Acc=0.90590 | F1=0.88025 | AUROC=0.95952 | MCC=0.80284\n"}
+,{"stream_name":"stdout","time":7699.735579567,"data":"[19:24:12]   plm_fusion_mlp     | Acc=0.86875 | F1=0.82613 | AUROC=0.93589 | MCC=0.72186\n"}
+,{"stream_name":"stdout","time":7699.736606794,"data":"[19:24:12]   xgb_bio            | Acc=0.91701 | F1=0.89151 | AUROC=0.96836 | MCC=0.82473\n"}
+,{"stream_name":"stdout","time":7699.737589695,"data":"[19:24:12]   lgb_bio            | Acc=0.91389 | F1=0.88748 | AUROC=0.96922 | MCC=0.81813\n"}
+,{"stream_name":"stdout","time":7699.73857352,"data":"[19:24:12]   cat_bio            | Acc=0.91597 | F1=0.89020 | AUROC=0.96564 | MCC=0.82254\n"}
+,{"stream_name":"stdout","time":7699.73954873,"data":"[19:24:12]   xgb_plm            | Acc=0.92049 | F1=0.89689 | AUROC=0.96927 | MCC=0.83232\n"}
+,{"stream_name":"stdout","time":7699.740587982,"data":"[19:24:12]   lgb_plm            | Acc=0.91979 | F1=0.89590 | AUROC=0.97005 | MCC=0.83082\n"}
+,{"stream_name":"stdout","time":7699.74158146,"data":"[19:24:12]   cat_plm            | Acc=0.92083 | F1=0.89757 | AUROC=0.96826 | MCC=0.83314\n"}
+,{"stream_name":"stdout","time":7699.742655358,"data":"[19:24:12]   hiflow_v4_stack    | Acc=0.92326 | F1=0.90094 | AUROC=0.97167 | MCC=0.83836\n"}
+,{"stream_name":"stdout","time":7699.743692941,"data":"[19:24:12] === Running v4 Benchmark: original_splitA (N=3306, split_a_fold) ===\n"}
+,{"stream_name":"stdout","time":7874.185525706,"data":"[19:27:07] TabM runtime note: num_embeddings of the type \u003cclass 'dict'\u003e is not supported\n"}
+,{"stream_name":"stdout","time":7874.300163747,"data":"[19:27:07] TabPFN runtime note: TabPFN requires a one-time license acceptance to download model weights\n"}
+,{"stream_name":"stdout","time":7874.300188362,"data":"for local inference. Your datasets stay local and are never sent to Prior\n"}
+,{"stream_name":"stdout","time":7874.300193386,"data":"Labs, and TabPFN works offline once the weights are downloaded.\n"}
+,{"stream_name":"stdout","time":7874.300231077,"data":"\n"}
+,{"stream_name":"stdout","time":7874.30023578,"data":"There is no interactive terminal available.\n"}
+,{"stream_name":"stdout","time":7874.300240167,"data":"\n"}
+,{"stream_name":"stdout","time":7874.300244243,"data":"To authenticate in a non-interactive environment:\n"}
+,{"stream_name":"stdout","time":7874.300248632,"data":"  1. Open https://ux.priorlabs.ai in a browser and log in (or register)\n"}
+,{"stream_name":"stdout","time":7874.300253107,"data":"  2. Accept the license on the Licenses tab\n"}
+,{"stream_name":"stdout","time":7874.300257729,"data":"  3. Copy your API Key from https://ux.priorlabs.ai/account\n"}
+,{"stream_name":"stdout","time":7874.300262145,"data":"  4. Set the environment variable: export TABPFN_TOKEN=\"\u003cyour-api-key\u003e\"\n"}
+,{"stream_name":"stdout","time":7874.300266873,"data":"     or in Python (before calling .fit()): import os; os.environ[\"TABPFN_TOKEN\"] = \"\u003cyour-api-key\u003e\"\n"}
+,{"stream_name":"stdout","time":8571.509807834,"data":"[19:38:44]   [original_splitA | Fold 1/5] Stack=0.9048 (AUC=0.9645) | LGB_Bio=0.8927 (871.7s)\n"}
+,{"stream_name":"stdout","time":9440.882086042,"data":"[19:53:14]   [original_splitA | Fold 2/5] Stack=0.9228 (AUC=0.9676) | LGB_Bio=0.9213 (869.3s)\n"}
+,{"stream_name":"stdout","time":10332.200625931,"data":"[20:08:05]   [original_splitA | Fold 3/5] Stack=0.9198 (AUC=0.9592) | LGB_Bio=0.9077 (891.2s)\n"}
+,{"stream_name":"stdout","time":11241.363049909,"data":"[20:23:14]   [original_splitA | Fold 4/5] Stack=0.9062 (AUC=0.9532) | LGB_Bio=0.8926 (909.1s)\n"}
+,{"stream_name":"stdout","time":12172.666935883,"data":"[20:38:45]   [original_splitA | Fold 5/5] Stack=0.8956 (AUC=0.9587) | LGB_Bio=0.8911 (931.2s)\n"}
+,{"stream_name":"stdout","time":12172.849477641,"data":"[20:38:46] === original_splitA FINAL SUMMARY ===\n"}
+,{"stream_name":"stdout","time":12172.85058038,"data":"[20:38:46]   hiflow_v4          | Acc=0.89050 | F1=0.84053 | AUROC=0.94671 | MCC=0.75729\n"}
+,{"stream_name":"stdout","time":12172.85154709,"data":"[20:38:46]   plm_fusion_mlp     | Acc=0.83364 | F1=0.74886 | AUROC=0.90683 | MCC=0.62502\n"}
+,{"stream_name":"stdout","time":12172.853039863,"data":"[20:38:46]   xgb_bio            | Acc=0.90230 | F1=0.85338 | AUROC=0.95708 | MCC=0.78046\n"}
+,{"stream_name":"stdout","time":12172.853888146,"data":"[20:38:46]   lgb_bio            | Acc=0.90109 | F1=0.85184 | AUROC=0.95720 | MCC=0.77788\n"}
+,{"stream_name":"stdout","time":12172.854827375,"data":"[20:38:46]   cat_bio            | Acc=0.90351 | F1=0.85387 | AUROC=0.95518 | MCC=0.78261\n"}
+,{"stream_name":"stdout","time":12172.855861412,"data":"[20:38:46]   xgb_plm            | Acc=0.89837 | F1=0.84699 | AUROC=0.95519 | MCC=0.77138\n"}
+,{"stream_name":"stdout","time":12172.856806603,"data":"[20:38:46]   lgb_plm            | Acc=0.90018 | F1=0.85000 | AUROC=0.95588 | MCC=0.77560\n"}
+,{"stream_name":"stdout","time":12172.857875008,"data":"[20:38:46]   cat_plm            | Acc=0.89927 | F1=0.84732 | AUROC=0.95472 | MCC=0.77298\n"}
+,{"stream_name":"stdout","time":12172.858936398,"data":"[20:38:46]   hiflow_v4_stack    | Acc=0.90986 | F1=0.86528 | AUROC=0.96039 | MCC=0.79776\n"}
+,{"stream_name":"stdout","time":12172.871824279,"data":"[20:38:46] === HiFlow-ACP v4 Complete! ===\n"}
+,{"stream_name":"stderr","time":12178.478727265,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12178.478756091,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12178.636369543,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12178.63639471,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12179.384592468,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":12179.464821119,"data":"[NbConvertApp] Writing 42610 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":12182.005898582,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12182.613662438,"data":"[NbConvertApp] Writing 430071 bytes to __results__.html\n"}
+]

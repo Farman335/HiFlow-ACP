@@ -1,0 +1,20 @@
+{
+  "id": "zahrrrrreee/hiflow-acp-stage58-gen",
+  "title": "HiFlow ACP Stage58 Gen",
+  "code_file": "hiflow_stage58_gen.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "zahrrrrreee/hiflow-acp-workspace"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "zahrrrrreee/hiflow-acp-stage2-plm",
+    "zahrrrrreee/hiflow-acp-stage34-train"
+  ],
+  "model_sources": []
+}

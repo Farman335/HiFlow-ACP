@@ -1,0 +1,149 @@
+[{"stream_name":"stderr","time":8.218665695,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.21872031,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.218727082,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.218731421,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.790336287,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.790371077,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.790383756,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.79038681,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.468896967,"data":"[11:53:21] === HiFlow-ACP Stages 5-8 Generation \u0026 Validation Starting ===\n"}
+,{"stream_name":"stdout","time":16.499125459,"data":"Sat Nov 28 11:53:21 2026       \n"}
+,{"stream_name":"stdout","time":16.499155203,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.499160368,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":16.499164187,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.499167908,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":16.499171666,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":16.499180761,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":16.499183949,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":16.546353539000002,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":16.546375892,"data":"| N/A   36C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":16.546381467,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":16.546385862,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.546389832,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":16.546393873,"data":"| N/A   46C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":16.546397533,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":16.546401296,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.547334475,"data":"\n"}
+,{"stream_name":"stdout","time":16.547344369,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.547348228,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":16.547369078,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":16.547371894,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":16.547374329,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":16.548931864,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":16.548942872,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.669248991,"data":"Sat Nov 28 11:53:21 2026       \n"}
+,{"stream_name":"stdout","time":16.669269158,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.66927398,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":16.669277297,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.669280834,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":16.669284248,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":16.669287621,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":16.669291351,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":16.669294781,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":16.669298598,"data":"| N/A   36C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":16.669302774,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":16.669306923,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.66931067,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":16.669314248,"data":"| N/A   46C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":16.669318017,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":16.669321477,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":16.669324936,"data":"\n"}
+,{"stream_name":"stdout","time":16.669328055,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":16.669337013,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":16.669341067,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":16.669343756,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":16.669354195,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":16.669356684,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":16.669359839,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":23.476021644,"data":"[11:53:28] PROC_DIR=/kaggle/input/datasets/zahrrrrreee/hiflow-acp-workspace/processed | ST34_DIR=/kaggle/input/notebooks/zahrrrrreee/hiflow-acp-stage34-train\n"}
+,{"stream_name":"stdout","time":23.827501167,"data":"[11:53:28] Loaded 1659 positive ACP training pairs (1104 unique) in length [8, 50]\n"}
+,{"stream_name":"stdout","time":24.780458624,"data":"[11:53:29] Loaded fast surrogate oracles + causal PPL scorer: nferruz/ProtGPT2\n"}
+,{"stream_name":"stderr","time":45.322491303,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":45.322526011,"data":"\n"}
+,{"stream_name":"stderr","time":45.322534499,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":68.59048579,"data":"[transformers] \u001b[1mGPT2LMHeadModel LOAD REPORT\u001b[0m from: nferruz/ProtGPT2\n"}
+,{"stream_name":"stderr","time":68.590517858,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":68.590524066,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":68.590528803,"data":"transformer.h.{0...35}.attn.masked_bias | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":68.590533615,"data":"\n"}
+,{"stream_name":"stderr","time":68.590538166,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":68.590542871,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":68.590548211,"data":"\n"}
+,{"stream_name":"stderr","time":68.593383251,"data":"[transformers] \u001b[1mGPT2LMHeadModel LOAD REPORT\u001b[0m from: nferruz/ProtGPT2\n"}
+,{"stream_name":"stderr","time":68.593405462,"data":"Key                                     | Status     |  | \n"}
+,{"stream_name":"stderr","time":68.593412072,"data":"----------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":68.59341762,"data":"transformer.h.{0...35}.attn.masked_bias | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":68.59342274,"data":"\n"}
+,{"stream_name":"stderr","time":68.593427006,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":68.593431185,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":69.25585285,"data":"[11:54:14] --- Stage 5: Training 6-layer DiT/BiMamba DFM (300 epochs) ---\n"}
+,{"stream_name":"stdout","time":96.645362048,"data":"[11:54:41]   [DFM Epoch 1/300] loss=5.2531 | elapsed=27.2s\n"}
+,{"stream_name":"stdout","time":209.796989366,"data":"[11:56:34]   [DFM Epoch 50/300] loss=2.8850 | elapsed=140.3s\n"}
+,{"stream_name":"stdout","time":328.741162183,"data":"[11:58:33]   [DFM Epoch 100/300] loss=2.1393 | elapsed=259.2s\n"}
+,{"stream_name":"stdout","time":449.385277538,"data":"[12:00:34]   [DFM Epoch 150/300] loss=1.7278 | elapsed=379.9s\n"}
+,{"stream_name":"stdout","time":570.612830839,"data":"[12:02:35]   [DFM Epoch 200/300] loss=1.5892 | elapsed=501.1s\n"}
+,{"stream_name":"stdout","time":691.998252653,"data":"[12:04:37]   [DFM Epoch 250/300] loss=1.4207 | elapsed=622.5s\n"}
+,{"stream_name":"stdout","time":813.526692592,"data":"[12:06:38]   [DFM Epoch 300/300] loss=1.4252 | elapsed=744.0s\n"}
+,{"stream_name":"stdout","time":813.60061705,"data":"[12:06:38] Saved pre-DPO DFM checkpoint: dfm_pre_dpo.pt\n"}
+,{"stream_name":"stdout","time":813.623818848,"data":"[12:06:38] --- Stage 6: Sampling Candidates \u0026 Running MO-DPO Fine-Tuning ---\n"}
+,{"stream_name":"stdout","time":973.414901696,"data":"[12:09:18]   [MO-DPO Scoring | Class 0 Gastric Adenocarcinoma] mean_R=-3.318, top20%_R=-2.549, p_acp=0.919, p_hemo=0.218\n"}
+,{"stream_name":"stdout","time":1073.446502712,"data":"[12:10:58]   [MO-DPO Scoring | Class 1 Breast Adenocarcinoma] mean_R=-3.641, top20%_R=-2.391, p_acp=0.959, p_hemo=0.157\n"}
+,{"stream_name":"stdout","time":1172.788630274,"data":"[12:12:37]   [MO-DPO Scoring | Class 2 Cervical Carcinoma] mean_R=-3.305, top20%_R=-1.789, p_acp=0.950, p_hemo=0.097\n"}
+,{"stream_name":"stdout","time":1260.161355937,"data":"[12:14:05]   [MO-DPO Scoring | Class 3 Colon Adenocarcinoma] mean_R=-3.509, top20%_R=-2.370, p_acp=0.905, p_hemo=0.080\n"}
+,{"stream_name":"stdout","time":1363.460278547,"data":"[12:15:48]   [MO-DPO Scoring | Class 4 Hepatocellular Carcinoma] mean_R=-4.579, top20%_R=-2.856, p_acp=0.921, p_hemo=0.484\n"}
+,{"stream_name":"stdout","time":1462.580964686,"data":"[12:17:27]   [MO-DPO Scoring | Class 5 Histiocytic Lymphoma] mean_R=-3.362, top20%_R=-1.776, p_acp=0.952, p_hemo=0.097\n"}
+,{"stream_name":"stdout","time":1553.001523126,"data":"[12:18:58]   [MO-DPO Scoring | Class 6 Leukemia] mean_R=-3.355, top20%_R=-2.222, p_acp=0.949, p_hemo=0.172\n"}
+,{"stream_name":"stdout","time":1704.826347527,"data":"[12:21:29]   [MO-DPO Scoring | Class 7 Lung Adenocarcinoma] mean_R=-3.220, top20%_R=-2.339, p_acp=0.926, p_hemo=0.172\n"}
+,{"stream_name":"stdout","time":1788.920597384,"data":"[12:22:53]   [MO-DPO Scoring | Class 8 Prostate Adenocarcinoma] mean_R=-3.433, top20%_R=-2.376, p_acp=0.949, p_hemo=0.046\n"}
+,{"stream_name":"stdout","time":1835.216061961,"data":"[12:23:40]   [MO-DPO Epoch 1/20] loss=0.8591\n"}
+,{"stream_name":"stdout","time":2018.38509989,"data":"[12:26:43]   [MO-DPO Epoch 5/20] loss=0.2920\n"}
+,{"stream_name":"stdout","time":2246.256783747,"data":"[12:30:31]   [MO-DPO Epoch 10/20] loss=0.2425\n"}
+,{"stream_name":"stdout","time":2473.803933995,"data":"[12:34:18]   [MO-DPO Epoch 15/20] loss=0.2155\n"}
+,{"stream_name":"stdout","time":2701.069204569,"data":"[12:38:06]   [MO-DPO Epoch 20/20] loss=0.2097\n"}
+,{"stream_name":"stdout","time":2701.118972299,"data":"[12:38:06] Saved MO-DPO fine-tuned policy: dfm_modpo.pt\n"}
+,{"stream_name":"stdout","time":2701.143083652,"data":"[12:38:06] --- Stage 7: Training Generative Baselines ---\n"}
+,{"stream_name":"stdout","time":2712.214206003,"data":"[12:38:17]   Trained UACD-ACPs Continuous DDPM baseline.\n"}
+,{"stream_name":"stdout","time":2805.070941146,"data":"[12:39:50]   Trained Conditional VAE baseline.\n"}
+,{"stream_name":"stdout","time":2908.061813303,"data":"[12:41:33]   Trained Conditional WGAN-GP baseline.\n"}
+,{"stream_name":"stdout","time":2908.086235071,"data":"[12:41:33] --- Evaluating All 5 Generative Methods (500 peptides/cancer type each = 4,500 each) ---\n"}
+,{"stream_name":"stdout","time":3239.229428087,"data":"[12:47:04]   [uacd_diffusion] ACP_pass=0.041 | S2_Top1=0.142 | S2_ML=0.175 | Hemo=0.323 | PPL=987.11 | Nov=0.691\n"}
+,{"stream_name":"stdout","time":3570.685882052,"data":"[12:52:35]   [cond_wgan_gp] ACP_pass=0.623 | S2_Top1=0.311 | S2_ML=0.394 | Hemo=0.569 | PPL=678.73 | Nov=0.549\n"}
+,{"stream_name":"stdout","time":3903.308127342,"data":"[12:58:08]   [cond_vae] ACP_pass=0.776 | S2_Top1=0.311 | S2_ML=0.450 | Hemo=0.445 | PPL=688.33 | Nov=0.506\n"}
+,{"stream_name":"stdout","time":4270.177189478,"data":"[13:04:15]   [unguided_dfm] ACP_pass=0.862 | S2_Top1=0.243 | S2_ML=0.422 | Hemo=0.397 | PPL=723.29 | Nov=0.370\n"}
+,{"stream_name":"stdout","time":4697.861124665,"data":"[13:11:22]   [hiflow_dfm_modpo] ACP_pass=0.972 | S2_Top1=0.642 | S2_ML=0.760 | Hemo=0.080 | PPL=414.01 | Nov=0.324\n"}
+,{"stream_name":"stdout","time":4986.217318237,"data":"[13:16:11] --- Stage 8: Biophysical Profiling, Helical Wheels, and ESMFold 3D Structure Prediction ---\n"}
+,{"stream_name":"stdout","time":4988.447875324,"data":"[13:16:13] Saved helical_wheels_top9.png\n"}
+,{"stream_name":"stdout","time":4990.050517338,"data":"[13:16:15]   [ESMFold 1/27] Gastric Adenocarcinoma rank=1 len=30 -\u003e pLDDT=74.37\n"}
+,{"stream_name":"stdout","time":4991.62690934,"data":"[13:16:16]   [ESMFold 2/27] Gastric Adenocarcinoma rank=2 len=29 -\u003e pLDDT=58.83\n"}
+,{"stream_name":"stdout","time":4993.050103253,"data":"[13:16:18]   [ESMFold 4/27] Breast Adenocarcinoma rank=1 len=11 -\u003e pLDDT=87.36\n"}
+,{"stream_name":"stdout","time":4994.585676773,"data":"[13:16:19]   [ESMFold 5/27] Breast Adenocarcinoma rank=2 len=20 -\u003e pLDDT=88.35\n"}
+,{"stream_name":"stdout","time":4996.136790841,"data":"[13:16:21]   [ESMFold 7/27] Cervical Carcinoma rank=1 len=31 -\u003e pLDDT=93.84\n"}
+,{"stream_name":"stdout","time":4997.686907047,"data":"[13:16:22]   [ESMFold 8/27] Cervical Carcinoma rank=2 len=22 -\u003e pLDDT=87.23\n"}
+,{"stream_name":"stdout","time":4999.171442173,"data":"[13:16:24]   [ESMFold 10/27] Colon Adenocarcinoma rank=1 len=12 -\u003e pLDDT=85.75\n"}
+,{"stream_name":"stdout","time":5000.611801853,"data":"[13:16:25]   [ESMFold 11/27] Colon Adenocarcinoma rank=2 len=12 -\u003e pLDDT=74.33\n"}
+,{"stream_name":"stdout","time":5002.073650814,"data":"[13:16:27]   [ESMFold 13/27] Hepatocellular Carcinoma rank=1 len=15 -\u003e pLDDT=82.4\n"}
+,{"stream_name":"stdout","time":5003.553938046,"data":"[13:16:28]   [ESMFold 14/27] Hepatocellular Carcinoma rank=2 len=15 -\u003e pLDDT=65.53\n"}
+,{"stream_name":"stdout","time":5005.114365084,"data":"[13:16:30]   [ESMFold 16/27] Histiocytic Lymphoma rank=1 len=31 -\u003e pLDDT=94.06\n"}
+,{"stream_name":"stdout","time":5006.679576149,"data":"[13:16:31]   [ESMFold 17/27] Histiocytic Lymphoma rank=2 len=31 -\u003e pLDDT=94.13\n"}
+,{"stream_name":"stdout","time":5008.170147379,"data":"[13:16:33]   [ESMFold 19/27] Leukemia rank=1 len=9 -\u003e pLDDT=68.56\n"}
+,{"stream_name":"stdout","time":5009.629168854,"data":"[13:16:34]   [ESMFold 20/27] Leukemia rank=2 len=8 -\u003e pLDDT=68.5\n"}
+,{"stream_name":"stdout","time":5011.144836625,"data":"[13:16:36]   [ESMFold 22/27] Lung Adenocarcinoma rank=1 len=30 -\u003e pLDDT=81.17\n"}
+,{"stream_name":"stdout","time":5022.226339631,"data":"[13:16:47]   [ESMFold 23/27] Lung Adenocarcinoma rank=2 len=30 -\u003e pLDDT=93.93\n"}
+,{"stream_name":"stdout","time":5023.723011724,"data":"[13:16:48]   [ESMFold 25/27] Prostate Adenocarcinoma rank=1 len=21 -\u003e pLDDT=93.76\n"}
+,{"stream_name":"stdout","time":5025.714483603,"data":"[13:16:50]   [ESMFold 26/27] Prostate Adenocarcinoma rank=2 len=16 -\u003e pLDDT=92.25\n"}
+,{"stream_name":"stdout","time":5026.043202596,"data":"[13:16:51] === STAGES 5-8 GENERATION \u0026 VALIDATION COMPLETED SUCCESSFULLY! ===\n"}
+,{"stream_name":"stdout","time":5026.052815385,"data":"                  uniqueness  internal_diversity  novelty_mean  novelty_min  exact_memorization_rate  length_accuracy  progen2_ppl_mean  progen2_ppl_median  stage1_acp_pass_rate  stage1_p_acp_mean  stage2_target_acc_top1  stage2_target_acc_top3  stage2_target_multilabel_prob_mean  predicted_hemolysis_rate  predicted_hemolysis_prob_mean  safe_active_yield\n"}
+,{"stream_name":"stdout","time":5026.052848357,"data":"uacd_diffusion      1.000000            0.868825      0.691045     0.444444                 0.000000              1.0           987.106             810.152                0.0413             0.0791                  0.1416                  0.3871                              0.1754                    0.3231                         0.3997             0.0271\n"}
+,{"stream_name":"stdout","time":5026.052853087,"data":"cond_wgan_gp        0.404222            0.498402      0.548842     0.200000                 0.000000              1.0           678.732             553.119                0.6229             0.6110                  0.3111                  0.6831                              0.3942                    0.5689                         0.5546             0.2669\n"}
+,{"stream_name":"stdout","time":5026.052858401,"data":"cond_vae            0.997333            0.805997      0.505770     0.000000                 0.001556              1.0           688.325             569.355                0.7756             0.7201                  0.3113                  0.6833                              0.4502                    0.4451                         0.4545             0.4389\n"}
+,{"stream_name":"stdout","time":5026.052864012,"data":"unguided_dfm        0.936667            0.781126      0.370356     0.000000                 0.095333              1.0           723.286             588.947                0.8624             0.7978                  0.2429                  0.5856                              0.4220                    0.3967                         0.4283             0.5184\n"}
+,{"stream_name":"stdout","time":5026.052869146,"data":"hiflow_dfm_modpo    0.875556            0.788623      0.323902     0.000000                 0.104222              1.0           414.011             310.327                0.9716             0.9095                  0.6418                  0.8800                              0.7597                    0.0796                         0.1730             0.8956\n"}
+,{"stream_name":"stderr","time":5031.572491516,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5031.572548819,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5031.726945259,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5031.726979807,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5032.474677527,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5032.56887825,"data":"[NbConvertApp] Writing 164389 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5035.032845366,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5035.658511161,"data":"[NbConvertApp] Writing 526532 bytes to __results__.html\n"}
+]

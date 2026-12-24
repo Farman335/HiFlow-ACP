@@ -1,0 +1,19 @@
+{
+  "id": "zahrrrrreee/hiflow-acp-stage34-train",
+  "title": "HiFlow ACP Stage34 Train",
+  "code_file": "hiflow_stage34_train.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "zahrrrrreee/hiflow-acp-workspace"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "zahrrrrreee/hiflow-acp-stage2-plm"
+  ],
+  "model_sources": []
+}

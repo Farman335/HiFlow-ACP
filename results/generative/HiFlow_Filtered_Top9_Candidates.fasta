@@ -1,0 +1,18 @@
+>Breast_HiFlow_filtered | L=20 | pACP=0.991 | pTgt=0.816 | pHem=0.073 | uH=0.642 | Q=+6.1 | H=3.38
+QLIKKIRTWYRKAWHVVGKW
+>Leukemia_HiFlow_filtered | L=8 | pACP=0.988 | pTgt=0.673 | pHem=0.052 | uH=0.467 | Q=+2.1 | H=2.50
+LFKIPFKH
+>Cervical_HiFlow_filtered | L=10 | pACP=0.963 | pTgt=0.825 | pHem=0.027 | uH=0.438 | Q=+4.0 | H=2.32
+FQNRRMRWWR
+>Colon_HiFlow_filtered | L=12 | pACP=0.982 | pTgt=0.722 | pHem=0.100 | uH=0.596 | Q=+4.0 | H=2.52
+GKWMSLWKKIWK
+>Prostate_HiFlow_filtered | L=8 | pACP=0.971 | pTgt=0.407 | pHem=0.151 | uH=0.696 | Q=+2.0 | H=1.91
+FAKLLAKL
+>Lung_HiFlow_filtered | L=30 | pACP=0.931 | pTgt=0.683 | pHem=0.170 | uH=0.444 | Q=+1.0 | H=3.04
+MASRAAPRLASRGPSASGNGSDSPGDLSRE
+>Gastric_HiFlow_filtered | L=30 | pACP=0.934 | pTgt=0.581 | pHem=0.040 | uH=0.357 | Q=+0.0 | H=3.26
+MAGVARMAPLPSREIIPVARILPEAEIPVN
+>Hepatocellular_HiFlow_filtered | L=15 | pACP=0.958 | pTgt=0.574 | pHem=0.176 | uH=0.575 | Q=+6.0 | H=2.34
+FKKKLKNFKKTLWNW
+>Histiocytic_HiFlow_filtered | L=11 | pACP=0.978 | pTgt=0.874 | pHem=0.167 | uH=0.573 | Q=+5.0 | H=2.23
+GRKILILIKRK

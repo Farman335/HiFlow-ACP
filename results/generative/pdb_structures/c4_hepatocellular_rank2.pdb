@@ -1,0 +1,170 @@
+HEADER                                            18-OCT-22                     
+TITLE     ESMFOLD V1 PREDICTION FOR INPUT
+REMARK   1                                                                      
+REMARK   1 REFERENCE 1                                                          
+REMARK   1  AUTH   ZEMING LIN, HALIL AKIN, ROSHAN RAO, BRIAN HIE, ZHONGKAI ZHU,
+REMARK   1  AUTH 2 WENTING LU, NIKITA SMETANIN, ROBERT VERKUIL, ORI KABELI,
+REMARK   1  AUTH 3 YANIV SHMUELI, ALLAN DOS SANTOS COSTA,
+REMARK   1  AUTH 4 MARYAM FAZEL-ZARANDI, TOM SERCU, SALVATORE CANDIDO,
+REMARK   1  AUTH 5 ALEXANDER RIVES
+REMARK   1  TITL   EVOLUTIONARY-SCALE PREDICTION OF ATOMIC LEVEL PROTEIN
+REMARK   1  TITL 2 STRUCTURE WITH A LANGUAGE MODEL
+REMARK   1  REF                                                                 
+REMARK   1  REFN                                                                
+REMARK   1  PMID                                                                
+REMARK   1  DOI    10.1101/2022.07.20.500902                                    
+REMARK   1                                                                      
+REMARK   1 LICENSE AND DISCLAIMERS                
+REMARK   1 ESM METAGENOMIC ATLAS DATA IS AVAILABLE UNDER
+REMARK   1 A CC-BY-4.0 LICENSE FOR ACADEMIC AND COMMERCIAL USE.
+REMARK   1 COPYRIGHT (C) META PLATFORMS, INC. ALL RIGHTS RESERVED.
+REMARK   1 USE OF THE ESM METAGENOMIC ATLAS DATA IS SUBJECT
+REMARK   1 TO THE META OPEN SOURCE TERMS OF USE AND PRIVACY POLICY.
+ATOM      1  N   PHE A   1       1.765  -4.125 -12.081  1.00  0.64           N  
+ATOM      2  CA  PHE A   1       1.165  -3.028 -11.332  1.00  0.64           C  
+ATOM      3  C   PHE A   1       0.542  -3.534 -10.036  1.00  0.65           C  
+ATOM      4  CB  PHE A   1       0.108  -2.312 -12.178  1.00  0.57           C  
+ATOM      5  O   PHE A   1       0.473  -2.802  -9.047  1.00  0.62           O  
+ATOM      6  CG  PHE A   1       0.668  -1.225 -13.056  1.00  0.55           C  
+ATOM      7  CD1 PHE A   1       0.942   0.034 -12.539  1.00  0.53           C  
+ATOM      8  CD2 PHE A   1       0.920  -1.465 -14.401  1.00  0.55           C  
+ATOM      9  CE1 PHE A   1       1.460   1.042 -13.349  1.00  0.53           C  
+ATOM     10  CE2 PHE A   1       1.438  -0.463 -15.217  1.00  0.51           C  
+ATOM     11  CZ  PHE A   1       1.706   0.790 -14.690  1.00  0.53           C  
+ATOM     12  N   LYS A   2       0.222  -4.717 -10.025  1.00  0.64           N  
+ATOM     13  CA  LYS A   2      -0.447  -5.418  -8.932  1.00  0.63           C  
+ATOM     14  C   LYS A   2       0.495  -5.618  -7.749  1.00  0.64           C  
+ATOM     15  CB  LYS A   2      -0.984  -6.768  -9.409  1.00  0.58           C  
+ATOM     16  O   LYS A   2       0.060  -5.622  -6.596  1.00  0.62           O  
+ATOM     17  CG  LYS A   2      -2.347  -6.690 -10.083  1.00  0.55           C  
+ATOM     18  CD  LYS A   2      -2.876  -8.074 -10.435  1.00  0.56           C  
+ATOM     19  CE  LYS A   2      -4.228  -7.995 -11.132  1.00  0.49           C  
+ATOM     20  NZ  LYS A   2      -4.780  -9.352 -11.425  1.00  0.43           N  
+ATOM     21  N   LYS A   3       1.694  -5.517  -8.127  1.00  0.67           N  
+ATOM     22  CA  LYS A   3       2.670  -5.763  -7.070  1.00  0.66           C  
+ATOM     23  C   LYS A   3       2.919  -4.503  -6.246  1.00  0.67           C  
+ATOM     24  CB  LYS A   3       3.986  -6.269  -7.663  1.00  0.62           C  
+ATOM     25  O   LYS A   3       3.153  -4.581  -5.039  1.00  0.65           O  
+ATOM     26  CG  LYS A   3       3.990  -7.757  -7.982  1.00  0.59           C  
+ATOM     27  CD  LYS A   3       5.365  -8.229  -8.436  1.00  0.58           C  
+ATOM     28  CE  LYS A   3       5.374  -9.721  -8.737  1.00  0.52           C  
+ATOM     29  NZ  LYS A   3       6.718 -10.185  -9.196  1.00  0.45           N  
+ATOM     30  N   ILE A   4       2.682  -3.332  -6.831  1.00  0.66           N  
+ATOM     31  CA  ILE A   4       2.934  -2.035  -6.212  1.00  0.65           C  
+ATOM     32  C   ILE A   4       1.788  -1.683  -5.267  1.00  0.65           C  
+ATOM     33  CB  ILE A   4       3.113  -0.927  -7.274  1.00  0.62           C  
+ATOM     34  O   ILE A   4       2.014  -1.139  -4.183  1.00  0.63           O  
+ATOM     35  CG1 ILE A   4       4.383  -1.175  -8.096  1.00  0.54           C  
+ATOM     36  CG2 ILE A   4       3.148   0.454  -6.613  1.00  0.55           C  
+ATOM     37  CD1 ILE A   4       4.736  -0.040  -9.048  1.00  0.53           C  
+ATOM     38  N   TRP A   5       0.610  -2.232  -5.627  1.00  0.60           N  
+ATOM     39  CA  TRP A   5      -0.558  -1.955  -4.798  1.00  0.62           C  
+ATOM     40  C   TRP A   5      -0.508  -2.755  -3.501  1.00  0.59           C  
+ATOM     41  CB  TRP A   5      -1.847  -2.275  -5.560  1.00  0.56           C  
+ATOM     42  O   TRP A   5      -0.802  -2.227  -2.426  1.00  0.58           O  
+ATOM     43  CG  TRP A   5      -3.099  -1.956  -4.799  1.00  0.53           C  
+ATOM     44  CD1 TRP A   5      -3.913  -2.838  -4.145  1.00  0.47           C  
+ATOM     45  CD2 TRP A   5      -3.683  -0.662  -4.620  1.00  0.47           C  
+ATOM     46  CE2 TRP A   5      -4.851  -0.834  -3.844  1.00  0.48           C  
+ATOM     47  CE3 TRP A   5      -3.331   0.628  -5.039  1.00  0.58           C  
+ATOM     48  NE1 TRP A   5      -4.968  -2.170  -3.568  1.00  0.52           N  
+ATOM     49  CH2 TRP A   5      -5.302   1.489  -3.902  1.00  0.45           C  
+ATOM     50  CZ2 TRP A   5      -5.669   0.237  -3.479  1.00  0.50           C  
+ATOM     51  CZ3 TRP A   5      -4.147   1.693  -4.675  1.00  0.43           C  
+ATOM     52  N   LYS A   6       0.068  -3.983  -3.583  1.00  0.67           N  
+ATOM     53  CA  LYS A   6       0.163  -4.823  -2.393  1.00  0.66           C  
+ATOM     54  C   LYS A   6       1.188  -4.267  -1.408  1.00  0.66           C  
+ATOM     55  CB  LYS A   6       0.529  -6.257  -2.776  1.00  0.63           C  
+ATOM     56  O   LYS A   6       0.983  -4.320  -0.194  1.00  0.65           O  
+ATOM     57  CG  LYS A   6       0.265  -7.277  -1.678  1.00  0.60           C  
+ATOM     58  CD  LYS A   6       0.320  -8.702  -2.214  1.00  0.59           C  
+ATOM     59  CE  LYS A   6       0.181  -9.727  -1.096  1.00  0.51           C  
+ATOM     60  NZ  LYS A   6       0.163 -11.124  -1.624  1.00  0.44           N  
+ATOM     61  N   LEU A   7       2.220  -3.638  -2.075  1.00  0.66           N  
+ATOM     62  CA  LEU A   7       3.297  -3.090  -1.256  1.00  0.65           C  
+ATOM     63  C   LEU A   7       2.839  -1.830  -0.529  1.00  0.65           C  
+ATOM     64  CB  LEU A   7       4.521  -2.778  -2.120  1.00  0.62           C  
+ATOM     65  O   LEU A   7       3.138  -1.647   0.653  1.00  0.63           O  
+ATOM     66  CG  LEU A   7       5.379  -3.974  -2.538  1.00  0.59           C  
+ATOM     67  CD1 LEU A   7       6.046  -3.704  -3.882  1.00  0.55           C  
+ATOM     68  CD2 LEU A   7       6.423  -4.282  -1.470  1.00  0.56           C  
+ATOM     69  N   TRP A   8       1.896  -1.033  -1.200  1.00  0.67           N  
+ATOM     70  CA  TRP A   8       1.373   0.176  -0.572  1.00  0.68           C  
+ATOM     71  C   TRP A   8       0.271  -0.163   0.426  1.00  0.67           C  
+ATOM     72  CB  TRP A   8       0.840   1.145  -1.631  1.00  0.64           C  
+ATOM     73  O   TRP A   8       0.160   0.473   1.477  1.00  0.65           O  
+ATOM     74  CG  TRP A   8       1.910   1.909  -2.351  1.00  0.60           C  
+ATOM     75  CD1 TRP A   8       2.371   1.686  -3.619  1.00  0.53           C  
+ATOM     76  CD2 TRP A   8       2.656   3.019  -1.842  1.00  0.54           C  
+ATOM     77  CE2 TRP A   8       3.553   3.419  -2.857  1.00  0.54           C  
+ATOM     78  CE3 TRP A   8       2.652   3.714  -0.626  1.00  0.59           C  
+ATOM     79  NE1 TRP A   8       3.360   2.591  -3.929  1.00  0.53           N  
+ATOM     80  CH2 TRP A   8       4.415   5.150  -1.491  1.00  0.49           C  
+ATOM     81  CZ2 TRP A   8       4.440   4.487  -2.691  1.00  0.50           C  
+ATOM     82  CZ3 TRP A   8       3.535   4.776  -0.462  1.00  0.47           C  
+ATOM     83  N   SER A   9      -0.495  -1.286   0.164  1.00  0.70           N  
+ATOM     84  CA  SER A   9      -1.559  -1.674   1.084  1.00  0.69           C  
+ATOM     85  C   SER A   9      -0.991  -2.174   2.408  1.00  0.69           C  
+ATOM     86  CB  SER A   9      -2.442  -2.754   0.459  1.00  0.67           C  
+ATOM     87  O   SER A   9      -1.606  -1.994   3.461  1.00  0.68           O  
+ATOM     88  OG  SER A   9      -1.725  -3.968   0.313  1.00  0.61           O  
+ATOM     89  N   ASN A  10       0.215  -2.767   2.273  1.00  0.68           N  
+ATOM     90  CA  ASN A  10       0.857  -3.270   3.482  1.00  0.67           C  
+ATOM     91  C   ASN A  10       1.370  -2.131   4.359  1.00  0.68           C  
+ATOM     92  CB  ASN A  10       2.001  -4.222   3.127  1.00  0.65           C  
+ATOM     93  O   ASN A  10       1.571  -2.310   5.562  1.00  0.66           O  
+ATOM     94  CG  ASN A  10       1.517  -5.623   2.809  1.00  0.62           C  
+ATOM     95  ND2 ASN A  10       2.335  -6.385   2.092  1.00  0.61           N  
+ATOM     96  OD1 ASN A  10       0.417  -6.017   3.204  1.00  0.60           O  
+ATOM     97  N   PHE A  11       1.495  -0.981   3.628  1.00  0.68           N  
+ATOM     98  CA  PHE A  11       2.002   0.130   4.425  1.00  0.68           C  
+ATOM     99  C   PHE A  11       0.855   0.934   5.026  1.00  0.68           C  
+ATOM    100  CB  PHE A  11       2.891   1.042   3.573  1.00  0.65           C  
+ATOM    101  O   PHE A  11       0.944   2.157   5.149  1.00  0.66           O  
+ATOM    102  CG  PHE A  11       4.285   0.512   3.369  1.00  0.62           C  
+ATOM    103  CD1 PHE A  11       5.204   0.516   4.411  1.00  0.59           C  
+ATOM    104  CD2 PHE A  11       4.676   0.009   2.135  1.00  0.60           C  
+ATOM    105  CE1 PHE A  11       6.495   0.026   4.225  1.00  0.58           C  
+ATOM    106  CE2 PHE A  11       5.964  -0.483   1.942  1.00  0.59           C  
+ATOM    107  CZ  PHE A  11       6.872  -0.472   2.988  1.00  0.57           C  
+ATOM    108  N   LYS A  12      -0.392   0.300   5.013  1.00  0.65           N  
+ATOM    109  CA  LYS A  12      -1.651   0.770   5.585  1.00  0.64           C  
+ATOM    110  C   LYS A  12      -1.517   1.010   7.086  1.00  0.65           C  
+ATOM    111  CB  LYS A  12      -2.772  -0.234   5.313  1.00  0.62           C  
+ATOM    112  O   LYS A  12      -1.095   0.120   7.827  1.00  0.62           O  
+ATOM    113  CG  LYS A  12      -3.586   0.070   4.064  1.00  0.60           C  
+ATOM    114  CD  LYS A  12      -4.879  -0.735   4.029  1.00  0.59           C  
+ATOM    115  CE  LYS A  12      -5.771  -0.311   2.871  1.00  0.53           C  
+ATOM    116  NZ  LYS A  12      -7.031  -1.112   2.820  1.00  0.45           N  
+ATOM    117  N   TRP A  13      -0.790   2.109   7.597  1.00  0.62           N  
+ATOM    118  CA  TRP A  13      -0.823   3.007   8.747  1.00  0.65           C  
+ATOM    119  C   TRP A  13      -0.640   2.232  10.048  1.00  0.62           C  
+ATOM    120  CB  TRP A  13      -2.141   3.786   8.784  1.00  0.59           C  
+ATOM    121  O   TRP A  13      -1.396   1.302  10.335  1.00  0.60           O  
+ATOM    122  CG  TRP A  13      -2.801   3.929   7.445  1.00  0.58           C  
+ATOM    123  CD1 TRP A  13      -3.718   3.084   6.885  1.00  0.52           C  
+ATOM    124  CD2 TRP A  13      -2.590   4.979   6.496  1.00  0.53           C  
+ATOM    125  CE2 TRP A  13      -3.414   4.707   5.382  1.00  0.52           C  
+ATOM    126  CE3 TRP A  13      -1.783   6.125   6.480  1.00  0.53           C  
+ATOM    127  NE1 TRP A  13      -4.091   3.547   5.644  1.00  0.49           N  
+ATOM    128  CH2 TRP A  13      -2.656   6.655   4.272  1.00  0.43           C  
+ATOM    129  CZ2 TRP A  13      -3.454   5.541   4.262  1.00  0.46           C  
+ATOM    130  CZ3 TRP A  13      -1.825   6.953   5.365  1.00  0.43           C  
+ATOM    131  N   LYS A  14       0.510   1.590  10.360  1.00  0.67           N  
+ATOM    132  CA  LYS A  14       0.999   1.363  11.717  1.00  0.67           C  
+ATOM    133  C   LYS A  14       0.315   2.297  12.711  1.00  0.67           C  
+ATOM    134  CB  LYS A  14       2.515   1.550  11.780  1.00  0.64           C  
+ATOM    135  O   LYS A  14       0.241   3.506  12.484  1.00  0.67           O  
+ATOM    136  CG  LYS A  14       3.308   0.368  11.240  1.00  0.61           C  
+ATOM    137  CD  LYS A  14       4.767   0.430  11.671  1.00  0.60           C  
+ATOM    138  CE  LYS A  14       5.548  -0.782  11.181  1.00  0.51           C  
+ATOM    139  NZ  LYS A  14       6.950  -0.782  11.694  1.00  0.45           N  
+ATOM    140  N   LYS A  15      -0.964   2.056  13.240  1.00  0.63           N  
+ATOM    141  CA  LYS A  15      -1.321   2.802  14.443  1.00  0.64           C  
+ATOM    142  C   LYS A  15      -0.076   3.223  15.219  1.00  0.63           C  
+ATOM    143  CB  LYS A  15      -2.240   1.971  15.338  1.00  0.60           C  
+ATOM    144  O   LYS A  15       0.912   2.487  15.264  1.00  0.62           O  
+ATOM    145  CG  LYS A  15      -3.715   2.078  14.980  1.00  0.57           C  
+ATOM    146  CD  LYS A  15      -4.589   1.339  15.986  1.00  0.58           C  
+ATOM    147  CE  LYS A  15      -6.069   1.490  15.659  1.00  0.43           C  
+ATOM    148  NZ  LYS A  15      -6.931   0.792  16.658  1.00  0.39           N  

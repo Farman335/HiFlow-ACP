@@ -1,0 +1,17 @@
+{
+  "id": "zahrrrrreee/hiflow-acp-stage2-plm",
+  "title": "HiFlow ACP Stage2 PLM",
+  "code_file": "hiflow_stage2_plm.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "zahrrrrreee/hiflow-acp-workspace"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
